@@ -52,6 +52,16 @@ describe('groupDuplicates', () => {
     const b = item({ ...verge, title: 'Dutch court orders Meta to halt sales of smart glasses in the Netherlands' });
     assert.equal(groupDuplicates([...others, a, b]).length, others.length + 1);
   });
+  test('mesma empresa e quase à mesma hora: chega serem parecidas', () => {
+    const others = ['Apple opens a store in Lisbon', 'New Linux kernel released', 'Startup raises money for robots', 'Researchers study smart batteries', 'Court hears a privacy case']
+      .map((title, i) => item({ title, url: `https://c.example/${i}`, sourceId: 'wired' }));
+    const a = item({ title: 'SpaceX says it deliberately slowed Starlink in Ukraine', excerpt: 'The company gave an answer to Congress about the war.' });
+    const b = { ...verge, title: 'Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine', excerpt: 'Senators wanted to know who took the decision and when.' };
+    const count = (/** @type {object} */ changes) => groupDuplicates([...others, a, item({ ...b, ...changes })]).length - others.length;
+    assert.equal(count({}), 1);
+    assert.equal(count({ publishedAt: hoursAgo(25) }), 2); // já não é à mesma hora
+    assert.equal(count({ title: b.title.replace('SpaceX', 'Company') }), 2); // não se sabe se é a mesma empresa
+  });
   test('uma repetida já reconhecida continua reconhecida, mesmo que o título mude', () => {
     const once = groupDuplicates([item(), item(verge)]);
     const twice = groupDuplicates([item({ ...verge, title: 'Título totalmente reescrito pela redação' })], once);

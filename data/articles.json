@@ -7,7 +7,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 5,
+  "points": 12,
   "id": "f723a10a3f87",
   "coverage": 1,
   "alsoIn": [],
@@ -17,7 +17,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:46:04.470Z",
-  "relevance": 20
+  "relevance": 23
  },
  {
   "sourceId": "theregister",
@@ -62,7 +62,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 50
+  "relevance": 49
  },
  {
   "sourceId": "techcrunch",
@@ -82,55 +82,6 @@
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
   "relevance": 34
- },
- {
-  "sourceId": "hackernews",
-  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-  "url": "https://news.ycombinator.com/item?id=51039208",
-  "publishedAt": "2026-12-24T15:58:39.000Z",
-  "author": "tabs_and_coffee",
-  "excerpt": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% fi…",
-  "image": null,
-  "points": 79,
-  "id": "d2d3b7129bf9",
-  "coverage": 1,
-  "alsoIn": [],
-  "category": "ia",
-  "subcategories": [
-   "big-tech",
-   "hardware"
-  ],
-  "companies": [
-   "Apple"
-  ],
-  "technologies": [],
-  "tags": [
-   "Apple"
-  ],
-  "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 47
- },
- {
-  "sourceId": "hackernews",
-  "title": "Tell HN: Merry Christmas",
-  "url": "https://news.ycombinator.com/item?id=51039205",
-  "publishedAt": "2026-12-24T15:58:26.000Z",
-  "author": "Bluestein",
-  "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 0…",
-  "image": null,
-  "points": 276,
-  "id": "9385db998b2e",
-  "coverage": 1,
-  "alsoIn": [],
-  "category": "tecnologia",
-  "subcategories": [
-   "hardware"
-  ],
-  "companies": [],
-  "technologies": [],
-  "tags": [],
-  "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 46
  },
  {
   "sourceId": "theregister",
@@ -161,7 +112,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 177,
+  "points": 189,
   "id": "536452d52a5b",
   "coverage": 1,
   "alsoIn": [],
@@ -276,7 +227,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 129,
+  "points": 133,
   "id": "9647fb78edb3",
   "coverage": 1,
   "alsoIn": [],
@@ -292,33 +243,7 @@
    "Rust"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 49
- },
- {
-  "sourceId": "techcrunch",
-  "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-  "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-  "publishedAt": "2026-12-24T13:45:26.000Z",
-  "author": "Zack Whittaker",
-  "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-  "image": null,
-  "id": "e7ebe7d26d66",
-  "coverage": 1,
-  "alsoIn": [],
-  "category": "tecnologia",
-  "subcategories": [
-   "big-tech",
-   "hardware"
-  ],
-  "companies": [
-   "Meta"
-  ],
-  "technologies": [],
-  "tags": [
-   "Meta"
-  ],
-  "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 53
+  "relevance": 48
  },
  {
   "sourceId": "hackernews",
@@ -328,7 +253,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 124,
+  "points": 126,
   "id": "d7b04f0e5a16",
   "coverage": 1,
   "alsoIn": [],
@@ -394,7 +319,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 42,
+  "points": 45,
   "id": "19a060372fef",
   "coverage": 1,
   "alsoIn": [],
@@ -404,7 +329,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 24
+  "relevance": 25
  },
  {
   "sourceId": "verge",
@@ -461,7 +386,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 306,
+  "points": 315,
   "id": "22c048dda326",
   "coverage": 1,
   "alsoIn": [],
@@ -511,15 +436,20 @@
   "excerpt": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
   "id": "72b1df6fc9d1",
-  "coverage": 2,
+  "coverage": 3,
   "alsoIn": [
    {
     "sourceId": "hackernews",
     "id": "0512a3b8980f",
     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+   },
+   {
+    "sourceId": "techcrunch",
+    "id": "e7ebe7d26d66",
+    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
    }
   ],
-  "points": 312,
+  "points": 325,
   "category": "tecnologia",
   "subcategories": [
    "hardware",
@@ -536,7 +466,7 @@
    "Realidade virtual"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 90
+  "relevance": 100
  },
  {
   "sourceId": "arstechnica",
@@ -596,7 +526,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 779,
+  "points": 805,
   "id": "d259095bd86a",
   "coverage": 1,
   "alsoIn": [],
@@ -664,7 +594,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 133,
+  "points": 134,
   "id": "8097098cc0a4",
   "coverage": 1,
   "alsoIn": [],
@@ -925,7 +855,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 22
+  "relevance": 21
  },
  {
   "sourceId": "hackernews",
@@ -935,7 +865,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 229,
+  "points": 235,
   "id": "40449e30a4d7",
   "coverage": 1,
   "alsoIn": [],
@@ -961,7 +891,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 102,
+  "points": 103,
   "id": "d45b97519149",
   "coverage": 1,
   "alsoIn": [],
@@ -983,7 +913,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 618,
+  "points": 627,
   "id": "a768abdb72be",
   "coverage": 1,
   "alsoIn": [],
@@ -1003,7 +933,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 605,
+  "points": 609,
   "id": "73a1428e1633",
   "coverage": 1,
   "alsoIn": [],
@@ -1013,7 +943,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 27
+  "relevance": 26
  },
  {
   "sourceId": "hackernews",
@@ -1023,7 +953,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 475,
+  "points": 477,
   "id": "6c91f7592eaf",
   "coverage": 1,
   "alsoIn": [],
@@ -1033,7 +963,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 27
+  "relevance": 26
  },
  {
   "sourceId": "arstechnica",
@@ -1116,8 +1046,14 @@
   "excerpt": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
   "id": "ee45a0b6bc49",
-  "coverage": 1,
-  "alsoIn": [],
+  "coverage": 2,
+  "alsoIn": [
+   {
+    "sourceId": "arstechnica",
+    "id": "56374d490475",
+    "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+   }
+  ],
   "category": "tecnologia",
   "subcategories": [
    "ciencia"
@@ -1130,35 +1066,7 @@
    "SpaceX"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 47
- },
- {
-  "sourceId": "arstechnica",
-  "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-  "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-  "publishedAt": "2026-12-23T21:00:50.000Z",
-  "author": "Eric Berger",
-  "excerpt": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-  "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
-  "id": "56374d490475",
-  "coverage": 1,
-  "alsoIn": [],
-  "category": "tecnologia",
-  "subcategories": [
-   "ciencia"
-  ],
-  "companies": [
-   "SpaceX"
-  ],
-  "technologies": [
-   "Robótica"
-  ],
-  "tags": [
-   "SpaceX",
-   "Robótica"
-  ],
-  "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 51
+  "relevance": 62
  },
  {
   "sourceId": "techcrunch",
@@ -1211,7 +1119,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 41
+  "relevance": 40
  },
  {
   "sourceId": "arxiv",
@@ -1232,7 +1140,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 21
+  "relevance": 20
  },
  {
   "sourceId": "arxiv",
@@ -1260,7 +1168,7 @@
    "GPU"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 31
+  "relevance": 30
  },
  {
   "sourceId": "arxiv",
@@ -1287,7 +1195,7 @@
    "Agentes de IA"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 26
+  "relevance": 25
  },
  {
   "sourceId": "arxiv",
@@ -2078,7 +1986,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 478,
+  "points": 479,
   "id": "2e81f23ff368",
   "coverage": 1,
   "alsoIn": [],
@@ -2165,7 +2073,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 1261,
+  "points": 1262,
   "id": "5bd99d32468b",
   "coverage": 1,
   "alsoIn": [],
@@ -2258,7 +2166,7 @@
    "Cloudflare"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 45
+  "relevance": 44
  },
  {
   "sourceId": "hackernews",
@@ -2439,7 +2347,7 @@
    "SpaceX"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 34
+  "relevance": 33
  },
  {
   "sourceId": "mittr",
@@ -2468,7 +2376,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 37,
+  "points": 38,
   "id": "4d01307d05e3",
   "coverage": 1,
   "alsoIn": [],
@@ -2700,14 +2608,14 @@
     "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
    }
   ],
-  "points": 162,
+  "points": 165,
   "category": "ia",
   "subcategories": [],
   "companies": [],
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 57
+  "relevance": 58
  },
  {
   "sourceId": "mittr",
@@ -2789,7 +2697,7 @@
    "Windows"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 32
+  "relevance": 31
  },
  {
   "sourceId": "wired",
@@ -2808,7 +2716,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 11
+  "relevance": 10
  },
  {
   "sourceId": "hackernews",
@@ -2818,7 +2726,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 68,
+  "points": 71,
   "id": "2dbab0ecf761",
   "coverage": 1,
   "alsoIn": [],
@@ -2838,7 +2746,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 104,
+  "points": 108,
   "id": "c52745ebd561",
   "coverage": 1,
   "alsoIn": [],
@@ -2912,7 +2820,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 8,
+  "points": 9,
   "id": "0a7badb69a58",
   "coverage": 1,
   "alsoIn": [],
@@ -3133,7 +3041,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 174,
+  "points": 176,
   "id": "2681d5c6d9d8",
   "coverage": 1,
   "alsoIn": [],
@@ -3143,7 +3051,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 12
+  "relevance": 11
  },
  {
   "sourceId": "openai",
@@ -3169,7 +3077,7 @@
    "OpenAI"
   ],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 36
+  "relevance": 35
  },
  {
   "sourceId": "wired",
@@ -3211,7 +3119,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 269,
+  "points": 270,
   "id": "a93cfa8b343c",
   "coverage": 1,
   "alsoIn": [],
@@ -3233,7 +3141,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 21,
+  "points": 23,
   "id": "126ac6d614fb",
   "coverage": 1,
   "alsoIn": [],
@@ -3243,7 +3151,7 @@
   "technologies": [],
   "tags": [],
   "fetchedAt": "2026-12-24T17:42:56.810Z",
-  "relevance": 4
+  "relevance": 5
  },
  {
   "sourceId": "wired",
@@ -4040,7 +3948,7 @@
   "author": null,
   "excerpt": "",
   "image": null,
-  "points": 844,
+  "points": 848,
   "id": "e5f811cdf98a",
   "coverage": 1,
   "alsoIn": [],

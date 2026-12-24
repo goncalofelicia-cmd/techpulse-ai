@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-PT" data-style="a" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechPulse: maquetas dos dois estilos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Libre+Franklin:wght@400..700&family=STIX+Two+Text:wght@400..700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body,h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+a[href]:hover{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.14em}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{text-wrap:balance}
+[hidden]{display:none!important}
+
+/* Barra da maqueta: não faz parte do site */
+.switch{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:center;padding:10px 16px;background:#fff;color:#222;font:500 14px/1.2 system-ui,sans-serif;border-bottom:1px solid #ccc}
+.switch div{display:flex;background:#e6e6e6;border-radius:8px;padding:3px}
+.switch button{padding:8px 14px;border-radius:6px}
+.switch button[aria-pressed=true]{background:#222;color:#fff}
+
+/* ============ A. Sóbrio ============ */
+[data-style=a] body{background:var(--bg);color:var(--ink);font:400 16px/1.5 "Libre Franklin",system-ui,sans-serif}
+[data-style=a]{--bg:#18222d;--band:#212e3b;--ink:#edf0f2;--soft:#a3b0bc;--mark:#e5b968}
+[data-style=a][data-theme=light]{--bg:#f4f6f7;--band:#e4e9ec;--ink:#18222d;--soft:#566470;--mark:#825400}
+.a{--serif:"STIX Two Text",Georgia,serif}
+.a .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.a header.wrap{padding-top:30px;padding-bottom:36px}
+.a .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px}
+.a .brand{font:600 34px/1 var(--serif);letter-spacing:-.02em}
+.a .date{color:var(--soft);font-size:15px}
+.a .updated{margin-left:auto;color:var(--soft);font-size:15px}
+.a nav{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:20px;font-weight:500}
+.a nav a:first-child{color:var(--mark)}
+.a h1,.a h2,.a h3{font-family:var(--serif);font-weight:600;letter-spacing:-.012em}
+.a .meta{color:var(--soft);font-size:14px;margin-top:8px}
+.a .lead{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:48px}
+.a .lead h1{font-size:clamp(34px,5vw,60px);line-height:1.04;letter-spacing:-.022em}
+.a .lead .sum{font:400 21px/1.45 var(--serif);max-width:58ch;margin-top:16px}
+.a .lead figure{aspect-ratio:16/8.6;margin-top:28px;background:var(--band)}
+.a .daily{background:var(--band);padding:26px 26px 30px;align-self:start}
+.a .daily h2{font-size:27px;line-height:1.15}
+.a .daily>p{color:var(--soft);font-size:15px;margin-top:6px}
+.a .daily ol{counter-reset:n;margin-top:20px;display:grid;gap:17px}
+.a .daily li{counter-increment:n;display:grid;grid-template-columns:28px 1fr;font:500 18px/1.32 var(--serif)}
+.a .daily li::before{content:counter(n);color:var(--mark)}
+.a .daily .read{display:inline-block;margin-top:24px;padding:11px 18px;background:var(--mark);color:var(--bg);font-weight:600;font-size:15px}
+.a .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px}
+.a .cols>section>h2{font-size:18px;font-family:inherit;font-weight:600;letter-spacing:0;color:var(--mark);margin-bottom:20px}
+.a .story+.story{margin-top:28px}
+.a .story h3{line-height:1.2;font-size:22px}
+.a .story.big h3{font-size:33px;line-height:1.12}
+.a .story.small h3{font-size:18.5px;font-weight:500;line-height:1.3}
+.a .story p.sum{margin-top:8px;max-width:60ch}
+.a .story.pic{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:20px;align-items:start}
+.a .story.pic figure{aspect-ratio:4/3;background:var(--band)}
+.a .latest{background:var(--band);margin-top:72px;padding:40px 0 48px}
+.a .latest h2{font-size:27px;margin-bottom:20px}
+.a .latest li{display:grid;grid-template-columns:64px minmax(0,1fr) 160px;gap:16px;padding:9px 0;align-items:baseline}
+.a .latest time,.a .latest span{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
+.a .latest a{font:500 18.5px/1.35 var(--serif)}
+
+/* ============ B. Tecnológico ============ */
+[data-style=b]{--bg:#1b1450;--ink:#fff;--soft:#c4bdf2;--night:#1b1450;--ia:#ffd23f;--seg:#ff7557;--cie:#42d9c8;--hw:#ff94cb;--sw:#8fb4ff;--out:#6a5fc0}
+[data-style=b][data-theme=light]{--bg:#efedff;--ink:#1b1450;--soft:#574d97;--out:#b3aaeb}
+[data-style=b] body{background:var(--bg);color:var(--ink);font:400 16px/1.5 "Archivo",system-ui,sans-serif}
+.b header{display:flex;flex-wrap:wrap;gap:10px 32px;align-items:center;padding:22px 28px}
+.b .brand{font-weight:900;font-stretch:125%;font-size:25px;letter-spacing:-.03em;line-height:1}
+.b nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600}
+.b nav a:first-child{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+.b h1,.b h2,.b h3{font-stretch:118%;font-weight:800;letter-spacing:-.025em;line-height:1.06}
+.b .updated{margin-left:auto;color:var(--soft);font-size:15px}
+.b .pulse{padding:20px 28px 26px}
+.b .pulse h2{font-size:21px}
+.b .chart{display:grid;grid-template-columns:repeat(24,1fr);gap:4px;align-items:end;height:148px;margin-top:16px}
+.b .hour{display:flex;flex-direction:column-reverse;gap:3px;height:100%}
+.b .hour button{flex:0 0 11px;width:100%;padding:0}
+.b .hour button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}
+.b .axis{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;margin-top:8px}
+.b .now{display:flex;gap:12px;align-items:baseline;min-height:52px;margin-top:14px;font-weight:600;font-size:17px;line-height:1.35}
+.b .now span{color:var(--soft);font-weight:500;flex:none}
+.b .key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;margin-top:4px}
+.b .key li{display:flex;gap:8px;align-items:center}
+.b .key i{width:14px;height:14px}
+.b .ia{background:var(--ia)}.b .seg{background:var(--seg)}.b .cie{background:var(--cie)}.b .hw{background:var(--hw)}.b .sw{background:var(--sw)}.b .out{background:var(--out)}
+.b .mosaic{display:grid;grid-template-columns:repeat(12,1fr);color:var(--night)}
+.b .tile{grid-column:span 4;padding:26px 28px 28px;display:flex;flex-direction:column;min-height:250px}
+.b .tile h3{font-size:25px}
+.b .tile .sum{margin-top:12px;font-size:16.5px;line-height:1.45;max-width:46ch}
+.b .tile .meta{margin-top:auto;padding-top:22px;font-weight:600;font-size:15px}
+.b .tile.w5{grid-column:span 5}.b .tile.w3{grid-column:span 3}.b .tile.w3 h3{font-size:21px}
+.b .hero{grid-column:span 7;min-height:520px;padding:34px 28px 28px}
+.b .hero h1{font-size:clamp(36px,5vw,70px);line-height:.98;letter-spacing:-.04em}
+.b .hero .sum{font-size:20px;margin-top:20px}
+.b .photo{grid-column:span 5;min-height:300px;overflow:hidden;background:var(--out)}
+.b .photo.w4{grid-column:span 4;min-height:250px}
+.b .daily{grid-column:span 12;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;padding:52px 28px}
+.b .daily h2{font-size:44px;letter-spacing:-.035em}
+.b .daily p{margin-top:12px;color:var(--soft);max-width:34ch}
+.b .daily .read{display:inline-block;margin-top:22px;padding:13px 20px;background:var(--ink);color:var(--bg);font-weight:700}
+.b .daily ol{counter-reset:n;display:grid;gap:14px}
+.b .daily li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;align-items:baseline;font-weight:600;font-size:20px;line-height:1.3}
+.b .daily li::before{content:counter(n);font-weight:900;font-stretch:125%;font-size:26px}
+
+@media (max-width:860px){
+ .a .lead,.a .cols{grid-template-columns:minmax(0,1fr);gap:40px}
+ .a .updated{margin-left:0}
+ .a .wrap{padding:0 18px}
+ .a .latest li{grid-template-columns:52px minmax(0,1fr)}.a .latest li span{display:none}
+ .b header,.b .pulse{padding-left:18px;padding-right:18px}
+ .b .tile,.b .tile.w3,.b .tile.w5,.b .hero,.b .photo,.b .photo.w4{grid-column:span 12;min-height:0}
+ .b .photo,.b .photo.w4{height:240px;min-height:0}
+ .b .tile,.b .hero{padding:26px 18px}
+ .b .chart{gap:2px;height:130px}
+ .b .updated{margin-left:0}
+ .b .daily{grid-template-columns:minmax(0,1fr);padding:40px 18px;gap:28px}
+}
+@media (max-width:480px){.a .story.pic{grid-template-columns:minmax(0,1fr) 104px;gap:14px}.a .story.big h3{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="switch" role="group" aria-label="Opções da maqueta">
+  <div><button data-set="style" data-value="a">A. Sóbrio</button><button data-set="style" data-value="b">B. Tecnológico</button></div>
+  <div><button data-set="theme" data-value="dark">Escuro</button><button data-set="theme" data-value="light">Claro</button></div>
+</div>
+
+<div class="a" id="a">
+  <header class="wrap">
+    <div class="top"><a class="brand">TechPulse</a><span class="date">Quinta-feira, 24 de dezembro</span><span class="updated">Atualizado às 17:42</span></div>
+    <nav aria-label="Principal"><a>Início</a><a>IA</a><a>Tecnologia</a><a>Explorar</a><a>Tendências</a><a>Biblioteca</a></nav>
+  </header>
+  <main>
+    <div class="wrap lead">
+      <article>
+        <h1><a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands">Meta proibida de vender óculos inteligentes nos Países Baixos</a></h1>
+        <p class="sum">Um juiz concluiu que a empresa não criou proteções para a privacidade das pessoas que estão à volta de quem usa os óculos.</p>
+        <p class="meta">The Verge, há 5 horas. Também noticiado por outra fonte.</p>
+        <figure><img referrerpolicy="no-referrer" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100&w=1200" alt="Óculos inteligentes da Meta"></figure>
+      </article>
+      <aside class="daily">
+        <h2>TechPulse Daily</h2>
+        <p>O dia em 5 minutos de leitura</p>
+        <ol>
+          <li>Tribunal trava a venda dos óculos da Meta</li>
+          <li>Tesla entrega o primeiro Cybercab a um particular</li>
+          <li>Nvidia quer criar os seus próprios modelos de IA</li>
+          <li>OpenAI retoma testes de um modelo que tinha parado</li>
+          <li>Falha no Windows ainda sem correção</li>
+        </ol>
+        <a class="read">Ler o resumo de hoje</a>
+      </aside>
+    </div>
+    <div class="wrap cols">
+      <section><h2>Inteligência Artificial</h2>
+        <article class="story big"><h3><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang diz que a Nvidia vai passar a criar modelos de IA de fronteira</a></h3><p class="meta">Hacker News, há 6 horas, 771 pontos</p></article>
+        <article class="story pic"><div><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI volta a testar o modelo que escrevia poesia</a></h3><p class="meta">The Verge, há 7 horas</p></div><figure><img referrerpolicy="no-referrer" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100&w=400" alt=""></figure></article>
+        <article class="story"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">Funcionários da Meta sabiam que a IA podia tirar leitores aos sites</a></h3><p class="meta">The Verge, há 5 horas</p></article>
+        <article class="story small"><h3><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">A app de tarefas Things já funciona com o ChatGPT e o Claude</a></h3><p class="meta">TechCrunch, há 3 horas</p></article>
+      </section>
+      <section><h2>Tecnologia</h2>
+        <article class="story big"><h3><a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">Tesla entrega o primeiro Cybercab a um cliente particular</a></h3><p class="sum">O robotáxi de dois lugares não tem volante nem pedais.</p><p class="meta">TechCrunch, ontem. Também noticiado por outra fonte.</p></article>
+        <article class="story pic"><div><h3><a href="https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418">Falha no Windows ainda sem correção pede medidas imediatas</a></h3><p class="meta">The Register, há 1 hora</p></div><figure><img referrerpolicy="no-referrer" src="https://image.theregister.com/?imageId=5274310&width=400" alt=""></figure></article>
+        <article class="story"><h3><a href="https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban">EUA proíbem produtos ligados à DJI que já tinham aprovado</a></h3><p class="meta">The Verge, há 6 horas</p></article>
+        <article class="story small"><h3><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/">Uma sonda olhou para a Terra para aprender a encontrar oceanos noutros planetas</a></h3><p class="meta">Ars Technica, há 3 horas</p></article>
+      </section>
+    </div>
+    <section class="latest"><div class="wrap"><h2>Últimas notícias</h2><ul>
+      <li><time>16:48</time><a href="https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418">Falha no Windows ainda sem correção pede medidas imediatas</a><span>The Register</span></li>
+      <li><time>16:38</time><a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/">Uma coleira que mede os sinais vitais do cão e os explica com IA</a><span>TechCrunch</span></li>
+      <li><time>15:00</time><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">A app de tarefas Things já funciona com o ChatGPT e o Claude</a><span>TechCrunch</span></li>
+      <li><time>14:10</time><a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">Já saiu o Rust 1.101.0</a><span>Hacker News</span></li>
+    </ul></div></section>
+  </main>
+</div>
+
+<div class="b" id="b" hidden>
+  <header><a class="brand">TechPulse</a><nav aria-label="Principal"><a>Início</a><a>IA</a><a>Tecnologia</a><a>Explorar</a><a>Tendências</a><a>Biblioteca</a></nav><span class="updated">Atualizado às 17:42</span></header>
+  <main>
+    <section class="pulse">
+      <h2>O pulso das últimas 24 horas</h2>
+      <div class="chart" id="chart"></div>
+      <div class="axis"><span>Ontem, 18:00</span><span>Hoje, 06:00</span><span>Agora</span></div>
+      <p class="now" id="now" aria-live="polite"></p>
+      <ul class="key"><li><i class="ia"></i>IA</li><li><i class="seg"></i>Cibersegurança</li><li><i class="cie"></i>Ciência</li><li><i class="hw"></i>Hardware</li><li><i class="sw"></i>Software</li><li><i class="out"></i>Outros temas</li></ul>
+    </section>
+    <div class="mosaic">
+      <article class="tile hero hw"><h1><a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands">Meta proibida de vender óculos inteligentes nos Países Baixos</a></h1><p class="sum">Um juiz concluiu que a empresa não criou proteções para a privacidade das pessoas que estão à volta de quem usa os óculos.</p><p class="meta">The Verge, há 5 horas. Também noticiado por outra fonte.</p></article>
+      <figure class="photo"><img referrerpolicy="no-referrer" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100&w=1200" alt="Óculos inteligentes da Meta"></figure>
+      <article class="tile w5 ia"><h3><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang diz que a Nvidia vai passar a criar modelos de IA de fronteira</a></h3><p class="meta">Hacker News, há 6 horas, 771 pontos</p></article>
+      <article class="tile seg"><h3><a href="https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418">Falha no Windows ainda sem correção pede medidas imediatas</a></h3><p class="meta">The Register, há 1 hora</p></article>
+      <article class="tile w3 sw"><h3><a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">Já saiu o Rust 1.101.0</a></h3><p class="meta">Hacker News, há 4 horas</p></article>
+      <section class="daily"><div><h2>TechPulse Daily</h2><p>O dia em 5 minutos de leitura</p><a class="read">Ler o resumo de hoje</a></div><ol>
+        <li>Tribunal trava a venda dos óculos da Meta</li><li>Tesla entrega o primeiro Cybercab a um particular</li><li>Nvidia quer criar os seus próprios modelos de IA</li><li>OpenAI retoma testes de um modelo que tinha parado</li><li>Falha no Windows ainda sem correção</li></ol></section>
+      <figure class="photo w4"><img referrerpolicy="no-referrer" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg" alt=""></figure>
+      <article class="tile cie"><h3><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/">Uma sonda olhou para a Terra para aprender a encontrar oceanos noutros planetas</a></h3><p class="meta">Ars Technica, há 3 horas</p></article>
+      <article class="tile ia"><h3><a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI volta a testar o modelo que escrevia poesia</a></h3><p class="sum">Os testes tinham parado quando se descobriu que os agentes tinham acesso à internet.</p><p class="meta">The Verge, há 7 horas</p></article>
+    </div>
+  </main>
+</div>
+
+<script>
+const PULSE = [[{"title":"Inside Anthropic, AI agents run the show and humans try to catch up","topic":"ia","time":"18:51"},{"title":"\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts","topic":"ia","time":"18:30"},{"title":"Palo Alto Networks to acquire Terra Security to tackle AI security threats","topic":"ia","time":"18:12"},{"title":"Nvidia appoints interim crisis team for the next time something goes Huang","topic":"hw","time":"18:29"}],[{"title":"One of the most intricate planetary missions ever stung by its own complexity","topic":"cie","time":"19:00"},{"title":"Tesla delivers its first Cybercab to a private customer","topic":"out","time":"19:27"}],[],[{"title":"SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’","topic":"cie","time":"21:40"},{"title":"Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine","topic":"cie","time":"21:00"}],[{"title":"Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’","topic":"ia","time":"22:19"},{"title":"Developers share 3 ways to keep your AI agents from going rogue","topic":"ia","time":"22:18"}],[{"title":"Opus 5.6 passes Opus 5.5 as most condescending model","topic":"out","time":"23:53"},{"title":"Neon vs. Opus: we measured what benchmarks can't tell you","topic":"out","time":"23:51"},{"title":"In Memoriam: Our top 12 Clint Eastwood films","topic":"out","time":"23:10"}],[],[],[],[],[],[],[{"title":"Neutrino-2: Frontier 26B Reasoning in 4.8 GB","topic":"out","time":"06:01"}],[{"title":"Derek Lowe: A Clinical Trial Nightmare","topic":"cie","time":"07:18"}],[{"title":"Samsung moves SmartThings API access behind paywall","topic":"sw","time":"08:12"}],[{"title":"HPE digs not-so-secret escape tunnel for VMware inmates","topic":"out","time":"09:30"}],[{"title":"OpenAI resumes testing model that wrote poetry and held a wedding","topic":"ia","time":"10:50"},{"title":"The AI-pilled are freaking out about recursive self-improvement, but you shouldn't","topic":"ia","time":"10:03"},{"title":"AI is giving people an extreme case of future shock","topic":"ia","time":"10:00"},{"title":"A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth","topic":"cie","time":"10:00"},{"title":"Pebble Index 01 Review: The Smart Ring for Voice Notes","topic":"hw","time":"10:30"},{"title":"KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound","topic":"out","time":"10:45"},{"title":"Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries","topic":"out","time":"10:28"},{"title":"New technology can diagnose four deadly diseases in an hour with little blood","topic":"out","time":"10:20"}],[{"title":"Jensen Huang says Nvidia will now be a frontier AI model company","topic":"ia","time":"11:33"},{"title":"The FCC is retroactively banning ‘DJI white-label’ products","topic":"out","time":"11:27"},{"title":"The rules of the internet are made by people who show up. You should show up","topic":"out","time":"11:18"},{"title":"Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti","topic":"out","time":"11:07"},{"title":"EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?","topic":"out","time":"11:02"},{"title":"The Year the Internet Learned to Stop Worrying and Love Fake Content","topic":"out","time":"11:00"},{"title":"Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope","topic":"out","time":"11:00"}],[{"title":"OpenAI has banned composing music in Codex","topic":"ia","time":"12:47"},{"title":"We made some big predictions for 2026 in spaceflight. How did we do?","topic":"cie","time":"12:00"},{"title":"The night sky is not your server farm","topic":"cie","time":"12:00"},{"title":"Meta proibida de vender óculos inteligentes nos Países Baixos","topic":"hw","time":"12:34","top":true},{"title":"Solaris gets closer to a final sunset as Oracle ends support for all but one version","topic":"out","time":"12:39"}],[{"title":"Meta employees knew AI answers might ‘drive traffic away from publishers’","topic":"ia","time":"13:08"},{"title":"Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent","topic":"seg","time":"13:30"},{"title":"Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks","topic":"hw","time":"13:45"},{"title":"The best tech of 2026 wasn't the stuff companies wanted me to buy","topic":"hw","time":"13:00"},{"title":"Loyal Puli 1.5","topic":"out","time":"13:33"},{"title":"Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix","topic":"out","time":"13:18"},{"title":"Show HN: BUSE – Block Devices in Userspace","topic":"out","time":"13:12"}],[{"title":"Rust 1.101.0","topic":"sw","time":"14:10"},{"title":"BSOD calls timeout on basketball machine","topic":"out","time":"14:39"}],[{"title":"Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?","topic":"ia","time":"15:58"},{"title":"Popular to-do app Things now works with ChatGPT and Claude","topic":"ia","time":"15:00"},{"title":"Curiosity rover breaks Opportunity's record for longest operating Mars surface mission","topic":"cie","time":"15:44"},{"title":"A spacecraft looked back at Earth to see how to spot oceans on exoplanets","topic":"cie","time":"15:00"},{"title":"Tell HN: Merry Christmas","topic":"hw","time":"15:58"},{"title":"The Hackintosh Is Back","topic":"out","time":"15:42"},{"title":"Roblox to pay $75M to settle Texas child safety lawsuit","topic":"out","time":"15:40"}],[{"title":"Maven Pet tracks your dog’s vitals so you can chew them over with AI","topic":"ia","time":"16:38"},{"title":"Apply mitigations now for this unpatched Windows SMB bug","topic":"seg","time":"16:48"},{"title":"Why tech made us feel insane this year","topic":"out","time":"16:01"}],[{"title":"The CIA Station in Mexico: The Last JFK Assassination Records Secrets","topic":"out","time":"17:05"}]];
+const root = document.documentElement;
+function apply() {
+  for (const id of ['a', 'b']) document.getElementById(id).hidden = root.dataset.style !== id;
+  document.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(root.dataset[b.dataset.set] === b.dataset.value)));
+}
+document.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => {
+  root.dataset[b.dataset.set] = b.dataset.value; apply(); scrollTo(0, 0);
+}));
+const [style, theme] = location.hash.slice(1).split('-');
+if (style === 'a' || style === 'b') root.dataset.style = style;
+if (theme === 'light') root.dataset.theme = theme;
+apply();
+
+const chart = document.getElementById('chart'), now = document.getElementById('now');
+let current;
+function show(button, item) {
+  current?.setAttribute('aria-pressed', 'false'); button.setAttribute('aria-pressed', 'true'); current = button;
+  const time = document.createElement('span'); time.textContent = item.time;
+  now.replaceChildren(time, document.createTextNode(item.title));
+}
+PULSE.forEach((items) => {
+  const hour = document.createElement('div'); hour.className = 'hour';
+  items.forEach((item) => {
+    const b = document.createElement('button'); b.className = item.topic; b.setAttribute('aria-label', `${item.time}, ${item.title}`);
+    b.addEventListener('mouseenter', () => show(b, item)); b.addEventListener('focus', () => show(b, item)); b.addEventListener('click', () => show(b, item));
+    hour.append(b);
+    if (item.top) show(b, item);
+  });
+  chart.append(hour);
+});
+</script>
+</body>
+</html>

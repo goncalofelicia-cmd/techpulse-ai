@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "techpulse", "runtimeExecutable": "C:/Program Files/nodejs/node.exe", "runtimeArgs": ["tools/serve.js"], "port": 4173 }
+  ]
+}

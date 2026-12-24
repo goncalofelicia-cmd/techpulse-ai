@@ -1,6 +1,7 @@
 // @ts-check
 // Decide o que é recente e junta a mesma notícia quando várias fontes a publicam.
 import { createHash } from 'node:crypto';
+import { companiesIn } from './classify.js';
 
 /** @typedef {import('./types.js').RawItem} RawItem */
 /** @typedef {RawItem & { id: string }} Identified */
@@ -10,6 +11,9 @@ import { createHash } from 'node:crypto';
 const HOUR = 3_600_000;
 const SIMILARITY = 0.35; // de 0 (nada em comum) a 1 (iguais); afinado com notícias reais
 const MAX_GAP = 48 * HOUR;
+// Quando falam da mesma empresa quase à mesma hora, basta serem um pouco parecidas.
+const SIMILARITY_SAME_COMPANY = 0.24;
+const SAME_MOMENT = 6 * HOUR;
 
 // Palavras tão comuns em inglês que não ajudam a distinguir notícias.
 const COMMON = new Set(
@@ -123,7 +127,8 @@ function absorb(kept, duplicate) {
  */
 function isSameStory(a, printA, b, printB) {
   if (a.sourceId === b.sourceId) return false; // uma fonte não publica a mesma notícia duas vezes
-  if (Math.abs(Date.parse(String(a.publishedAt)) - Date.parse(String(b.publishedAt))) > MAX_GAP) return false;
+  const gap = Math.abs(Date.parse(String(a.publishedAt)) - Date.parse(String(b.publishedAt)));
+  if (gap > MAX_GAP) return false;
 
   const [wordsA, wordsB] = [significantWords(a.title), significantWords(b.title)];
   if (Math.min(wordsA.length, wordsB.length) < 3) return false; // títulos curtos demais para comparar
@@ -133,7 +138,11 @@ function isSameStory(a, printA, b, printB) {
   const [numbersA, numbersB] = [numbers(wordsA), numbers(wordsB)];
   if (numbersA && numbersB && numbersA !== numbersB) return false;
 
-  return similarity(printA, printB) >= SIMILARITY;
+  const score = similarity(printA, printB);
+  if (score >= SIMILARITY) return true;
+  if (score < SIMILARITY_SAME_COMPANY || gap > SAME_MOMENT) return false;
+  const companiesB = companiesIn(b.title);
+  return companiesIn(a.title).some((company) => companiesB.includes(company));
 }
 
 /**

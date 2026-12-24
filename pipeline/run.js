@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { classify } from './classify.js';
 import { articleId, groupDuplicates, isFresh } from './dedupe.js';
 import { fetchSource } from './fetch.js';
-import { isPromotional } from './quality.js';
+import { isNotNews } from './quality.js';
 import { cleanItem } from './sanitize.js';
 import { relevance } from './score.js';
 import { SOURCES } from './sources.js';
@@ -26,19 +26,19 @@ export async function run({ now = new Date(), fetchImpl = fetch, dataDir = DATA_
 
   // 1. Ler o que já temos guardado.
   /** @type {Article[]} */
-  const saved = await readJson(file('articles.json'), []);
+  const saved = (await readJson(file('articles.json'), [])).filter((/** @type {Article} */ a) => !isNotNews(a.title)); // se as regras melhorarem, valem também para trás
   const oldStatus = await readJson(file('sources.json'), {});
   const oldMeta = await readJson(file('meta.json'), {});
 
   // 2. Ir buscar todas as fontes ao mesmo tempo.
   const results = await Promise.all(sources.map((source) => fetchSource(source, fetchImpl)));
 
-  // 3. Limpar e ficar só com notícias recentes, sem promoções.
+  // 3. Limpar e ficar só com notícias recentes, sem promoções nem conversas.
   const fresh = results
     .flatMap((result) => result.items)
     .map(cleanItem)
     .filter((item) => item !== null)
-    .filter((item) => isFresh(item, now) && !isPromotional(item.title))
+    .filter((item) => isFresh(item, now) && !isNotNews(item.title))
     .map((item) => ({ ...item, id: articleId(item.url) }));
 
   // 4. Juntar às guardadas, sem repetir, e deitar fora as que têm mais de 30 dias.

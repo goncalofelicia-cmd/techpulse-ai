@@ -41,7 +41,7 @@ Dois objetivos com o mesmo peso:
 - Sem dependências pagas obrigatórias.
 - Atualização independente do navegador e do computador do autor.
 - O autor está a aprender: preferir menos tecnologias e mais claras a mais tecnologias.
-- Máquina do autor: ainda sem Node.js (instalar Node 24 LTS); Git já instalado.
+- Máquina do autor: Node.js 26 LTS e Git instalados.
 
 ## 4. Abordagens consideradas
 
@@ -109,9 +109,12 @@ techpulse-ai/
     store.js          # ler/gravar JSON
     run.js            # orquestra tudo
   site/
-    index.html  ia.html  tecnologia.html  explorar.html  noticia.html
-    daily.html  tendencias.html  biblioteca.html  fontes.html  preferencias.html
-    css/  js/  (componentes: card, header, filtros, storage, tema, partilha)
+    index.html  ia.html  tecnologia.html  explorar.html  noticia.html  biblioteca.html  fontes.html  preferencias.html
+    (daily.html e tendencias.html chegam na fase 7)
+    css/style.css
+    js/  shell.js (cabeçalho, erros)  components.js  dom.js  data.js  store.js (memória)  filters.js  recommend.js
+         highlights.js (notícia do dia, mais quentes)  translate.js  format.js  labels.js  theme.js  pages/ (uma por página)
+  tools/serve.js       # ver o site no computador: npm run dev
   data/                # gerado pela automação (vai para o site)
   tests/  + fixtures/  # feeds de exemplo para testes
   docs/
@@ -135,9 +138,9 @@ mais agrupamento por semelhança de títulos entre fontes.
 
 ## 6. Páginas e funcionalidades
 
-- **Início:** destaque (a mais relevante), última hora (últimas 3 h), top do dia, IA, tecnologia,
-  recomendadas (pelas categorias preferidas e histórico), últimas adicionadas, cartão do Daily,
-  "atualizado há X min".
+- **Início:** notícia do dia (a mais relevante das últimas 24 h), as mais quentes (últimos 2 dias), IA, tecnologia,
+  última hora (últimas 3 h, relevância 40 ou mais), recomendadas (pelos temas preferidos e histórico),
+  últimas adicionadas, hora da atualização. O cartão do Daily entra na fase 7.
 - **IA** e **Tecnologia:** com as subcategorias pedidas como filtros (OpenAI, Anthropic, DeepMind,
   Microsoft AI, Meta AI, Nvidia/hardware, LLMs, agentes, ML, investigação / software, hardware,
   programação, ciber, cloud, startups, big tech, ciência).
@@ -153,7 +156,13 @@ mais agrupamento por semelhança de títulos entre fontes.
 - **Preferências:** categorias favoritas, tema claro/escuro, marcar tudo como lido, limpar histórico.
 - Em todo o lado: marcador lida/não lida, favorito, partilhar (Web Share API; senão copiar link).
 
-**Popularidade:** como o site é de uma pessoa, "mais populares" = pontos do Hacker News + nº de
+**Tradução (gratuita e sem chaves):**
+- "Ler em português" abre o artigo original no Google Tradutor. Funciona em qualquer navegador; alguns sites podem recusar.
+- "Traduzir título e excerto" usa o tradutor que já vem no Chrome e no Edge recentes. A tradução é feita no computador
+  de quem lê; na primeira vez o navegador descarrega o dicionário. Nos outros navegadores o botão não aparece.
+- Quando a IA estiver ligada, o título em português passa a vir já pronto (ver §7).
+
+**Popularidade ("mais quentes"):** como o site é de uma pessoa, "mais populares" = pontos do Hacker News + nº de
 fontes que cobrem a mesma notícia (não há contagem de visitas).
 
 ## 7. IA
@@ -214,7 +223,12 @@ faz os commits, cria as contas e toma as decisões.
 8. Automação no GitHub Actions + GitHub Pages.
 9. Testes finais, README, relatório.
 
+Feito até agora: fases 0 a 5 (falta só criar o repositório no GitHub). O "Explica-me isto" e o resumo da página da notícia chegam na fase 6.
+
 ## 12. Decisões deixadas ao construtor
+
+Estilo escolhido pelo autor: **sóbrio** (maquetas em `docs/maquetas/estilos.html`). Azul-tinta com um só destaque dourado,
+STIX Two Text nos títulos e Libre Franklin no resto; o tamanho do título mostra a importância.
 
 Paleta e tipografia (identidade própria, fontes gratuitas), textos da interface, dicionários de
 classificação, fórmula exata de relevância (documentada), limites de retenção ajustáveis.

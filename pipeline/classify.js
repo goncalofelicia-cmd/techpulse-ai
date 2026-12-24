@@ -38,6 +38,9 @@ function namesIn(text, dictionary) {
   return Object.keys(dictionary).filter((name) => mentions(text, dictionary[name]));
 }
 
+/** Empresas mencionadas num texto. @param {string} text */
+export const companiesIn = (text) => namesIn(text, COMPANIES);
+
 /**
  * @param {string} text
  * @param {boolean} [aboutAi] se for sobre IA, "Microsoft" também quer dizer "Microsoft AI"
@@ -68,7 +71,7 @@ export function classify(item, source) {
   const inText = subcategoriesIn(item.excerpt).filter((id) => category === 'ia' || SUBCATEGORIES[id].category !== 'ia');
 
   const subcategories = [...new Set([...(source.subcategories ?? []), ...inTitle, ...inText])];
-  const companies = [...new Set([...(source.companies ?? []), ...namesIn(text, COMPANIES)])];
+  const companies = [...new Set([...(source.companies ?? []), ...companiesIn(text)])];
   const technologies = namesIn(text, TECHNOLOGIES);
   return { category, subcategories, companies, technologies, tags: [...companies, ...technologies] };
 }
