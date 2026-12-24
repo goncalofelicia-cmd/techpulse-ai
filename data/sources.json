@@ -1,0 +1,152 @@
+{
+ "techcrunch": {
+  "name": "TechCrunch",
+  "homepage": "https://techcrunch.com/",
+  "ok": true,
+  "error": null,
+  "ms": 105,
+  "items": 20,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "verge": {
+  "name": "The Verge",
+  "homepage": "https://www.theverge.com/",
+  "ok": true,
+  "error": null,
+  "ms": 66,
+  "items": 10,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "arstechnica": {
+  "name": "Ars Technica",
+  "homepage": "https://arstechnica.com/",
+  "ok": true,
+  "error": null,
+  "ms": 110,
+  "items": 20,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "mittr": {
+  "name": "MIT Technology Review",
+  "homepage": "https://www.technologyreview.com/",
+  "ok": true,
+  "error": null,
+  "ms": 90,
+  "items": 10,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "wired": {
+  "name": "Wired",
+  "homepage": "https://www.wired.com/",
+  "ok": true,
+  "error": null,
+  "ms": 124,
+  "items": 50,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "theregister": {
+  "name": "The Register",
+  "homepage": "https://www.theregister.com/",
+  "ok": true,
+  "error": null,
+  "ms": 547,
+  "items": 50,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "openai": {
+  "name": "OpenAI",
+  "homepage": "https://openai.com/news/",
+  "ok": true,
+  "error": null,
+  "ms": 263,
+  "items": 1492,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "deepmind": {
+  "name": "Google DeepMind",
+  "homepage": "https://deepmind.google/blog/",
+  "ok": true,
+  "error": null,
+  "ms": 301,
+  "items": 100,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "googleai": {
+  "name": "Google AI Blog",
+  "homepage": "https://blog.google/innovation-and-ai/technology/ai/",
+  "ok": true,
+  "error": null,
+  "ms": 348,
+  "items": 20,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "googleresearch": {
+  "name": "Google Research",
+  "homepage": "https://research.google/blog/",
+  "ok": true,
+  "error": null,
+  "ms": 749,
+  "items": 100,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "msresearch": {
+  "name": "Microsoft Research",
+  "homepage": "https://www.microsoft.com/en-us/research/blog/",
+  "ok": true,
+  "error": null,
+  "ms": 897,
+  "items": 10,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "nvidianews": {
+  "name": "NVIDIA Newsroom",
+  "homepage": "https://nvidianews.nvidia.com/",
+  "ok": true,
+  "error": null,
+  "ms": 344,
+  "items": 20,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "nvidiablog": {
+  "name": "NVIDIA Blog",
+  "homepage": "https://blogs.nvidia.com/",
+  "ok": true,
+  "error": null,
+  "ms": 204,
+  "items": 18,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "hackernews": {
+  "name": "Hacker News",
+  "homepage": "https://news.ycombinator.com/",
+  "ok": true,
+  "error": null,
+  "ms": 687,
+  "items": 29,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ },
+ "arxiv": {
+  "name": "arXiv",
+  "homepage": "https://arxiv.org/",
+  "ok": true,
+  "error": null,
+  "ms": 191,
+  "items": 30,
+  "lastAttempt": "2026-12-24T17:46:04.470Z",
+  "lastSuccess": "2026-12-24T17:46:04.470Z"
+ }
+}

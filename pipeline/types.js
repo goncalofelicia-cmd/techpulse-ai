@@ -11,7 +11,9 @@
  *   type: 'rss' | 'atom' | 'hn' | 'arxiv',
  *   homepage: string,
  *   tier: 1 | 2 | 3,
- *   defaultCategory: 'ia' | 'tecnologia'
+ *   defaultCategory: 'ia' | 'tecnologia',
+ *   subcategories?: string[],
+ *   companies?: string[]
  * }} Source
  */
 
@@ -41,7 +43,7 @@
  *   tags: string[],
  *   relevance: number,
  *   coverage: number,
- *   alsoIn: string[]
+ *   alsoIn: { sourceId: string, id: string, url: string }[]
  * }} Article
  */
 

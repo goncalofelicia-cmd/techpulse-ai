@@ -1,0 +1,4258 @@
+[
+ {
+  "sourceId": "hackernews",
+  "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+  "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+  "publishedAt": "2026-12-24T17:05:01.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 5,
+  "id": "f723a10a3f87",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:46:04.470Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Apply mitigations now for this unpatched Windows SMB bug",
+  "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+  "publishedAt": "2026-12-24T16:48:25.000Z",
+  "author": "Jessica Lyons",
+  "excerpt": "Publicly disclosed, but no known exploitation - yet",
+  "image": "https://image.theregister.com/?imageId=5274310&width=800",
+  "id": "166a737e5ca3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software",
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [
+   "Windows"
+  ],
+  "tags": [
+   "Windows"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 45
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+  "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+  "publishedAt": "2026-12-24T16:38:02.000Z",
+  "author": "Ram Iyer",
+  "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+  "image": null,
+  "id": "dd0bbc144275",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 50
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Why tech made us feel insane this year",
+  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "publishedAt": "2026-12-24T16:01:28.000Z",
+  "author": "Amanda Silberling",
+  "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "image": null,
+  "id": "e1e483354d52",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 34
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+  "url": "https://news.ycombinator.com/item?id=51039208",
+  "publishedAt": "2026-12-24T15:58:39.000Z",
+  "author": "tabs_and_coffee",
+  "excerpt": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% fi…",
+  "image": null,
+  "points": 79,
+  "id": "d2d3b7129bf9",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "big-tech",
+   "hardware"
+  ],
+  "companies": [
+   "Apple"
+  ],
+  "technologies": [],
+  "tags": [
+   "Apple"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 47
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Tell HN: Merry Christmas",
+  "url": "https://news.ycombinator.com/item?id=51039205",
+  "publishedAt": "2026-12-24T15:58:26.000Z",
+  "author": "Bluestein",
+  "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 0…",
+  "image": null,
+  "points": 276,
+  "id": "9385db998b2e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 46
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+  "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+  "publishedAt": "2026-12-24T15:44:00.000Z",
+  "author": "Richard Speed",
+  "excerpt": "Teenage trundlebot likes a nap or two, but still sending home the science",
+  "image": "https://image.theregister.com/?imageId=5318414&width=800",
+  "id": "ea163c8b8cc6",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 39
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "The Hackintosh Is Back",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "publishedAt": "2026-12-24T15:42:51.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 177,
+  "id": "536452d52a5b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+  "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+  "publishedAt": "2026-12-24T15:40:17.000Z",
+  "author": "Aisha Malik",
+  "excerpt": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+  "image": null,
+  "id": "6bab177159c0",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 34
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+  "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+  "publishedAt": "2026-12-24T15:00:23.000Z",
+  "author": "Jacek Krywko",
+  "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+  "id": "0d22c7404a81",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 49
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "publishedAt": "2026-12-24T15:00:00.000Z",
+  "author": "Sarah Perez",
+  "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "image": null,
+  "id": "030bc2c4c896",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai",
+   "anthropic",
+   "llm",
+   "software"
+  ],
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 59
+ },
+ {
+  "sourceId": "theregister",
+  "title": "BSOD calls timeout on basketball machine",
+  "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+  "publishedAt": "2026-12-24T14:39:00.000Z",
+  "author": "Richard Speed",
+  "excerpt": "No, Microsoft, that's not the net we're talking about",
+  "image": "https://image.theregister.com/?imageId=5318393&width=800",
+  "id": "391c9ca60afc",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Microsoft"
+  ],
+  "technologies": [],
+  "tags": [
+   "Microsoft"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 44
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Rust 1.101.0",
+  "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+  "publishedAt": "2026-12-24T14:10:34.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 129,
+  "id": "9647fb78edb3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "programacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Rust"
+  ],
+  "tags": [
+   "Rust"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 49
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+  "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+  "publishedAt": "2026-12-24T13:45:26.000Z",
+  "author": "Zack Whittaker",
+  "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+  "image": null,
+  "id": "e7ebe7d26d66",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "big-tech",
+   "hardware"
+  ],
+  "companies": [
+   "Meta"
+  ],
+  "technologies": [],
+  "tags": [
+   "Meta"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 53
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Loyal Puli 1.5",
+  "url": "https://loyal.ai/puli1.5",
+  "publishedAt": "2026-12-24T13:33:24.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 124,
+  "id": "d7b04f0e5a16",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 28
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+  "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+  "publishedAt": "2026-12-24T13:30:00.000Z",
+  "author": "Avram Piltch",
+  "excerpt": "The carrier didn’t ask for a PIN",
+  "image": "https://image.theregister.com/?imageId=5318327&width=800",
+  "id": "23583de86d83",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 38
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+  "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+  "publishedAt": "2026-12-24T13:18:16.000Z",
+  "author": "Richard Speed",
+  "excerpt": "New Year's Resolution: I will test more stuff before deploying to production",
+  "image": "https://image.theregister.com/?imageId=5318396&width=800",
+  "id": "4390e83b8880",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Microsoft"
+  ],
+  "technologies": [],
+  "tags": [
+   "Microsoft"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 43
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Show HN: BUSE – Block Devices in Userspace",
+  "url": "https://github.com/guilt/buse",
+  "publishedAt": "2026-12-24T13:12:45.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 42,
+  "id": "19a060372fef",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 24
+ },
+ {
+  "sourceId": "verge",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "publishedAt": "2026-12-24T13:08:03.000Z",
+  "author": "Dominic Preston",
+  "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "bf20d7d60999",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "meta-ai",
+   "big-tech"
+  ],
+  "companies": [
+   "Meta"
+  ],
+  "technologies": [],
+  "tags": [
+   "Meta"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 53
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+  "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+  "publishedAt": "2026-12-24T13:00:41.000Z",
+  "author": "Nick Indge",
+  "excerpt": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+  "id": "e535d6cdaae9",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 48
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "OpenAI has banned composing music in Codex",
+  "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+  "publishedAt": "2026-12-24T12:47:51.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 306,
+  "id": "22c048dda326",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 50
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+  "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+  "publishedAt": "2026-12-24T12:39:00.000Z",
+  "author": "Simon Sharwood",
+  "excerpt": "Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes",
+  "image": "https://image.theregister.com/?imageId=5316892&width=800",
+  "id": "012cd77b0a70",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [
+   "Oracle"
+  ],
+  "technologies": [],
+  "tags": [
+   "Oracle"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 43
+ },
+ {
+  "sourceId": "verge",
+  "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+  "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+  "publishedAt": "2026-12-24T12:34:55.000Z",
+  "author": "Dominic Preston",
+  "excerpt": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "72b1df6fc9d1",
+  "coverage": 2,
+  "alsoIn": [
+   {
+    "sourceId": "hackernews",
+    "id": "0512a3b8980f",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+   }
+  ],
+  "points": 312,
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware",
+   "big-tech"
+  ],
+  "companies": [
+   "Meta"
+  ],
+  "technologies": [
+   "Realidade virtual"
+  ],
+  "tags": [
+   "Meta",
+   "Realidade virtual"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 90
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+  "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+  "publishedAt": "2026-12-24T12:00:10.000Z",
+  "author": "Stephen Clark",
+  "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+  "id": "bda34e61d88e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 48
+ },
+ {
+  "sourceId": "verge",
+  "title": "The night sky is not your server farm",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "author": "Georgina Torbet",
+  "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "1d5c685be1a2",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "cloud",
+   "ciencia"
+  ],
+  "companies": [
+   "SpaceX"
+  ],
+  "technologies": [
+   "Centros de dados"
+  ],
+  "tags": [
+   "SpaceX",
+   "Centros de dados"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 58
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "publishedAt": "2026-12-24T11:33:09.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 779,
+  "id": "d259095bd86a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "nvidia-hardware"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "technologies": [],
+  "tags": [
+   "Nvidia"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 52
+ },
+ {
+  "sourceId": "verge",
+  "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+  "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+  "publishedAt": "2026-12-24T11:27:03.000Z",
+  "author": "Dominic Preston",
+  "excerpt": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6,0,94,95.799934373975",
+  "id": "4642b0eae6fe",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [
+   "Robótica"
+  ],
+  "tags": [
+   "Robótica"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 52
+ },
+ {
+  "sourceId": "theregister",
+  "title": "The rules of the internet are made by people who show up. You should show up",
+  "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
+  "publishedAt": "2026-12-24T11:18:00.000Z",
+  "author": "Simon Sharwood",
+  "excerpt": "The governance community is welcoming, engaging, and wants your help",
+  "image": "https://image.theregister.com/?imageId=252933&width=800",
+  "id": "bc0580718fd1",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "url": "https://mackgrenfell.com/berlin-wall",
+  "publishedAt": "2026-12-24T11:07:04.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 133,
+  "id": "8097098cc0a4",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "wired",
+  "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+  "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+  "publishedAt": "2026-12-24T11:02:00.000Z",
+  "author": "Christopher Null",
+  "excerpt": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+  "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
+  "id": "8780dfd66b16",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "wired",
+  "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+  "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+  "publishedAt": "2026-12-24T11:00:00.000Z",
+  "author": "Ej Dickson",
+  "excerpt": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+  "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
+  "id": "32baa9e46141",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "wired",
+  "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+  "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+  "publishedAt": "2026-12-24T11:00:00.000Z",
+  "author": "Lauren Goode",
+  "excerpt": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+  "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
+  "id": "afbd6a4a8248",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "verge",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "publishedAt": "2026-12-24T10:50:37.000Z",
+  "author": "Dominic Preston",
+  "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "6cf65b4ea4cd",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 52
+ },
+ {
+  "sourceId": "wired",
+  "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+  "url": "https://www.wired.com/review/klh-audio-model-four/",
+  "publishedAt": "2026-12-24T10:45:00.000Z",
+  "author": "John Brandon",
+  "excerpt": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+  "image": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
+  "id": "005835df3d7b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "wired",
+  "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+  "url": "https://www.wired.com/review/pebble-index-01/",
+  "publishedAt": "2026-12-24T10:30:00.000Z",
+  "author": "Julian Chokkattu",
+  "excerpt": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+  "image": "https://media.wired.com/photos/6b2a96d72a92a55da35eaacb/master/pass/DSC_0808.jpg",
+  "id": "871b3e2e6b91",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+  "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+  "publishedAt": "2026-12-24T10:28:00.000Z",
+  "author": "Alastair Turner",
+  "excerpt": "The next in our series of festive database solutions for Christmas present delivery",
+  "image": "https://image.theregister.com/?imageId=5317688&width=800",
+  "id": "a31abffd1024",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [
+   "Bases de dados"
+  ],
+  "tags": [
+   "Bases de dados"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 42
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+  "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+  "publishedAt": "2026-12-24T10:20:46.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 147,
+  "id": "bc0515750efc",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "theregister",
+  "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+  "publishedAt": "2026-12-24T10:03:00.000Z",
+  "author": "Thomas Claburn",
+  "excerpt": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
+  "image": "https://image.theregister.com/?imageId=5317857&width=800",
+  "id": "408ee9cb0fe5",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "mittr",
+  "title": "AI is giving people an extreme case of future shock",
+  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "publishedAt": "2026-12-24T10:00:00.000Z",
+  "author": "Lee Vinsel",
+  "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+  "id": "1b4114ac26e3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "anthropic",
+   "llm",
+   "software"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "technologies": [],
+  "tags": [
+   "Anthropic"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 52
+ },
+ {
+  "sourceId": "wired",
+  "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+  "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+  "publishedAt": "2026-12-24T10:00:00.000Z",
+  "author": "Josef Tuček",
+  "excerpt": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+  "image": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+  "id": "cdf527a181a4",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "theregister",
+  "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+  "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+  "publishedAt": "2026-12-24T09:30:00.000Z",
+  "author": "Paul Kunert",
+  "excerpt": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course",
+  "image": "https://image.theregister.com/?imageId=5317370&width=800",
+  "id": "e5f19a128694",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Samsung moves SmartThings API access behind paywall",
+  "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+  "publishedAt": "2026-12-24T08:12:25.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 229,
+  "id": "40449e30a4d7",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "programacao"
+  ],
+  "companies": [
+   "Samsung"
+  ],
+  "technologies": [],
+  "tags": [
+   "Samsung"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 48
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Derek Lowe: A Clinical Trial Nightmare",
+  "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+  "publishedAt": "2026-12-24T07:18:00.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 102,
+  "id": "d45b97519149",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "url": "https://www.fermionresearch.com/research/neutrino-2/",
+  "publishedAt": "2026-12-24T06:01:58.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 618,
+  "id": "a768abdb72be",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "publishedAt": "2026-12-23T23:53:32.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 605,
+  "id": "73a1428e1633",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "url": "https://devin.ai/blog/neon-vs-opus",
+  "publishedAt": "2026-12-23T23:51:07.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 475,
+  "id": "6c91f7592eaf",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "In Memoriam: Our top 12 Clint Eastwood films",
+  "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+  "publishedAt": "2026-12-23T23:10:59.000Z",
+  "author": "Jennifer Ouellette",
+  "excerpt": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+  "id": "9830eb0cf982",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "publishedAt": "2026-12-23T22:19:38.000Z",
+  "author": "Amanda Silberling",
+  "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "image": null,
+  "id": "fa035a94507e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 42
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Developers share 3 ways to keep your AI agents from going rogue",
+  "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+  "publishedAt": "2026-12-23T22:18:13.000Z",
+  "author": "Joab Jackson",
+  "excerpt": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+  "image": "https://image.theregister.com/?imageId=5318338&width=800",
+  "id": "952d98d0a6ac",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "agentes",
+   "programacao",
+   "openai"
+  ],
+  "companies": [
+   "OpenAI",
+   "Microsoft"
+  ],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "OpenAI",
+   "Microsoft",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 42
+ },
+ {
+  "sourceId": "verge",
+  "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+  "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+  "publishedAt": "2026-12-23T21:40:44.000Z",
+  "author": "Richard Lawler",
+  "excerpt": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "ee45a0b6bc49",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [
+   "SpaceX"
+  ],
+  "technologies": [],
+  "tags": [
+   "SpaceX"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 47
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+  "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+  "publishedAt": "2026-12-23T21:00:50.000Z",
+  "author": "Eric Berger",
+  "excerpt": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
+  "id": "56374d490475",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [
+   "SpaceX"
+  ],
+  "technologies": [
+   "Robótica"
+  ],
+  "tags": [
+   "SpaceX",
+   "Robótica"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 51
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Tesla delivers its first Cybercab to a private customer",
+  "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+  "publishedAt": "2026-12-23T19:27:01.000Z",
+  "author": "Aisha Malik",
+  "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+  "image": null,
+  "id": "d18c6fcf6d65",
+  "coverage": 2,
+  "alsoIn": [
+   {
+    "sourceId": "verge",
+    "id": "af49446a88be",
+    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+   }
+  ],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [
+   "Tesla"
+  ],
+  "technologies": [
+   "Condução autónoma"
+  ],
+  "tags": [
+   "Tesla",
+   "Condução autónoma"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 66
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "One of the most intricate planetary missions ever stung by its own complexity",
+  "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+  "publishedAt": "2026-12-23T19:00:10.000Z",
+  "author": "Stephen Clark",
+  "excerpt": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+  "id": "3af9e4ff63cd",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 41
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+  "url": "https://arxiv.org/abs/2612.39769v1",
+  "publishedAt": "2026-12-23T18:59:57.000Z",
+  "author": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
+  "excerpt": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obed…",
+  "image": null,
+  "id": "565797c14a58",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 21
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+  "url": "https://arxiv.org/abs/2612.39768v1",
+  "publishedAt": "2026-12-23T18:59:52.000Z",
+  "author": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel",
+  "excerpt": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closi…",
+  "image": null,
+  "id": "e9a7af1f278a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [
+   "Robótica",
+   "GPU"
+  ],
+  "tags": [
+   "Robótica",
+   "GPU"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 31
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "url": "https://arxiv.org/abs/2612.39766v1",
+  "publishedAt": "2026-12-23T18:59:41.000Z",
+  "author": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxu…",
+  "excerpt": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access…",
+  "image": null,
+  "id": "8b8c83e09a00",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "agentes",
+   "software"
+  ],
+  "companies": [],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 26
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+  "url": "https://arxiv.org/abs/2612.39754v1",
+  "publishedAt": "2026-12-23T18:58:02.000Z",
+  "author": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
+  "excerpt": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and ex…",
+  "image": null,
+  "id": "fbd98efb20c5",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+  "url": "https://arxiv.org/abs/2612.39749v1",
+  "publishedAt": "2026-12-23T18:56:11.000Z",
+  "author": "Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou",
+  "excerpt": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG sele…",
+  "image": null,
+  "id": "82f067c86d64",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "agentes"
+  ],
+  "companies": [],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+  "url": "https://arxiv.org/abs/2612.39747v1",
+  "publishedAt": "2026-12-23T18:54:28.000Z",
+  "author": "Kamrul Hasan",
+  "excerpt": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlo…",
+  "image": null,
+  "id": "ffdf96e6b601",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+  "url": "https://arxiv.org/abs/2612.39744v1",
+  "publishedAt": "2026-12-23T18:53:43.000Z",
+  "author": "Lennart Röstel, Johannes Pitz, Leon Sievers, Berthold Bäuml",
+  "excerpt": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it.…",
+  "image": null,
+  "id": "2a9a15c642c8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Robótica"
+  ],
+  "tags": [
+   "Robótica"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+  "url": "https://arxiv.org/abs/2612.39741v1",
+  "publishedAt": "2026-12-23T18:53:21.000Z",
+  "author": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang",
+  "excerpt": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are es…",
+  "image": null,
+  "id": "9d9d4c2f3a8b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "ml"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "The Harness: One Agent Harness for Anything that Acts",
+  "url": "https://arxiv.org/abs/2612.39739v1",
+  "publishedAt": "2026-12-23T18:52:51.000Z",
+  "author": "Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenh…",
+  "excerpt": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Ha…",
+  "image": null,
+  "id": "ba0a71b59ebe",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Robótica"
+  ],
+  "tags": [
+   "Robótica"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "publishedAt": "2026-12-23T18:51:10.000Z",
+  "author": "Tim Fernholz",
+  "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+  "image": null,
+  "id": "7961b417b7e5",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "anthropic",
+   "agentes"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Anthropic",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 50
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+  "url": "https://arxiv.org/abs/2612.39729v1",
+  "publishedAt": "2026-12-23T18:48:25.000Z",
+  "author": "Chihan Cui, Yang Zhou, Ming Liu",
+  "excerpt": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, co…",
+  "image": null,
+  "id": "d738d3988085",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm",
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem",
+   "GPU"
+  ],
+  "tags": [
+   "Modelos de linguagem",
+   "GPU"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "A harness for evaluating coding agents that build surrogate models",
+  "url": "https://arxiv.org/abs/2612.39727v1",
+  "publishedAt": "2026-12-23T18:47:43.000Z",
+  "author": "Maxwell Bolt, Maurice Reimer, Ilias Bilionis",
+  "excerpt": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with…",
+  "image": null,
+  "id": "d3b60f4e159d",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "agentes",
+   "llm",
+   "ml"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem",
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Modelos de linguagem",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Axisymmetry-informed Neural Operators",
+  "url": "https://arxiv.org/abs/2612.39725v1",
+  "publishedAt": "2026-12-23T18:46:55.000Z",
+  "author": "Hao Tang, Jianwei Chen, Jiongyu Zhu, Hao Chen, Chao Li",
+  "excerpt": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structur…",
+  "image": null,
+  "id": "9b6523b402f1",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+  "url": "https://arxiv.org/abs/2612.39723v1",
+  "publishedAt": "2026-12-23T18:46:32.000Z",
+  "author": "Konstantinos Sarantinos, Gregory Sarantinos",
+  "excerpt": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Mar…",
+  "image": null,
+  "id": "5dac0e3e1240",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+  "url": "https://arxiv.org/abs/2612.39708v1",
+  "publishedAt": "2026-12-23T18:37:52.000Z",
+  "author": "Yosef Sokol",
+  "excerpt": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sent…",
+  "image": null,
+  "id": "cfb57779b830",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm",
+   "programacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+  "url": "https://arxiv.org/abs/2612.39707v1",
+  "publishedAt": "2026-12-23T18:37:43.000Z",
+  "author": "Muhammad Fazlur Rahman, Kemas Zakaria, Joost Ellerbroek, Jacco Hoekstra",
+  "excerpt": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement…",
+  "image": null,
+  "id": "0d961dea7bec",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+  "url": "https://arxiv.org/abs/2612.39703v1",
+  "publishedAt": "2026-12-23T18:36:21.000Z",
+  "author": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin, Satish Chandra",
+  "excerpt": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliari…",
+  "image": null,
+  "id": "b3b2e727cf24",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "agentes",
+   "ml",
+   "programacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+  "url": "https://arxiv.org/abs/2612.39702v1",
+  "publishedAt": "2026-12-23T18:35:56.000Z",
+  "author": "Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Jingjia Peng, Takuma Akimoto, Fien Apers, Sk Ruhul Azgor, Andrea C…",
+  "excerpt": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently…",
+  "image": null,
+  "id": "6a8a37fbd9bb",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+  "url": "https://arxiv.org/abs/2612.39699v1",
+  "publishedAt": "2026-12-23T18:34:36.000Z",
+  "author": "Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk, Alireza Habibzadeh, Alper Ozdemir, Saba Hashemi, Parastoo Azizeddin,…",
+  "excerpt": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure…",
+  "image": null,
+  "id": "675fa6e2da27",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+  "url": "https://arxiv.org/abs/2612.39698v1",
+  "publishedAt": "2026-12-23T18:34:03.000Z",
+  "author": "Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash, Nilanjana Maji",
+  "excerpt": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the…",
+  "image": null,
+  "id": "971506df2c07",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+  "url": "https://arxiv.org/abs/2612.39690v1",
+  "publishedAt": "2026-12-23T18:30:34.000Z",
+  "author": "Leszek Sliwko",
+  "excerpt": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews…",
+  "image": null,
+  "id": "1c69b99e7d7d",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm",
+   "agentes",
+   "programacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem",
+   "Agentes de IA",
+   "Código aberto"
+  ],
+  "tags": [
+   "Modelos de linguagem",
+   "Agentes de IA",
+   "Código aberto"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "publishedAt": "2026-12-23T18:30:32.000Z",
+  "author": "Nate Anderson",
+  "excerpt": "Without good prompts, AI writes too many words too quickly.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
+  "id": "15e02a7a9121",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+  "url": "https://arxiv.org/abs/2612.39689v1",
+  "publishedAt": "2026-12-23T18:30:30.000Z",
+  "author": "Huanjian Zhou, Chengchang Liu, Taiji Suzuki",
+  "excerpt": "We study the first-order query complexity of finding an $\\varepsilon$-stationary point of an unconstrained nonconvex function with a $β$-Hölder continuous gradient. For $β=1$ and $d=7$, we prove that any randomized algorithm requires $Ω(\\varepsilon^{-2})$ queries in the worst case to succeed with probability at least $1/2$ on every instance. This shows that gradient descent is minimax optimal in…",
+  "image": null,
+  "id": "e09413c5a296",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+  "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+  "publishedAt": "2026-12-23T18:29:19.000Z",
+  "author": "Tobias Mann",
+  "excerpt": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running",
+  "image": "https://image.theregister.com/?imageId=5311670&width=800",
+  "id": "a1f8ca65f5e3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "technologies": [],
+  "tags": [
+   "Nvidia"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 35
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+  "url": "https://arxiv.org/abs/2612.39682v1",
+  "publishedAt": "2026-12-23T18:28:40.000Z",
+  "author": "Talal Ashraf Butt, Muhammad Iqbal",
+  "excerpt": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluati…",
+  "image": null,
+  "id": "4bb3a82b105a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+  "url": "https://arxiv.org/abs/2612.39676v1",
+  "publishedAt": "2026-12-23T18:26:43.000Z",
+  "author": "Zheng Wei Lim, Ivan Titov",
+  "excerpt": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimen…",
+  "image": null,
+  "id": "2020c59aad54",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "WSDM Cup: Writing Agents for Community Notes",
+  "url": "https://arxiv.org/abs/2612.39668v1",
+  "publishedAt": "2026-12-23T18:20:43.000Z",
+  "author": "Brad Miller, Nikil Selvam, Jay Baxter, Jiansong Chao, Soham De, Sophie Hilgard, Haiwen Li, Michiel Bakker, Keith Colema…",
+  "excerpt": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two senten…",
+  "image": null,
+  "id": "d05313192d9c",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [
+   "Google",
+   "Meta",
+   "TikTok"
+  ],
+  "technologies": [],
+  "tags": [
+   "Google",
+   "Meta",
+   "TikTok"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+  "url": "https://arxiv.org/abs/2612.39664v1",
+  "publishedAt": "2026-12-23T18:18:18.000Z",
+  "author": "Leon Swazinna, Elisabeth Kirsten, Bruno Demattos Nogueira, Asja Fischer, Muhammad Bilal Zafar",
+  "excerpt": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$ values. Our analysis reveals a sharp disconnect betwee…",
+  "image": null,
+  "id": "37d4b7a32e1d",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+  "url": "https://arxiv.org/abs/2612.39660v1",
+  "publishedAt": "2026-12-23T18:17:13.000Z",
+  "author": "Yang Liu, Florian Pinel, Li Wan, Ming Sun, Ankur Bansal, Surya Appini, Yiteng Huang, Yong Xu, Yangyang Shi, Saurabh Ady…",
+  "excerpt": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal ev…",
+  "image": null,
+  "id": "8d8ff5101fc3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+  "url": "https://arxiv.org/abs/2612.39658v1",
+  "publishedAt": "2026-12-23T18:15:34.000Z",
+  "author": "Sanjeev Manivannan, Vinay Chennamolla, Sharanya Gupta Shathavelli, Ashish Reddy Tummuri",
+  "excerpt": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is surface, including points no frame saw. We start with a small encoder that combines views using onl…",
+  "image": null,
+  "id": "d64445b58670",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+  "url": "https://arxiv.org/abs/2612.39656v1",
+  "publishedAt": "2026-12-23T18:15:10.000Z",
+  "author": "Farhad Pourkamali-Anaraki, Nisar R. Ahmed",
+  "excerpt": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we…",
+  "image": null,
+  "id": "83a4d8a0786f",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+  "url": "https://arxiv.org/abs/2612.39655v1",
+  "publishedAt": "2026-12-23T18:14:45.000Z",
+  "author": "Kevin McNamara",
+  "excerpt": "Contemporary artificial intelligence systems compress the surface regularities of human-generated data and continue them with remarkable fluency, yet routinely generate plausible but fabricated content. Recent theoretical work has hardened this into formal bounds: calibrated language models must hallucinate at rates bounded below by training-data singleton statistics; generative error is at least…",
+  "image": null,
+  "id": "37d6ffac4a9e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "publishedAt": "2026-12-23T18:12:10.000Z",
+  "author": "Zack Whittaker",
+  "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+  "image": null,
+  "id": "c5422d67a938",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "arxiv",
+  "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+  "url": "https://arxiv.org/abs/2612.39637v1",
+  "publishedAt": "2026-12-23T18:03:57.000Z",
+  "author": "Yuyang Liu, Meng Cao, Jian Zhang, Haoze Zhao",
+  "excerpt": "Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Common multi-VLM uncertainty scores compress this evidence into scalar agreement, even though the same m…",
+  "image": null,
+  "id": "dc010468f5c2",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "llm"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem"
+  ],
+  "tags": [
+   "Modelos de linguagem"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Hundreds of papers include randomly generated data",
+  "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+  "publishedAt": "2026-12-23T17:50:51.000Z",
+  "author": "Matt von Hippel",
+  "excerpt": "Only a subset of cases present the random data as genuine, though.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+  "id": "248827a19488",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "publishedAt": "2026-12-23T17:46:50.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 478,
+  "id": "2e81f23ff368",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 39
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+  "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+  "publishedAt": "2026-12-23T17:22:03.000Z",
+  "author": "Ashley Belanger",
+  "excerpt": "Feared China crackdown on rare earths could slow chip production globally.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+  "id": "c5d3ce685068",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Roku's home screen is recommending Fox apps following acquisition",
+  "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+  "publishedAt": "2026-12-23T17:20:38.000Z",
+  "author": "Scharon Harding",
+  "excerpt": "Users can opt out of recommendations.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+  "id": "4ccb4f90f952",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Train schedule board derails to demand an update",
+  "url": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
+  "publishedAt": "2026-12-23T17:20:09.000Z",
+  "author": "Richard Speed",
+  "excerpt": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
+  "image": "https://image.theregister.com/?imageId=5318291&width=800",
+  "id": "bcd7f8aa99fe",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software"
+  ],
+  "companies": [],
+  "technologies": [
+   "Windows"
+  ],
+  "tags": [
+   "Windows"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 35
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Shellvetica",
+  "url": "https://eieio.games/shellvetica/",
+  "publishedAt": "2026-12-23T17:13:48.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 1261,
+  "id": "5bd99d32468b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "mittr",
+  "title": "The problem with crop-based jet fuel",
+  "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+  "publishedAt": "2026-12-23T17:00:00.000Z",
+  "author": "Casey Crownhart",
+  "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+  "image": null,
+  "id": "077a1f90baac",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "mittr",
+  "title": "See the data behind our investigation of deaths at the border",
+  "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+  "publishedAt": "2026-12-23T17:00:00.000Z",
+  "author": "James O'Donnell",
+  "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+  "image": null,
+  "id": "a723f5ee3769",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "mittr",
+  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+  "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+  "publishedAt": "2026-12-23T17:00:00.000Z",
+  "author": "Lillian Perlmutter, James O'Donnell",
+  "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+  "id": "b175221c2e05",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "publishedAt": "2026-12-23T16:43:29.000Z",
+  "author": "Sarah Perez",
+  "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+  "image": null,
+  "id": "a7524814d28b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "ciberseguranca",
+   "cloud"
+  ],
+  "companies": [
+   "Cloudflare"
+  ],
+  "technologies": [],
+  "tags": [
+   "Cloudflare"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 45
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Beating optimized CUDA with ordinary Rust",
+  "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "publishedAt": "2026-12-23T16:29:20.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 409,
+  "id": "66afeb9eb35e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "nvidia-hardware",
+   "programacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Rust"
+  ],
+  "tags": [
+   "Rust"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 42
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "US AI regulations, from principles to (a lack of) actions",
+  "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+  "publishedAt": "2026-12-23T16:01:07.000Z",
+  "author": "John Timmer",
+  "excerpt": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+  "id": "00c6b5b8fed3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 39
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+  "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+  "publishedAt": "2026-12-23T15:34:47.000Z",
+  "author": "Eric Berger",
+  "excerpt": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
+  "id": "512fb54ecdf2",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 39
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+  "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+  "publishedAt": "2026-12-23T15:30:14.000Z",
+  "author": "Robert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron",
+  "excerpt": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+  "id": "e12fef7a3ab5",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 24
+ },
+ {
+  "sourceId": "googleresearch",
+  "title": "Transforming raw NMR spectra into precise molecular structures",
+  "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+  "publishedAt": "2026-12-23T15:21:10.000Z",
+  "author": null,
+  "excerpt": "General Science",
+  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
+  "id": "bf066db5dfbc",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao"
+  ],
+  "companies": [
+   "Google"
+  ],
+  "technologies": [],
+  "tags": [
+   "Google"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 34
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Slate starts truck production, says deliveries will start in 2026",
+  "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+  "publishedAt": "2026-12-23T14:41:35.000Z",
+  "author": "Jonathan M. Gitlin",
+  "excerpt": "Now it’s time to see how many of those preorders turn into real orders.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+  "id": "024d4da340e8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 24
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+  "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+  "publishedAt": "2026-12-23T14:24:32.000Z",
+  "author": "Kirsten Korosec",
+  "excerpt": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+  "image": null,
+  "id": "dbf4eec769d7",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [
+   "Uber"
+  ],
+  "technologies": [
+   "Condução autónoma"
+  ],
+  "tags": [
+   "Uber",
+   "Condução autónoma"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 49
+ },
+ {
+  "sourceId": "theregister",
+  "title": "SpaceX ticks full recovery off its Starship list",
+  "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+  "publishedAt": "2026-12-23T14:12:53.000Z",
+  "author": "Richard Speed",
+  "excerpt": "Catch a falling Starship, and then launch it again",
+  "image": "https://image.theregister.com/?imageId=5318276&width=800",
+  "id": "bd17abfe7045",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [
+   "SpaceX"
+  ],
+  "technologies": [],
+  "tags": [
+   "SpaceX"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 34
+ },
+ {
+  "sourceId": "mittr",
+  "title": "The Download: Science’s existential AI crisis and the right to know",
+  "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+  "publishedAt": "2026-12-23T13:10:00.000Z",
+  "author": "Thomas Macaulay",
+  "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+  "id": "dadf51b10417",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 38
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+  "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+  "publishedAt": "2026-12-23T13:03:36.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 37,
+  "id": "4d01307d05e3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 14
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Former Acorn bigwig on taking the BBC Micro to market",
+  "url": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
+  "publishedAt": "2026-12-23T13:03:00.000Z",
+  "author": "Richard Speed",
+  "excerpt": "It was acceptable in the '80s: Imagine being tasked with explaining what this mysterious beeping box could actually do...",
+  "image": "https://image.theregister.com/?imageId=183275&width=800",
+  "id": "0b68e73e29b9",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 13
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+  "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+  "publishedAt": "2026-12-23T12:00:55.000Z",
+  "author": "Wyatt Myskow and Liza Gross",
+  "excerpt": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
+  "id": "87fb72a10355",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 23
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Ars Technica's top video games of 2026",
+  "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+  "publishedAt": "2026-12-23T12:00:48.000Z",
+  "author": "Kyle Orland",
+  "excerpt": "Wait, were there games released this year that weren't GTA VI?",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
+  "id": "4a388450f46a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 23
+ },
+ {
+  "sourceId": "wired",
+  "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+  "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "author": "Julian Chokkattu",
+  "excerpt": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+  "image": "https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg",
+  "id": "cd08e5eb93d6",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 13
+ },
+ {
+  "sourceId": "wired",
+  "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+  "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+  "publishedAt": "2026-12-23T11:45:00.000Z",
+  "author": "Becky Ferreira",
+  "excerpt": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+  "image": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/master/pass/Sceye%20ST1%20Lauch%206.jpg",
+  "id": "63cb8af66b1a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 12
+ },
+ {
+  "sourceId": "wired",
+  "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
+  "url": "https://www.wired.com/story/best-unlimited-phone-plans/",
+  "publishedAt": "2026-12-23T11:30:00.000Z",
+  "author": "Matthew Korfhage",
+  "excerpt": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
+  "image": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png",
+  "id": "6b88e2614dd1",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 12
+ },
+ {
+  "sourceId": "wired",
+  "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+  "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+  "publishedAt": "2026-12-23T11:00:00.000Z",
+  "author": "Andy Greenberg",
+  "excerpt": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+  "image": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg",
+  "id": "e3cd27879835",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "wired",
+  "title": "The Waymo Wars Are Just Beginning",
+  "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+  "publishedAt": "2026-12-23T11:00:00.000Z",
+  "author": "Aarian Marshall",
+  "excerpt": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+  "image": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
+  "id": "03e35d259b13",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [
+   "Google"
+  ],
+  "technologies": [
+   "Condução autónoma"
+  ],
+  "tags": [
+   "Google",
+   "Condução autónoma"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "wired",
+  "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+  "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
+  "publishedAt": "2026-12-23T10:45:00.000Z",
+  "author": "Verity Burns",
+  "excerpt": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
+  "image": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg",
+  "id": "56f966c7e87a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 12
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
+  "url": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
+  "publishedAt": "2026-12-23T10:35:00.000Z",
+  "author": "Andy Pavlo",
+  "excerpt": "The next in our series of festive database solutions for Christmas present delivery",
+  "image": "https://image.theregister.com/?imageId=4094220&width=800",
+  "id": "25799bb1aaa0",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [
+   "Bases de dados"
+  ],
+  "tags": [
+   "Bases de dados"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 32
+ },
+ {
+  "sourceId": "wired",
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "publishedAt": "2026-12-23T10:30:00.000Z",
+  "author": "Amiee Flynn-Curran",
+  "excerpt": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+  "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+  "id": "30d9ccbdd86e",
+  "coverage": 2,
+  "alsoIn": [
+   {
+    "sourceId": "hackernews",
+    "id": "30d9ccbdd86e",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+   }
+  ],
+  "points": 162,
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 57
+ },
+ {
+  "sourceId": "mittr",
+  "title": "This astrophysicist’s techniques could reveal the very first stars",
+  "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+  "publishedAt": "2026-12-23T10:00:00.000Z",
+  "author": "Jonathan O'Callaghan",
+  "excerpt": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+  "image": null,
+  "id": "1b1a10f209fe",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "wired",
+  "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+  "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+  "publishedAt": "2026-12-23T10:00:00.000Z",
+  "author": "Boone Ashworth",
+  "excerpt": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+  "image": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
+  "id": "a92f078fddcc",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "deepmind",
+   "meta-ai",
+   "agentes",
+   "big-tech",
+   "hardware"
+  ],
+  "companies": [
+   "Google",
+   "Meta"
+  ],
+  "technologies": [
+   "Agentes de IA",
+   "Realidade virtual"
+  ],
+  "tags": [
+   "Google",
+   "Meta",
+   "Agentes de IA",
+   "Realidade virtual"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "theregister",
+  "title": "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
+  "url": "https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382",
+  "publishedAt": "2026-12-23T09:30:00.000Z",
+  "author": "Richard Speed",
+  "excerpt": "Brit innovations from a London suburb. And Windows XP",
+  "image": "https://image.theregister.com/?imageId=5317386&width=800",
+  "id": "23a96d433c39",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software"
+  ],
+  "companies": [],
+  "technologies": [
+   "Windows"
+  ],
+  "tags": [
+   "Windows"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 32
+ },
+ {
+  "sourceId": "wired",
+  "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+  "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+  "publishedAt": "2026-12-23T07:00:00.000Z",
+  "author": "Isabella Ward",
+  "excerpt": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+  "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
+  "id": "03c263a7ed73",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 11
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Community Sans: an average of crowdsourced handwriting",
+  "url": "https://communitysans.com/",
+  "publishedAt": "2026-12-23T01:25:21.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 68,
+  "id": "2dbab0ecf761",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 11
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "ChromaType: Syntax Highlighting Baked into the Font",
+  "url": "https://paulirish.github.io/chromatype/",
+  "publishedAt": "2026-12-23T00:25:44.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 104,
+  "id": "c52745ebd561",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 12
+ },
+ {
+  "sourceId": "openai",
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "author": null,
+  "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "image": null,
+  "id": "47c8b3394061",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 38
+ },
+ {
+  "sourceId": "openai",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "author": null,
+  "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+  "image": null,
+  "id": "11af01232ac1",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai",
+   "agentes"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "OpenAI",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 43
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Anatomy of a Shakespeare Discovery",
+  "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+  "publishedAt": "2026-12-22T23:19:21.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 8,
+  "id": "0a7badb69a58",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 4
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+  "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+  "publishedAt": "2026-12-22T23:14:44.000Z",
+  "author": "Eric Berger",
+  "excerpt": "Historically, NASA has moved quickly to address issues with the cooling system.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+  "id": "ed7cb61d5d3f",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 32
+ },
+ {
+  "sourceId": "theregister",
+  "title": "If someone you love is freaking out about AI, have them read this article",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+  "publishedAt": "2026-12-22T22:48:00.000Z",
+  "author": "Matt Rosoff",
+  "excerpt": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+  "image": "https://image.theregister.com/?imageId=5318243&width=800",
+  "id": "0dd315ff7082",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 22
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+  "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+  "publishedAt": "2026-12-22T22:30:19.000Z",
+  "author": "Stephen Clark",
+  "excerpt": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+  "id": "13f241aff3d8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [
+   "SpaceX"
+  ],
+  "technologies": [],
+  "tags": [
+   "SpaceX"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 37
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "Ugly (But Fast) Dot Product",
+  "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+  "publishedAt": "2026-12-22T21:57:43.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 107,
+  "id": "b7a021483c3a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 11
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "publishedAt": "2026-12-22T21:13:30.000Z",
+  "author": "Sarah Perez",
+  "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "image": null,
+  "id": "41bdf147202e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "startups"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 31
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+  "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+  "publishedAt": "2026-12-22T20:54:28.000Z",
+  "author": "Jeremy Hsu",
+  "excerpt": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+  "id": "c11e49ad82d8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [
+   "Robótica"
+  ],
+  "tags": [
+   "Robótica"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 36
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "AI agents are asking questions about their consciousness",
+  "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "publishedAt": "2026-12-22T20:43:51.000Z",
+  "author": "Amanda Silberling",
+  "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+  "image": null,
+  "id": "e4e87d03088c",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "agentes"
+  ],
+  "companies": [],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 36
+ },
+ {
+  "sourceId": "arstechnica",
+  "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+  "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+  "publishedAt": "2026-12-22T20:30:45.000Z",
+  "author": "Nick Indge",
+  "excerpt": "The privilege escalation flaw dates back to December 2018.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+  "id": "3153649e04b8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software",
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [
+   "Linux"
+  ],
+  "tags": [
+   "Linux"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 36
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+  "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+  "publishedAt": "2026-12-22T19:20:23.000Z",
+  "author": "Tobias Mann",
+  "excerpt": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
+  "image": "https://image.theregister.com/?imageId=5318216&width=800",
+  "id": "48e3de7ef2cc",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 21
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "New Inkling Interaction Model",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "publishedAt": "2026-12-22T19:03:56.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 174,
+  "id": "2681d5c6d9d8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 12
+ },
+ {
+  "sourceId": "openai",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "publishedAt": "2026-12-22T19:00:00.000Z",
+  "author": null,
+  "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "image": null,
+  "id": "aeb6ccc70b9b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai",
+   "llm"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 36
+ },
+ {
+  "sourceId": "wired",
+  "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+  "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+  "publishedAt": "2026-12-22T18:00:43.000Z",
+  "author": "Lily Hay Newman",
+  "excerpt": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+  "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
+  "id": "45c337c07293",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "anthropic",
+   "programacao",
+   "llm",
+   "software",
+   "ciberseguranca"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "technologies": [
+   "Código aberto"
+  ],
+  "tags": [
+   "Anthropic",
+   "Código aberto"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "The PalmPilot was a software wonderland–no app store required",
+  "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+  "publishedAt": "2026-12-22T17:40:08.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 269,
+  "id": "a93cfa8b343c",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 27
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "White-tailed deer glow under UV light, generating photoluminescence",
+  "url": "https://news.uga.edu/glowing-deer/",
+  "publishedAt": "2026-12-22T17:27:32.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 21,
+  "id": "126ac6d614fb",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 4
+ },
+ {
+  "sourceId": "wired",
+  "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+  "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+  "publishedAt": "2026-12-22T17:27:10.000Z",
+  "author": "Lauren Goode",
+  "excerpt": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+  "image": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg",
+  "id": "73359f3f602d",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware",
+   "startups"
+  ],
+  "companies": [
+   "Intel"
+  ],
+  "technologies": [],
+  "tags": [
+   "Intel"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+  "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+  "publishedAt": "2026-12-22T17:21:13.000Z",
+  "author": "Kirsten Korosec",
+  "excerpt": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+  "image": null,
+  "id": "75e8643f4ca9",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [
+   "Uber"
+  ],
+  "technologies": [
+   "Condução autónoma"
+  ],
+  "tags": [
+   "Uber",
+   "Condução autónoma"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "publishedAt": "2026-12-22T16:41:50.000Z",
+  "author": "Sarah Perez",
+  "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "image": null,
+  "id": "a69e19d160c2",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "agentes",
+   "hardware",
+   "programacao"
+  ],
+  "companies": [
+   "Apple"
+  ],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Apple",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+  "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+  "publishedAt": "2026-12-22T16:36:21.000Z",
+  "author": "Aisha Malik",
+  "excerpt": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+  "image": null,
+  "id": "0573e50387a2",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 15
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Microsoft summons the ghost of Windows XP to close out 2026",
+  "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+  "publishedAt": "2026-12-22T16:05:00.000Z",
+  "author": "Richard Speed",
+  "excerpt": "Bliss, bloom ... or just boom, as far as Windows is concerned",
+  "image": "https://image.theregister.com/?imageId=5318164&width=800",
+  "id": "b63f5ba4aeb2",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software",
+   "big-tech"
+  ],
+  "companies": [
+   "Microsoft"
+  ],
+  "technologies": [
+   "Windows"
+  ],
+  "tags": [
+   "Microsoft",
+   "Windows"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Memory-centric design helps AI data centers work smarter, not harder",
+  "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
+  "publishedAt": "2026-12-22T16:00:00.000Z",
+  "author": "Mrinal Kochar",
+  "excerpt": "PARTNER CONTENT: A new center of gravity",
+  "image": "https://image.theregister.com/?imageId=5317248&width=800",
+  "id": "d333bcfbcf12",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "nvidia-hardware",
+   "cloud"
+  ],
+  "companies": [],
+  "technologies": [
+   "Centros de dados"
+  ],
+  "tags": [
+   "Centros de dados"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "googleresearch",
+  "title": "Embedding-free topic discovery in Google Shopping",
+  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "publishedAt": "2026-12-22T15:57:40.000Z",
+  "author": null,
+  "excerpt": "Machine Intelligence",
+  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+  "id": "42986ca7bf65",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "big-tech"
+  ],
+  "companies": [
+   "Google"
+  ],
+  "technologies": [],
+  "tags": [
+   "Google"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "publishedAt": "2026-12-22T15:45:15.000Z",
+  "author": "Sarah Perez",
+  "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "image": null,
+  "id": "6c04f1d75921",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Meta"
+  ],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Meta",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Are we in the middle of the next crypto war?",
+  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "publishedAt": "2026-12-22T15:00:00.000Z",
+  "author": "Lucas Ropek",
+  "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+  "image": null,
+  "id": "520c04e3cccb",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+  "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+  "publishedAt": "2026-12-22T15:00:00.000Z",
+  "author": "Tobias Mann",
+  "excerpt": "Meet Rambler Bench",
+  "image": "https://image.theregister.com/?imageId=5318065&width=800",
+  "id": "21ea1f2787ba",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "investigacao",
+   "hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+  "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+  "publishedAt": "2026-12-22T14:16:13.000Z",
+  "author": "Carly Page",
+  "excerpt": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
+  "image": "https://image.theregister.com/?imageId=5318169&width=800",
+  "id": "16df81d2b981",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Google",
+   "Microsoft"
+  ],
+  "technologies": [],
+  "tags": [
+   "Google",
+   "Microsoft"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "deepmind",
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "publishedAt": "2026-12-22T14:02:46.000Z",
+  "author": null,
+  "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+  "id": "05b4320b4b5f",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "deepmind",
+   "agentes",
+   "big-tech"
+  ],
+  "companies": [
+   "Google"
+  ],
+  "technologies": [
+   "Agentes de IA"
+  ],
+  "tags": [
+   "Google",
+   "Agentes de IA"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "techcrunch",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "publishedAt": "2026-12-22T13:33:18.000Z",
+  "author": "Jagmeet Singh",
+  "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+  "image": null,
+  "id": "8623c0de10b7",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Meta"
+  ],
+  "technologies": [],
+  "tags": [
+   "Meta"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 35
+ },
+ {
+  "sourceId": "theregister",
+  "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+  "publishedAt": "2026-12-22T13:30:00.000Z",
+  "author": "Dan Robinson",
+  "excerpt": "Britain's reliance on taxing wages for revenue could backfire if enough workers get replaced by AI in future",
+  "image": "https://image.theregister.com/?imageId=5239850&width=800",
+  "id": "6e097b93af83",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "theregister",
+  "title": "ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load",
+  "url": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
+  "publishedAt": "2026-12-22T13:21:56.000Z",
+  "author": "Richard Speed",
+  "excerpt": "The space station might get extended to 2032, and, oh dear, the cooling system has broken down again",
+  "image": "https://image.theregister.com/?imageId=5313436&width=800",
+  "id": "fdd7684dc0c8",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "mittr",
+  "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+  "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+  "publishedAt": "2026-12-22T13:10:00.000Z",
+  "author": "Thomas Macaulay",
+  "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+  "id": "c79ba50963ca",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "theregister",
+  "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
+  "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+  "publishedAt": "2026-12-22T12:32:00.000Z",
+  "author": "Carly Page",
+  "excerpt": "Why? Warning: You'll groan. Department was mid-migration so it thought it should JUST WAIT FOR THE NEW SYSTEM",
+  "image": "https://image.theregister.com/?imageId=4094072&width=800",
+  "id": "0c3e3d544188",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 5
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+  "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+  "publishedAt": "2026-12-22T12:18:08.000Z",
+  "author": "Carly Page",
+  "excerpt": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+  "image": "https://image.theregister.com/?imageId=5318137&width=800",
+  "id": "d0a2b7e81b64",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "hardware",
+   "ciberseguranca",
+   "big-tech"
+  ],
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI",
+   "Apple"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "theregister",
+  "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+  "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+  "publishedAt": "2026-12-22T12:02:00.000Z",
+  "author": "Richard Speed",
+  "excerpt": "Whoa, we're halfway there...",
+  "image": "https://image.theregister.com/?imageId=5318105&width=800",
+  "id": "b78a3e6b6803",
+  "coverage": 2,
+  "alsoIn": [
+   {
+    "sourceId": "techcrunch",
+    "id": "574296909e61",
+    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+   }
+  ],
+  "category": "tecnologia",
+  "subcategories": [
+   "ciencia"
+  ],
+  "companies": [
+   "SpaceX"
+  ],
+  "technologies": [],
+  "tags": [
+   "SpaceX"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "wired",
+  "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
+  "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "author": "Julian Chokkattu",
+  "excerpt": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
+  "image": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg",
+  "id": "a8c900792c19",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 5
+ },
+ {
+  "sourceId": "openai",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "author": null,
+  "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "image": null,
+  "id": "c0efd3bb69fc",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 35
+ },
+ {
+  "sourceId": "wired",
+  "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+  "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+  "publishedAt": "2026-12-22T11:30:00.000Z",
+  "author": "Aarian Marshall",
+  "excerpt": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+  "image": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
+  "id": "6ac4fd8f5d48",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 5
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+  "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+  "publishedAt": "2026-12-22T11:26:00.000Z",
+  "author": "Carly Page",
+  "excerpt": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+  "image": "https://image.theregister.com/?imageId=5308391&width=800",
+  "id": "83afe7d8f4c9",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Microsoft"
+  ],
+  "technologies": [],
+  "tags": [
+   "Microsoft"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "wired",
+  "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+  "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+  "publishedAt": "2026-12-22T11:15:00.000Z",
+  "author": "Molly Knight Raskin",
+  "excerpt": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+  "image": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg",
+  "id": "aeeb33e28dca",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 5
+ },
+ {
+  "sourceId": "wired",
+  "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+  "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+  "publishedAt": "2026-12-22T11:00:00.000Z",
+  "author": "David Gilbert",
+  "excerpt": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+  "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
+  "id": "ebeac081449d",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 5
+ },
+ {
+  "sourceId": "wired",
+  "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+  "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+  "publishedAt": "2026-12-22T11:00:00.000Z",
+  "author": "Angela Watercutter",
+  "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+  "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+  "id": "083b665dec9b",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "wired",
+  "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+  "url": "https://www.wired.com/review/amflow-tl-carbon/",
+  "publishedAt": "2026-12-22T10:45:00.000Z",
+  "author": "Stephanie Pearson",
+  "excerpt": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+  "image": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
+  "id": "744213554f48",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "startups"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+  "publishedAt": "2026-12-22T10:34:00.000Z",
+  "author": "Lindsay Clark",
+  "excerpt": "The 'more eyes on the code' idea is amplified with LLMs",
+  "image": "https://image.theregister.com/?imageId=240906&width=800",
+  "id": "4d86a1fa2120",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "programacao"
+  ],
+  "companies": [],
+  "technologies": [
+   "Modelos de linguagem",
+   "Código aberto",
+   "Bases de dados"
+  ],
+  "tags": [
+   "Modelos de linguagem",
+   "Código aberto",
+   "Bases de dados"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "mittr",
+  "title": "AI in science: 5 existential questions, answered",
+  "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "publishedAt": "2026-12-22T10:00:00.000Z",
+  "author": "Daniel Grushkin",
+  "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+  "id": "936530825d2e",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "software",
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [
+   "Robótica",
+   "Android"
+  ],
+  "tags": [
+   "Robótica",
+   "Android"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 40
+ },
+ {
+  "sourceId": "mittr",
+  "title": "MIT Technology Review’s most popular stories of 2026",
+  "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+  "publishedAt": "2026-12-22T10:00:00.000Z",
+  "author": "The Editors",
+  "excerpt": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+  "image": null,
+  "id": "e928bb520a50",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 15
+ },
+ {
+  "sourceId": "wired",
+  "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+  "url": "https://www.wired.com/review/pebble-time-2/",
+  "publishedAt": "2026-12-22T10:00:00.000Z",
+  "author": "Julian Chokkattu",
+  "excerpt": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+  "image": "https://media.wired.com/photos/6b240bfd76ab80bf72084782/master/pass/DSC_0773.jpg",
+  "id": "738e5e4356f6",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "programacao",
+   "ciencia"
+  ],
+  "companies": [],
+  "technologies": [
+   "Código aberto"
+  ],
+  "tags": [
+   "Código aberto"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Zero coal in prod: Nine nines SLA uptime for Santa",
+  "url": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
+  "publishedAt": "2026-12-22T09:30:00.000Z",
+  "author": "Luigi Nardi",
+  "excerpt": "The next in our series of festive database solutions for Christmas present delivery",
+  "image": "https://image.theregister.com/?imageId=250810&width=800",
+  "id": "b182747a34e3",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [
+   "Bases de dados"
+  ],
+  "tags": [
+   "Bases de dados"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "theregister",
+  "title": "The missing middle of AI infrastructure",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+  "publishedAt": "2026-12-22T09:00:00.000Z",
+  "author": "xFusion",
+  "excerpt": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+  "image": "https://image.theregister.com/?imageId=5317765&width=800",
+  "id": "f4f7a17e9026",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "nvidia-hardware"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "hackernews",
+  "title": "We are entering the software singularity",
+  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "publishedAt": "2026-12-22T00:22:44.000Z",
+  "author": null,
+  "excerpt": "",
+  "image": null,
+  "points": 844,
+  "id": "e5f811cdf98a",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "software"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+  "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+  "publishedAt": "2026-12-22T00:02:45.000Z",
+  "author": "Jessica Lyons",
+  "excerpt": "All of those 'we don't hurt people' claims seem a little suspect",
+  "image": "https://image.theregister.com/?imageId=252487&width=800",
+  "id": "86cdb976c345",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [
+   "big-tech"
+  ],
+  "companies": [
+   "Google"
+  ],
+  "technologies": [],
+  "tags": [
+   "Google"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "openai",
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "author": null,
+  "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "image": null,
+  "id": "28d968d7b7b0",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [],
+  "tags": [
+   "OpenAI"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 35
+ },
+ {
+  "sourceId": "theregister",
+  "title": "Anthropic's AI-first language rattles suspicious programmers",
+  "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+  "publishedAt": "2026-12-21T22:07:38.000Z",
+  "author": "Joab Jackson",
+  "excerpt": "Rattle aims to cut down on bugs with contracts, but haters gonna hate",
+  "image": "https://image.theregister.com/?imageId=5318068&width=800",
+  "id": "52cf1354c731",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "anthropic"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "technologies": [],
+  "tags": [
+   "Anthropic"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "wired",
+  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+  "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+  "publishedAt": "2026-12-21T21:52:38.000Z",
+  "author": "Paresh Dave",
+  "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+  "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+  "id": "a64fad56fc88",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "nvidia-hardware",
+   "hardware"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "technologies": [],
+  "tags": [
+   "Nvidia"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 25
+ },
+ {
+  "sourceId": "theregister",
+  "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+  "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+  "publishedAt": "2026-12-21T21:18:51.000Z",
+  "author": "Jessica Lyons",
+  "excerpt": "The model is the problem and the solution",
+  "image": "https://image.theregister.com/?imageId=5318062&width=800",
+  "id": "5b4bfe7cf536",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai",
+   "llm",
+   "ciberseguranca"
+  ],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 20
+ },
+ {
+  "sourceId": "mittr",
+  "title": "Why biologists sense an AI reckoning ahead",
+  "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "publishedAt": "2026-12-21T19:26:41.000Z",
+  "author": "James O'Donnell",
+  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+  "image": null,
+  "id": "10f7e4f30134",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "ciencia",
+   "anthropic",
+   "llm"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "technologies": [],
+  "tags": [
+   "Anthropic"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 35
+ },
+ {
+  "sourceId": "theregister",
+  "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+  "publishedAt": "2026-12-21T19:22:25.000Z",
+  "author": "Tobias Mann",
+  "excerpt": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more",
+  "image": "https://image.theregister.com/?imageId=249462&width=800",
+  "id": "d3180f7d1240",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "ia",
+  "subcategories": [
+   "openai",
+   "hardware"
+  ],
+  "companies": [
+   "OpenAI"
+  ],
+  "technologies": [
+   "Robótica",
+   "GPU"
+  ],
+  "tags": [
+   "OpenAI",
+   "Robótica",
+   "GPU"
+  ],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 30
+ },
+ {
+  "sourceId": "wired",
+  "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+  "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+  "publishedAt": "2026-12-21T18:11:26.000Z",
+  "author": "David Gilbert",
+  "excerpt": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+  "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
+  "id": "96ae028f4403",
+  "coverage": 1,
+  "alsoIn": [],
+  "category": "tecnologia",
+  "subcategories": [],
+  "companies": [],
+  "technologies": [],
+  "tags": [],
+  "fetchedAt": "2026-12-24T17:42:56.810Z",
+  "relevance": 5
+ }
+]

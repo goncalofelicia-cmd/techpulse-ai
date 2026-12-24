@@ -1,6 +1,6 @@
 # TechPulse AI — Documento de desenho (v1)
 
-Data: 2026-12-17 · Estado: proposta para aprovação
+Data: 2026-12-17 · Estado: aprovado
 
 ## 1. Intenção
 
@@ -104,6 +104,8 @@ techpulse-ai/
       gemini.js       # opcional, plano gratuito
       groq.js         # opcional, plano gratuito
       ollama.js       # opcional, modelo local (só ao correr no PC)
+    quality.js        # afastar promoções e listas de compras
+    dictionaries.js   # palavras para classificar
     store.js          # ler/gravar JSON
     run.js            # orquestra tudo
   site/
@@ -121,13 +123,12 @@ techpulse-ai/
 - `data/articles.json` — notícias dos últimos 30 dias. Cada uma: `id` (hash do URL normalizado),
   `title`, `url`, `source`, `author?`, `publishedAt`, `fetchedAt`, `image?`, `excerpt` (do feed, curto),
   `category`, `subcategories[]`, `companies[]`, `technologies[]`, `tags[]`, `relevance`,
-  `coverage` (nº de fontes que deram a mesma notícia), `alsoIn[]` (outras fontes), `ai?`
+  `coverage` (nº de fontes que deram a mesma notícia), `alsoIn[]` (as outras: fonte, id e link), `ai?`
   (`summary`, `keyPoints[]`, `context`, `impact`, `explain`, `facts[]`, `claims[]`, `predictions[]`, `model`, `generatedAt`).
 - `data/daily/AAAA-MM-DD.json` + `data/daily/index.json` — arquivo de resumos diários.
 - `data/trends.json` — temas, contagem 24 h vs média 7 dias, notícias ligadas.
 - `data/sources.json` — por fonte: última tentativa, último sucesso, nº de itens, erro.
 - `data/meta.json` — hora da última atualização, versão, se a IA estava ativa.
-- `pipeline/state/seen.json` — ids já processados (60 dias) para não repetir trabalho nem gastar IA.
 
 Prevenção de duplicados: `id` por URL normalizado (sem `utm_*`, `ref`, barra final, `www`),
 mais agrupamento por semelhança de títulos entre fontes.
@@ -184,11 +185,8 @@ fontes que cobrem a mesma notícia (não há contagem de visitas).
 
 ## 9. Fontes
 
-A verificar na Fase de recolha (feed oficial a funcionar): Hacker News (API Algolia), TechCrunch,
-The Verge, Ars Technica, MIT Technology Review, Wired, The Register, Google AI Blog, OpenAI News,
-NVIDIA (newsroom/blog), Microsoft Research, Google DeepMind, arXiv (cs.AI, cs.LG, cs.CL).
-Fontes sem feed oficial (provavelmente Anthropic) ficam documentadas como não integradas — não se
-faz scraping. Novas fontes = uma linha em `sources.js`.
+Verificadas em 24 de dezembro de 2026: 15 fontes a funcionar. Só a Anthropic não tem feed oficial e fica de fora.
+Lista completa e notas em `docs/fontes.md`.
 
 ## 10. Agendamento e publicação
 
@@ -202,14 +200,14 @@ faz scraping. Novas fontes = uma linha em `sources.js`.
 
 ## 11. Como vamos trabalhar (aprender)
 
-Cada fase: (1) explico o conceito e as decisões, (2) monto o esqueleto e a configuração,
-(3) o autor escreve as peças centrais com pistas, (4) revejo e corrigimos juntos.
+O Claude escreve o código e explica-o em palavras simples. O autor corre os comandos, avalia os resultados,
+faz os commits, cria as contas e toma as decisões.
 
 0. Preparar: instalar Node 24 LTS, conta GitHub, criar repositório. *(autor)*
-1. Fontes e recolha: ler um feed, formato comum. *(autor escreve o parser de um feed)*
-2. Limpeza, frescura e deduplicação + primeiros testes. *(autor escreve normalização de URL)*
-3. Classificação e relevância. *(autor escreve as regras de pontuação)*
-4. Site: layout, tema, cartões, página inicial. *(autor faz o cartão de notícia)*
+1. Fontes e recolha: ler um feed, formato comum.
+2. Limpeza, frescura e deduplicação + primeiros testes.
+3. Classificação e relevância.
+4. Site: layout, tema, cartões, página inicial.
 5. Restantes páginas, filtros, pesquisa, favoritos/histórico.
 6. IA: interface, fornecedor gratuito, validação. *(autor cria a chave gratuita)*
 7. Tendências e Daily.

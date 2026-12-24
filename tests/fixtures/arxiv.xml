@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dados de TESTE: não são artigos reais e nunca aparecem no site. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry>
+    <id>http://arxiv.org/abs/0000.00001v1</id>
+    <title>Artigo de teste</title>
+    <published>2026-12-16T18:00:00Z</published>
+    <summary>Resumo científico de teste</summary>
+    <author><name>Ana Exemplo</name></author>
+    <author><name>Rui Exemplo</name></author>
+  </entry>
+</feed>

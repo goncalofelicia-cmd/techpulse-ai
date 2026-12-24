@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dados de TESTE: não são notícias reais e nunca aparecem no site. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Feed Atom de teste</title>
+  <entry>
+    <title type="html">Entrada com published</title>
+    <link rel="self" href="https://example.com/api/1" />
+    <link rel="alternate" href="https://example.com/entrada-1" />
+    <published>2026-12-16T09:00:00+01:00</published>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <author><name>Rui Exemplo</name></author>
+    <summary>Resumo um</summary>
+  </entry>
+  <entry>
+    <title>Entrada só com updated</title>
+    <link href="https://example.com/entrada-2" />
+    <updated>2026-12-15T08:00:00Z</updated>
+    <summary>Resumo dois</summary>
+  </entry>
+</feed>

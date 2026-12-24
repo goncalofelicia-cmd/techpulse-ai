@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dados de TESTE: não são notícias reais e nunca aparecem no site. -->
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Feed RSS de teste</title>
+    <link>https://example.com/</link>
+    <item>
+      <title>Teste com imagem</title>
+      <link>https://example.com/com-imagem</link>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Descrição um&lt;/p&gt;</description>
+      <media:content url="https://example.com/foto.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Teste com autor</title>
+      <link>https://example.com/com-autor</link>
+      <pubDate>Wed, 16 Dec 2026 12:30:00 +0200</pubDate>
+      <dc:creator><![CDATA[Ana Exemplo]]></dc:creator>
+      <description>Descrição dois</description>
+    </item>
+    <item>
+      <title>Teste sem data</title>
+      <link>https://example.com/sem-data</link>
+      <description>Descrição três</description>
+    </item>
+  </channel>
+</rss>

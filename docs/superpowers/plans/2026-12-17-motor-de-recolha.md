@@ -1,9 +1,20 @@
 # TechPulse AI — Plano 1: Motor de recolha (Fases 0–3)
 
-> **Para quem executa:** modo aprendizagem. Em cada tarefa, os passos marcados **[TU]** são
-> escritos pelo autor (com pistas do Claude); os marcados **[EU]** são feitos pelo Claude.
-> Regra geral: o Claude escreve o teste que falha, o autor escreve o código que o faz passar,
-> o Claude revê. Passos com checkbox (`- [ ]`).
+> **Estado:** concluído a 24 de dezembro de 2026. A pedido do autor, o código passou a ser todo escrito
+> pelo Claude; as marcas **[TU]**/**[EU]** abaixo são do plano original.
+
+## O que mudou em relação ao plano
+
+- **Sem `seen.json`:** cada notícia guarda em `alsoIn` as repetidas que absorveu (`{sourceId, id, url}`).
+  Chega para não repetir trabalho, é um ficheiro a menos e permite ao site ligar às outras fontes.
+- **Duplicados por peso das palavras (TF-IDF ≥ 0,35)** em vez de Jaccard ≥ 0,6: com notícias reais, o método
+  inicial juntava só 1 par; os títulos de fontes diferentes raramente têm 60% das palavras iguais.
+- **Números diferentes no título nunca se juntam** (GPT-5 e GPT-6 são notícias diferentes).
+- **Filtro de promoções** (`pipeline/quality.js`): descontos e listas de compras chegavam ao top 10.
+- **Relevância:** −15 pontos se nada na notícia for de tecnologia (ex.: cinema, política).
+- **Categoria decidida pelo título:** menções de passagem a IA no texto não contam.
+- **Autor do Hacker News vazio** quando o link é de outro site: quem partilha não é o autor.
+- Node `>=24.2` (usa `import.meta.main`).
 
 **Objetivo:** um comando `npm run update` que recolhe notícias reais das fontes, limpa, descarta
 antigas, junta duplicados, classifica, pontua e grava `data/*.json`.
@@ -55,12 +66,12 @@ orquestrador `run.js` que recebe `fetch` injetado (para testar sem internet).
 
 **Ficheiros:** criar `package.json`, `.gitignore`, `pipeline/types.js`, `tests/smoke.test.js`
 
-- [ ] **[TU]** Instalar Node.js 24 LTS (nodejs.org) e confirmar: `node -v` → `v24.x`.
-- [ ] **[EU]** `package.json` com `"type":"module"`, `"engines":{"node":">=24"}`, scripts
+- [x] **[TU]** Instalar Node.js 24 LTS (nodejs.org) e confirmar: `node -v` → `v24.x`.
+- [x] **[EU]** `package.json` com `"type":"module"`, `"engines":{"node":">=24"}`, scripts
   `"test": "node --test \"tests/**/*.test.js\""`, `"update": "node pipeline/run.js"`; `.gitignore` com `node_modules/`.
-- [ ] **[TU]** `npm install fast-xml-parser` e `git init` + primeiro commit.
-- [ ] **[EU]** Teste `smoke`: `assert.ok(true)`. Correr `npm test` → 1 pass.
-- [ ] Commit: `chore: esqueleto do projeto`.
+- [x] **[TU]** `npm install fast-xml-parser` e `git init` + primeiro commit.
+- [x] **[EU]** Teste `smoke`: `assert.ok(true)`. Correr `npm test` → 1 pass.
+- [x] Commit: `chore: esqueleto do projeto`.
 
 ### Tarefa 2: Ler feeds RSS e Atom (Fase 1)
 
@@ -68,17 +79,17 @@ orquestrador `run.js` que recebe `fetch` injetado (para testar sem internet).
 
 **Interfaces:** produz `parseFeed(xml: string, source: Source): RawItem[]` e `toIsoDate(s: string|undefined): string|null`.
 
-- [ ] **[EU]** Fixtures: RSS com 3 itens (um com `<media:content url>`, um com `<dc:creator>`,
+- [x] **[EU]** Fixtures: RSS com 3 itens (um com `<media:content url>`, um com `<dc:creator>`,
   um sem data); Atom com 2 entradas (`<link rel="alternate" href>`, `<updated>`).
-- [ ] **[EU]** Testes que falham:
+- [x] **[EU]** Testes que falham:
   - `toIsoDate('Tue, 16 Dec 2026 10:00:00 GMT') === '2026-12-16T10:00:00.000Z'`; `toIsoDate('lixo') === null`; `toIsoDate(undefined) === null`.
   - RSS: 3 itens; o 1.º tem `image` do `media:content`; o 2.º tem `author`; o 3.º `publishedAt === null`.
   - Atom: 2 itens, `url` vem do link `alternate`, `publishedAt` do `<published>` ou senão `<updated>`.
   - XML inválido → lança `Error`.
-- [ ] Correr `npm test` → falham.
-- [ ] **[TU]** Implementar `toIsoDate` e `parseFeed` com `XMLParser` (`ignoreAttributes:false`, `attributeNamePrefix:'@_'`). Pista: um item pode vir como objeto ou array — normalizar sempre para array.
-- [ ] Correr `npm test` → passam. **[EU]** revisão.
-- [ ] Commit: `feat: parser RSS/Atom`.
+- [x] Correr `npm test` → falham.
+- [x] **[TU]** Implementar `toIsoDate` e `parseFeed` com `XMLParser` (`ignoreAttributes:false`, `attributeNamePrefix:'@_'`). Pista: um item pode vir como objeto ou array — normalizar sempre para array.
+- [x] Correr `npm test` → passam. **[EU]** revisão.
+- [x] Commit: `feat: parser RSS/Atom`.
 
 ### Tarefa 3: Hacker News e arXiv (Fase 1)
 
@@ -86,9 +97,9 @@ orquestrador `run.js` que recebe `fetch` injetado (para testar sem internet).
 
 **Interfaces:** produz `parseHackerNews(json: object, source: Source): RawItem[]` e `parseArxiv(xml: string, source: Source): RawItem[]`.
 
-- [ ] **[EU]** Testes: HN (formato API Algolia `hits[]`) → `title`, `url` (se faltar, usa `https://news.ycombinator.com/item?id=<objectID>`), `publishedAt` de `created_at`, `points`, `author`. arXiv → autores juntos com `", "`, `excerpt` do `<summary>`, `url` do `<id>`.
-- [ ] **[EU]** Implementar (o arXiv reutiliza a lógica Atom da Tarefa 2).
-- [ ] Testes passam. Commit: `feat: parsers HN e arXiv`.
+- [x] **[EU]** Testes: HN (formato API Algolia `hits[]`) → `title`, `url` (se faltar, usa `https://news.ycombinator.com/item?id=<objectID>`), `publishedAt` de `created_at`, `points`, `author`. arXiv → autores juntos com `", "`, `excerpt` do `<summary>`, `url` do `<id>`.
+- [x] **[EU]** Implementar (o arXiv reutiliza a lógica Atom da Tarefa 2).
+- [x] Testes passam. Commit: `feat: parsers HN e arXiv`.
 
 ### Tarefa 4: Limpeza de conteúdo não confiável (Fase 2)
 
@@ -96,13 +107,13 @@ orquestrador `run.js` que recebe `fetch` injetado (para testar sem internet).
 
 **Interfaces:** produz `stripHtml(s: string): string`, `safeUrl(s: string, {httpsOnly?: boolean}): string|null`, `cleanItem(raw: RawItem): RawItem|null`.
 
-- [ ] **[EU]** Testes:
+- [x] **[EU]** Testes:
   - `stripHtml('<p>Olá <b>mundo</b><script>alert(1)</script></p>') === 'Olá mundo'`
   - `stripHtml('AT&amp;T &#8217;s') === 'AT&T ’s'`; espaços múltiplos colapsados.
   - `safeUrl('javascript:alert(1)') === null`; `safeUrl('https://x.com/a') === 'https://x.com/a'`; `safeUrl('http://x.com/i.png', {httpsOnly:true}) === null`.
   - `cleanItem` com título vazio → `null`; excerto de 1000 chars → 400 terminando em `…`; imagem `http:` → `null`.
-- [ ] **[TU]** Implementar `stripHtml` e `safeUrl` (pista: `new URL()` dentro de `try`, verificar `.protocol`).
-- [ ] **[EU]** Implementar `cleanItem`. Testes passam. Commit: `feat: limpeza de conteúdo`.
+- [x] **[TU]** Implementar `stripHtml` e `safeUrl` (pista: `new URL()` dentro de `try`, verificar `.protocol`).
+- [x] **[EU]** Implementar `cleanItem`. Testes passam. Commit: `feat: limpeza de conteúdo`.
 
 ### Tarefa 5: Frescura, URL normalizado e duplicados (Fase 2)
 
@@ -112,17 +123,17 @@ orquestrador `run.js` que recebe `fetch` injetado (para testar sem internet).
 `isFresh(item: RawItem, now: Date, maxAgeHours?: number): boolean`,
 `groupDuplicates(items: (RawItem & {id:string})[]): (RawItem & {id:string, coverage:number, alsoIn:string[]})[]`.
 
-- [ ] **[EU]** Testes:
+- [x] **[EU]** Testes:
   - `normalizeUrl('https://www.Site.com/a/?utm_source=x&ref=hn&id=3#top') === 'https://site.com/a?id=3'`
   - `articleId` → 12 caracteres hex, igual para URLs que normalizam igual.
   - `isFresh`: 71 h atrás → `true`; 73 h → `false`; `publishedAt:null` → `false`; 2 h no futuro → `false`.
   - `groupDuplicates`: "OpenAI launches GPT-6 model" (techcrunch) + "OpenAI Launches the GPT-6 Model" (verge) (o da techcrunch publicado 1 h antes) → 1 item da techcrunch, `coverage:2`, `alsoIn:['verge']`; títulos diferentes → 2 itens; títulos iguais com 3 dias de diferença → 2 itens.
-- [ ] **[TU]** Implementar `normalizeUrl` e `isFresh`.
-- [ ] **[EU]** Implementar `articleId` (sha1 do URL normalizado, primeiros 12 hex) e `groupDuplicates`:
+- [x] **[TU]** Implementar `normalizeUrl` e `isFresh`.
+- [x] **[EU]** Implementar `articleId` (sha1 do URL normalizado, primeiros 12 hex) e `groupDuplicates`:
   mesmo `id` → duplicado; senão semelhança de Jaccard ≥ **0.6** entre conjuntos de palavras do título
   (minúsculas, sem pontuação, sem palavras de ≤ 2 letras) e publicados com ≤ **48 h** de diferença.
   Fica o item publicado primeiro; os outros entram em `alsoIn` (ids de fonte).
-- [ ] Testes passam. Commit: `feat: frescura e deduplicação`.
+- [x] Testes passam. Commit: `feat: frescura e deduplicação`.
 
 ### Tarefa 6: Classificação (Fase 3)
 
@@ -134,15 +145,15 @@ Subcategorias (ids fixos, usados depois pelo site):
 IA → `openai`, `anthropic`, `deepmind`, `microsoft-ai`, `meta-ai`, `nvidia-hardware`, `llm`, `agentes`, `ml`, `investigacao`.
 Tecnologia → `software`, `hardware`, `programacao`, `ciberseguranca`, `cloud`, `startups`, `big-tech`, `ciencia`.
 
-- [ ] **[EU]** `dictionaries.js`: por empresa/tecnologia/subcategoria, lista de termos (ex.: `anthropic: ['anthropic','claude']`). Correspondência por palavra inteira, sem distinguir maiúsculas.
-- [ ] **[EU]** Testes:
+- [x] **[EU]** `dictionaries.js`: por empresa/tecnologia/subcategoria, lista de termos (ex.: `anthropic: ['anthropic','claude']`). Correspondência por palavra inteira, sem distinguir maiúsculas.
+- [x] **[EU]** Testes:
   - "Anthropic releases new Claude model" → `category:'ia'`, subcategorias incluem `anthropic` e `llm`, `companies` inclui `Anthropic`.
   - "Critical vulnerability found in OpenSSL" → `category:'tecnologia'`, inclui `ciberseguranca`.
   - Fonte arXiv sem termos → `category:'ia'`, `investigacao`.
   - "Paris weather" sem termos → usa `source.defaultCategory`, `subcategories:[]`.
   - "Claudette's bakery" não conta como `anthropic` (palavra inteira).
-- [ ] **[TU]** Implementar `classify`: categoria = `'ia'` se alguma subcategoria de IA bater, senão `'tecnologia'` se alguma de tecnologia bater, senão `defaultCategory`.
-- [ ] Testes passam. Commit: `feat: classificação por regras`.
+- [x] **[TU]** Implementar `classify`: categoria = `'ia'` se alguma subcategoria de IA bater, senão `'tecnologia'` se alguma de tecnologia bater, senão `defaultCategory`.
+- [x] Testes passam. Commit: `feat: classificação por regras`.
 
 ### Tarefa 7: Relevância (Fase 3)
 
@@ -158,9 +169,9 @@ Fórmula (documentada e fixa nesta versão):
 - interesse: `min(10, 5 * (nº de companies + technologies))`
 - total limitado a 0–100.
 
-- [ ] **[EU]** Testes: tier 1, coverage 3, 0 pontos, publicado agora, 1 empresa → `30+30+0+20+5 = 85`; tier 3, coverage 1, 60 h, nada → `10`; valores enormes → `100`.
-- [ ] **[TU]** Implementar `relevance`.
-- [ ] Testes passam. Commit: `feat: pontuação de relevância`.
+- [x] **[EU]** Testes: tier 1, coverage 3, 0 pontos, publicado agora, 1 empresa → `30+30+0+20+5 = 85`; tier 3, coverage 1, 60 h, nada → `10`; valores enormes → `100`.
+- [x] **[TU]** Implementar `relevance`.
+- [x] Testes passam. Commit: `feat: pontuação de relevância`.
 
 ### Tarefa 8: Recolha, gravação e orquestração (Fases 1–3)
 
@@ -176,19 +187,19 @@ Ficheiros escritos: `data/articles.json` (`Article[]`, ordenado por `publishedAt
 `data/meta.json` (`{lastUpdated, articles, sourcesOk, sourcesFailed, aiEnabled:false}`),
 `pipeline/state/seen.json` (`{[articleId]: isoDate}`, 60 dias).
 
-- [ ] **[EU]** Teste ponta-a-ponta com `fetchImpl` falso (fixtures + uma fonte que devolve XML partido + uma que dá timeout): corre `run` num diretório temporário; verifica que `articles.json` tem os itens frescos, deduplicados, classificados e com `relevance`; a fonte partida tem `ok:false` com `error`; correr `run` 2.ª vez → `added:0`.
-- [ ] **[EU]** Implementar `fetch.js` (com `AbortSignal.timeout`, verificação de `content-length` e de tamanho lido, user-agent) e `store.js`.
-- [ ] **[TU]** Implementar `run.js` seguindo a ordem: recolher (em paralelo, `Promise.allSettled`) → `cleanItem` → `isFresh` → `articleId` → filtrar `seen` → `groupDuplicates` (também contra artigos já gravados, para atualizar `coverage`) → `classify` → `relevance` → juntar, aplicar retenção, gravar. Pista: escrever primeiro em comentários os passos, depois o código.
-- [ ] Testes passam. Commit: `feat: orquestrador do pipeline`.
+- [x] **[EU]** Teste ponta-a-ponta com `fetchImpl` falso (fixtures + uma fonte que devolve XML partido + uma que dá timeout): corre `run` num diretório temporário; verifica que `articles.json` tem os itens frescos, deduplicados, classificados e com `relevance`; a fonte partida tem `ok:false` com `error`; correr `run` 2.ª vez → `added:0`.
+- [x] **[EU]** Implementar `fetch.js` (com `AbortSignal.timeout`, verificação de `content-length` e de tamanho lido, user-agent) e `store.js`.
+- [x] **[TU]** Implementar `run.js` seguindo a ordem: recolher (em paralelo, `Promise.allSettled`) → `cleanItem` → `isFresh` → `articleId` → filtrar `seen` → `groupDuplicates` (também contra artigos já gravados, para atualizar `coverage`) → `classify` → `relevance` → juntar, aplicar retenção, gravar. Pista: escrever primeiro em comentários os passos, depois o código.
+- [x] Testes passam. Commit: `feat: orquestrador do pipeline`.
 
 ### Tarefa 9: Fontes reais
 
 **Ficheiros:** modificar `pipeline/sources.js`; criar `docs/fontes.md`
 
-- [ ] **[EU]** Para cada fonte do desenho §9, confirmar o feed oficial com um pedido real e registar em `docs/fontes.md`: URL, tipo, tier, se funciona. Sem feed oficial → "não integrada" e porquê.
-- [ ] **[TU]** Correr `npm run update` e abrir `data/articles.json` e `data/sources.json`: confirmar que há notícias reais das últimas 72 h e ver quais fontes falharam.
-- [ ] **[EU]** Revisão conjunta dos resultados (classificações estranhas → ajustar dicionários).
-- [ ] Commit: `feat: fontes reais`.
+- [x] **[EU]** Para cada fonte do desenho §9, confirmar o feed oficial com um pedido real e registar em `docs/fontes.md`: URL, tipo, tier, se funciona. Sem feed oficial → "não integrada" e porquê.
+- [x] **[TU]** Correr `npm run update` e abrir `data/articles.json` e `data/sources.json`: confirmar que há notícias reais das últimas 72 h e ver quais fontes falharam.
+- [x] **[EU]** Revisão conjunta dos resultados (classificações estranhas → ajustar dicionários).
+- [ ] Commit do bloco (feito pelo autor).
 
 ---
 
