@@ -3,6 +3,7 @@
 import { el, icon } from './dom.js';
 import { dayLabel, plural, timeAgo } from './format.js';
 import { store } from './store.js';
+import { canTranslateHere, translateTexts } from './translate.js';
 
 /** @typedef {import('../../pipeline/types.js').Article} Article */
 /** @typedef {import('./store.js').Snapshot} Snapshot */
@@ -50,13 +51,14 @@ export function picture(src, { eager = false } = {}) {
  * Um resumo de notícia numa lista.
  * @param {Article | Snapshot} article
  * @param {Sources} sources
- * @param {{ size?: 'big' | 'normal' | 'small', withPicture?: boolean, withExcerpt?: boolean }} [options]
+ * @param {{ size?: 'big' | 'normal' | 'small', withPicture?: boolean, withExcerpt?: boolean, isGone?: boolean }} [options] isGone: já saiu do site, liga ao original
  */
-export function story(article, sources, { size = 'normal', withPicture = false, withExcerpt = false } = {}) {
+export function story(article, sources, { size = 'normal', withPicture = false, withExcerpt = false, isGone = false } = {}) {
+  const link = isGone ? { href: article.url, target: '_blank', rel: 'noopener' } : { href: articleHref(article.id) };
   const figure = withPicture ? picture(article.image) : null;
   return el('article', { class: ['story', size, figure && 'pic'].filter(Boolean).join(' '), 'data-article': article.id },
     el('div', {},
-      el('h3', { lang: 'en' }, el('a', { href: articleHref(article.id) }, article.title)),
+      el('h3', { lang: 'en' }, el('a', link, article.title)),
       withExcerpt && article.excerpt && el('p', { class: 'sum', lang: 'en' }, article.excerpt),
       el('div', { class: 'meta' }, el('span', {}, metaText(article, sources)), el('span', { class: 'read-note' }, 'Lida'), favoriteButton(article))),
     figure);
@@ -103,6 +105,49 @@ export function storyList(articles, sources, { byDay = false, empty }) {
   showMore();
   return box;
 }
+
+/**
+ * Traduz textos da página e volta ao original. Só aparece em navegadores com tradutor próprio (Chrome e Edge).
+ * @param {string} label
+ * @param {() => HTMLElement[]} getNodes elementos a traduzir
+ * @param {HTMLElement} status onde explicar o que está a acontecer
+ * @param {string} advice o que fazer se falhar
+ */
+export function translateButton(label, getNodes, status, advice) {
+  /** @type {{ node: HTMLElement, original: string, translated: string }[] | null} */
+  let texts = null;
+  let isTranslated = false;
+  const button = el('button', { type: 'button', class: 'button', hidden: true }, label);
+  canTranslateHere().then((can) => { button.hidden = !can; });
+
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    try {
+      if (!texts) {
+        status.textContent = 'A traduzir…';
+        const nodes = getNodes();
+        const originals = nodes.map((node) => node.textContent ?? '');
+        const translated = await translateTexts(originals, (p) => { status.textContent = `A preparar o tradutor pela primeira vez: ${Math.round(p * 100)}%`; });
+        texts = nodes.map((node, i) => ({ node, original: originals[i], translated: translated[i] }));
+      }
+      isTranslated = !isTranslated;
+      for (const { node, original, translated } of texts) {
+        node.textContent = isTranslated ? translated : original;
+        node.lang = isTranslated ? 'pt' : 'en';
+      }
+      button.textContent = isTranslated ? 'Ver original' : label;
+      status.textContent = isTranslated ? 'Tradução automática, feita pelo teu navegador.' : '';
+    } catch (error) {
+      console.error(error);
+      status.textContent = `O navegador não conseguiu traduzir. ${advice}`;
+    }
+    button.disabled = false;
+  });
+  return button;
+}
+
+/** Notícias sobre um tema em alta. @param {{ kind: string, name: string }} trend */
+export const trendHref = ({ kind, name }) => `explorar.html?${new URLSearchParams({ [kind]: name })}`;
 
 /** @param {string} label @param {[string, string][]} options @param {string} value @param {string} name */
 export function select(label, name, options, value) {

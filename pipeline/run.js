@@ -2,6 +2,7 @@
 // O robô: junta todas as peças pela ordem certa. Corre com "npm run update".
 import { join } from 'node:path';
 import { classify } from './classify.js';
+import { updateDaily } from './daily.js';
 import { articleId, groupDuplicates, isFresh } from './dedupe.js';
 import { fetchSource } from './fetch.js';
 import { isNotNews } from './quality.js';
@@ -9,6 +10,7 @@ import { cleanItem } from './sanitize.js';
 import { relevance } from './score.js';
 import { SOURCES } from './sources.js';
 import { readJson, writeJson } from './store.js';
+import { findTrends } from './trends.js';
 
 /** @typedef {import('./types.js').Article} Article */
 /** @typedef {import('./types.js').Source} Source */
@@ -89,6 +91,13 @@ export async function run({ now = new Date(), fetchImpl = fetch, dataDir = DATA_
     ...summary,
     aiEnabled: false,
   });
+
+  // 8. Tendências e resumo do dia. Sem notícias frescas, ficam os que já existiam.
+  if (sourcesOk > 0) {
+    const trends = findTrends(articles, now);
+    await writeJson(file('trends.json'), trends);
+    await updateDaily(articles, trends, now, dataDir);
+  }
   return summary;
 }
 

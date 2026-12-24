@@ -25,6 +25,21 @@ describe('classify', () => {
     assert.equal(result.category, 'tecnologia');
     assert.ok(result.subcategories.includes('ciberseguranca'));
   });
+  test('divide a cibersegurança em subtemas', () => {
+    assert.deepEqual(run('Critical vulnerability found in OpenSSL').subcategories, ['ciberseguranca', 'falhas']);
+    const breach = run('Hackers breach retailer and demand ransom', 'Police say the ransomware gang stole customer data.').subcategories;
+    for (const id of ['ciberseguranca', 'fugas-dados', 'malware']) assert.ok(breach.includes(id), id);
+  });
+  test('os subtemas de cibersegurança só contam em notícias de cibersegurança', () => {
+    assert.deepEqual(run('Company sued for breach of contract, founder arrested').subcategories, []);
+  });
+  test('uma fonte de cibersegurança fala sempre do tema, e "AI" no título não chega para ir para IA', () => {
+    const security = source({ subcategories: ['ciberseguranca'] });
+    const attack = run('PaperCut warns of AI-generated attacks', '', security);
+    assert.equal(attack.category, 'tecnologia');
+    assert.ok(attack.subcategories.includes('ciberseguranca'));
+    assert.equal(run('Anthropic AI scanner finds 21,000 flaws', '', security).category, 'ia');
+  });
   test('só conta palavras inteiras', () => {
     const result = run("Claudette's bakery said it will rain in Metaville");
     assert.deepEqual(result.subcategories, []);

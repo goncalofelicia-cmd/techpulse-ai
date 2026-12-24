@@ -1,9 +1,11 @@
 // @ts-check
-import { articleHref, favoriteButton, metaText, picture, story } from '../components.js';
+import { articleHref, favoriteButton, metaText, picture, story, trendHref } from '../components.js';
+import { getOptionalJson } from '../data.js';
 import { el } from '../dom.js';
-import { sortArticles } from '../filters.js';
-import { plural, shortTime } from '../format.js';
+import { inSection, sortArticles } from '../filters.js';
+import { dayKey, longDate, plural, shortTime } from '../format.js';
 import { hottest, newsOfTheDay } from '../highlights.js';
+import { trendLabel } from '../labels.js';
 import { recommend } from '../recommend.js';
 import { startPage } from '../shell.js';
 import { store } from '../store.js';
@@ -11,7 +13,8 @@ import { translatedPageUrl } from '../translate.js';
 
 /** @typedef {import('../../../pipeline/types.js').Article} Article */
 
-startPage('index.html', (main, { articles, sources, meta }) => {
+startPage('index.html', async (main, { articles, sources, meta }) => {
+  const [dailies, trends] = await Promise.all([getOptionalJson('daily/index.json'), getOptionalJson('trends.json')]);
   // "Hoje" conta a partir da última recolha: se o robô parar, a página não fica vazia (e o cabeçalho avisa).
   const now = new Date(meta.lastUpdated ?? Date.now());
   /** Notícias já mostradas mais acima, para não repetir. @type {Set<string>} */
@@ -31,10 +34,11 @@ startPage('index.html', (main, { articles, sources, meta }) => {
   const byRelevance = sortArticles(articles, 'relevancia');
 
   main.append(
-    el('div', { class: 'lead' }, lead(top), hotBox(hottest(articles, now))),
+    el('div', { class: 'lead' }, lead(top), el('div', { class: 'side' }, hotBox(hottest(articles, now)), dailyBox())),
     el('div', { class: 'cols' },
-      column('Inteligência Artificial', 'ia.html', take(byRelevance.filter((a) => a.category === 'ia'), 5)),
-      column('Tecnologia', 'tecnologia.html', take(byRelevance.filter((a) => a.category === 'tecnologia'), 5))),
+      column('Inteligência Artificial', 'ia.html', take(byRelevance.filter((a) => inSection(a, 'ia')), 5)),
+      column('Tecnologia', 'tecnologia.html', take(byRelevance.filter((a) => inSection(a, 'tecnologia')), 5))),
+    security(take(byRelevance.filter((a) => inSection(a, 'ciberseguranca')), 5)),
   );
 
   const recent = sortArticles(articles).filter((a) => a.relevance >= 40 && now.getTime() - Date.parse(String(a.publishedAt)) <= 3 * 3_600_000);
@@ -70,6 +74,26 @@ startPage('index.html', (main, { articles, sources, meta }) => {
         ? el('ol', {}, list.map((a) => el('li', { 'data-article': a.id }, el('div', {}, el('a', { href: articleHref(a.id), lang: 'en' }, a.title), el('span', { class: 'soft' }, reason(a))))))
         : el('p', {}, 'Ainda não há notícias com destaque na comunidade.'),
       el('a', { href: 'explorar.html?ordem=populares', class: 'button strong' }, 'Ver mais quentes'));
+  }
+
+  function dailyBox() {
+    const latest = dailies?.[0];
+    if (!latest) return null; // ainda não houve nenhum
+    const rising = trends?.rising.slice(0, 4) ?? [];
+    return el('aside', { class: 'hot' },
+      el('h2', {}, 'TechPulse Daily'),
+      el('p', { class: 'soft' }, `${longDate(new Date(`${latest.date}T12:00`))}. Lê-se em ${plural(latest.minutes, 'minuto', 'minutos')}.`),
+      rising.length > 0 && el('p', { class: 'rising' }, 'Em subida: ', rising.flatMap((/** @type {any} */ t, /** @type {number} */ i) => [i > 0 && ', ', el('a', { href: trendHref(t), class: 'link' }, trendLabel(t))])),
+      el('a', { href: 'daily.html', class: 'button strong' }, latest.date === dayKey(new Date()) ? 'Ler o resumo de hoje' : 'Ler o último resumo'));
+  }
+
+  /** A principal à esquerda e as outras à direita. @param {Article[]} list */
+  function security([first, ...others]) {
+    return first && el('section', { class: 'security' },
+      el('h2', { class: 'section' }, el('a', { href: 'ciberseguranca.html' }, 'Cibersegurança')),
+      el('div', { class: 'cols' },
+        el('div', {}, story(first, sources, { size: 'big', withExcerpt: true }), picture(first.image)),
+        el('div', {}, others.map((a) => story(a, sources)))));
   }
 
   /** @param {string} title @param {string} href @param {Article[]} list */

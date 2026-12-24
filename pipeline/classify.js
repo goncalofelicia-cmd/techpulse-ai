@@ -1,6 +1,6 @@
 // @ts-check
 // Arruma cada notícia: categoria, subcategorias, empresas e tecnologias. Funciona por palavras-chave, sem IA.
-import { AI_TERMS, COMPANIES, SUBCATEGORIES, TECHNOLOGIES } from './dictionaries.js';
+import { AI_TERMS, COMPANIES, SECURITY_KINDS, SUBCATEGORIES, TECHNOLOGIES } from './dictionaries.js';
 
 /** @typedef {import('./types.js').RawItem} RawItem */
 /** @typedef {import('./types.js').Source} Source */
@@ -64,13 +64,16 @@ export function classify(item, source) {
   // A categoria decide-se pelo título: uma menção de passagem no texto não chega.
   const titleIsAi = mentions(item.title, AI_TERMS);
   const inTitle = subcategoriesIn(item.title, titleIsAi);
-  const isAi = titleIsAi || inTitle.some((id) => SUBCATEGORIES[id].category === 'ia');
+  // Nos sites de cibersegurança quase tudo menciona "AI": aí é preciso falar de uma empresa ou modelo de IA.
+  const isSecuritySource = source.subcategories?.includes('ciberseguranca') ?? false;
+  const isAi = (titleIsAi && !isSecuritySource) || inTitle.some((id) => SUBCATEGORIES[id].category === 'ia');
   const category = isAi ? 'ia' : inTitle.length > 0 && !source.subcategories ? 'tecnologia' : source.defaultCategory;
 
   // O texto pode acrescentar temas, mas só acrescenta temas de IA a notícias que são de IA.
   const inText = subcategoriesIn(item.excerpt).filter((id) => category === 'ia' || SUBCATEGORIES[id].category !== 'ia');
 
-  const subcategories = [...new Set([...(source.subcategories ?? []), ...inTitle, ...inText])];
+  const topics = new Set([...(source.subcategories ?? []), ...inTitle, ...inText]);
+  const subcategories = [...topics, ...(topics.has('ciberseguranca') ? namesIn(text, SECURITY_KINDS) : [])];
   const companies = [...new Set([...(source.companies ?? []), ...companiesIn(text)])];
   const technologies = namesIn(text, TECHNOLOGIES);
   return { category, subcategories, companies, technologies, tags: [...companies, ...technologies] };

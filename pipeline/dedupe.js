@@ -5,7 +5,9 @@ import { companiesIn } from './classify.js';
 
 /** @typedef {import('./types.js').RawItem} RawItem */
 /** @typedef {RawItem & { id: string }} Identified */
-/** @typedef {Identified & { coverage: number, alsoIn: { sourceId: string, id: string, url: string }[] }} Grouped */
+/** @typedef {Identified & { coverage: number, alsoIn: { sourceId: string, id: string, url: string, title?: string }[] }} Grouped */
+/** @typedef {{ sourceId: string, title: string, excerpt: string, publishedAt: string | null }} Comparable */
+/** @typedef {{ item: Comparable, print: Fingerprint }} Member */
 /** @typedef {{ weights: Map<string, number>, length: number }} Fingerprint */
 
 const HOUR = 3_600_000;
@@ -66,37 +68,42 @@ export function isFresh(item, now, maxAgeHours = 72) {
 }
 
 /**
- * Junta notícias repetidas. As já guardadas ganham sempre, para o seu id (e os favoritos) não mudar.
+ * Junta notícias repetidas. As já guardadas ganham sempre às novas, para o seu id (e os favoritos) não mudar.
+ * As guardadas também se comparam entre si: quando esta regra melhora, vale para trás.
  * @param {Identified[]} items notícias novas
  * @param {Grouped[]} [saved] notícias já guardadas
  * @returns {Grouped[]}
  */
 export function groupDuplicates(items, saved = []) {
-  const kept = saved.map((item) => ({ ...item, alsoIn: [...item.alsoIn] }));
+  /** @type {Grouped[]} */
+  const kept = [];
+  /** Todas as versões de cada notícia em kept, para comparar com qualquer uma delas. @type {Member[][]} */
+  const members = [];
   /** Id de cada página conhecida (também das repetidas) → posição em kept. @type {Map<string, number>} */
   const known = new Map();
-  kept.forEach((item, index) => [item, ...item.alsoIn].forEach(({ id }) => known.set(id, index)));
-
   const fingerprint = fingerprinter([...saved, ...items]);
-  const prints = kept.map(fingerprint);
 
   // Primeiro as fontes originais e só depois o Hacker News, que apenas partilha links dos outros.
   const isShared = (/** @type {Identified} */ i) => Number(i.points !== undefined);
-  const ordered = [...items].sort(
-    (a, b) => isShared(a) - isShared(b) || String(a.publishedAt).localeCompare(String(b.publishedAt)),
-  );
+  const inOrder = (/** @type {Identified} */ a, /** @type {Identified} */ b) =>
+    isShared(a) - isShared(b) || String(a.publishedAt).localeCompare(String(b.publishedAt));
 
-  for (const item of ordered) {
-    const print = fingerprint(item);
-    const index = known.get(item.id) ?? kept.findIndex((other, i) => isSameStory(other, prints[i], item, print));
+  for (const item of [...saved.toSorted(inOrder), ...items.toSorted(inOrder)]) {
+    const others = 'alsoIn' in item ? /** @type {Grouped} */ (item).alsoIn : [];
+    const versions = [item, ...others.map((o) => ({ ...item, excerpt: '', title: o.title ?? '', sourceId: o.sourceId }))]
+      .map((version) => ({ item: version, print: fingerprint(version) }));
+
+    let index = known.get(item.id) ?? members.findIndex((group) => isSameStory(group, versions));
     if (index === -1) {
-      known.set(item.id, kept.length);
+      index = kept.length;
       kept.push({ ...item, coverage: 1, alsoIn: [] });
-      prints.push(print);
+      members.push(versions);
     } else {
-      known.set(item.id, index);
+      members[index].push(...versions); // mesmo que já seja conhecida: agora pode trazer o texto completo
       absorb(kept[index], item);
     }
+    for (const other of others) remember(kept[index], other);
+    for (const { id } of [item, ...others]) known.set(id, index);
   }
   return kept;
 }
@@ -113,20 +120,38 @@ function absorb(kept, duplicate) {
     kept.image ??= duplicate.image;
     kept.author ??= duplicate.author;
   }
-  const { sourceId, id, url } = duplicate;
-  const isKnown = [kept, ...kept.alsoIn].some((other) => other.sourceId === sourceId && other.id === id);
-  if (!isKnown) kept.alsoIn.push({ sourceId, id, url });
+  remember(kept, duplicate);
+}
+
+/**
+ * Regista quem mais deu a notícia.
+ * @param {Grouped} kept
+ * @param {Grouped['alsoIn'][number]} other
+ */
+function remember(kept, { sourceId, id, url, title }) {
+  const isKept = kept.sourceId === sourceId && kept.id === id;
+  const existing = kept.alsoIn.find((other) => other.sourceId === sourceId && other.id === id);
+  if (existing) existing.title ??= title;
+  else if (!isKept) kept.alsoIn.push({ sourceId, id, url, title });
   kept.coverage = new Set([kept.sourceId, ...kept.alsoIn.map((other) => other.sourceId)]).size;
 }
 
 /**
- * @param {Identified} a
- * @param {Fingerprint} printA
- * @param {Identified} b
- * @param {Fingerprint} printB
+ * Basta uma versão de um lado ser parecida com uma do outro.
+ * @param {Member[]} group
+ * @param {Member[]} versions
  */
-function isSameStory(a, printA, b, printB) {
-  if (a.sourceId === b.sourceId) return false; // uma fonte não publica a mesma notícia duas vezes
+function isSameStory(group, versions) {
+  const sources = new Set(group.map(({ item }) => item.sourceId));
+  if (versions.some(({ item }) => sources.has(item.sourceId))) return false; // uma fonte não publica a mesma notícia duas vezes
+  return group.some((a) => versions.some((b) => areAlike(a, b)));
+}
+
+/**
+ * @param {Member} memberA
+ * @param {Member} memberB
+ */
+function areAlike({ item: a, print: printA }, { item: b, print: printB }) {
   const gap = Math.abs(Date.parse(String(a.publishedAt)) - Date.parse(String(b.publishedAt)));
   if (gap > MAX_GAP) return false;
 
@@ -149,7 +174,7 @@ function isSameStory(a, printA, b, printB) {
  * Prepara a "impressão digital" de cada notícia: as suas palavras, em que as raras pesam mais.
  * "Cybercab" em duas notícias diz muito; "company" não diz quase nada. (Técnica: TF-IDF.)
  * @param {Identified[]} all
- * @returns {(item: Identified) => Fingerprint}
+ * @returns {(item: Comparable) => Fingerprint}
  */
 function fingerprinter(all) {
   /** @type {Map<string, number>} */

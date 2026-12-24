@@ -43,7 +43,7 @@
  *   tags: string[],
  *   relevance: number,
  *   coverage: number,
- *   alsoIn: { sourceId: string, id: string, url: string }[]
+ *   alsoIn: { sourceId: string, id: string, url: string, title?: string }[]
  * }} Article
  */
 

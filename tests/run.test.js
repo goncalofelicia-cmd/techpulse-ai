@@ -56,6 +56,11 @@ describe('run', () => {
     assert.equal(openai.relevance, 30 + 15 + 18 + 5);
   });
 
+  test('grava as tendências', async () => {
+    await run({ now, fetchImpl, dataDir, sources });
+    assert.deepEqual(await saved('trends.json'), { days: 0, rising: [], top: [] });
+  });
+
   test('uma fonte avariada fica registada e não pára as outras', async () => {
     await run({ now, fetchImpl, dataDir, sources });
     const status = await saved('sources.json');

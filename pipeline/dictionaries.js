@@ -18,7 +18,7 @@ export const AI_TERMS = [
 
 /**
  * needsAi: estas palavras só contam se a notícia também falar de IA.
- * @type {Record<string, { category: 'ia' | 'tecnologia', terms: Term[], needsAi?: Term[] }>}
+ * @type {Record<string, { category: 'ia' | 'tecnologia' | 'ciberseguranca', terms: Term[], needsAi?: Term[] }>}
  */
 export const SUBCATEGORIES = {
   // ---- Inteligência Artificial ----
@@ -37,11 +37,21 @@ export const SUBCATEGORIES = {
   software: { category: 'tecnologia', terms: ['software', 'app', 'browser', 'firefox', 'chrome', 'windows', 'macos', 'ios', 'android', 'linux', 'operating system'] },
   hardware: { category: 'tecnologia', terms: ['hardware', 'chip', 'chipmaker', 'processor', 'cpu', 'gpu', 'semiconductor', 'tsmc', 'laptop', 'smartphone', 'iphone', 'macbook', 'raspberry pi', 'headset', 'wearable', 'risc-v', 'tablet', 'smart glasses', 'smart ring', 'e-reader', 'gadget'] },
   programacao: { category: 'tecnologia', terms: ['programming', 'developer', 'open source', 'open-source', 'github', 'compiler', 'javascript', 'typescript', 'python', 'rustlang', exact('Rust'), 'golang', 'c++', 'sql', 'postgres', 'postgresql', 'sqlite', 'kubernetes', 'api', 'codebase', 'debugging'] },
-  ciberseguranca: { category: 'tecnologia', terms: ['cybersecurity', 'security flaw', 'security researcher', 'vulnerability', 'vulnerabilities', 'malware', 'ransomware', 'phishing', 'hacker', 'hacked', 'hacking', 'data breach', 'zero-day', 'spyware', 'botnet', 'exploit', 'encryption', 'infosec', 'cve', 'cyberattack', 'cyber', 'attacker', 'unpatched', 'backdoor', 'root access', 'security bug', 'security threat', 'hackers'] },
+  ciberseguranca: { category: 'ciberseguranca', terms: ['cybersecurity', 'security flaw', 'security researcher', 'vulnerability', 'vulnerabilities', 'malware', 'ransomware', 'phishing', 'hacker', 'hacked', 'hacking', 'data breach', 'zero-day', 'spyware', 'botnet', 'exploit', 'encryption', 'infosec', 'cve', 'cyberattack', 'cyber', 'attacker', 'unpatched', 'backdoor', 'root access', 'security bug', 'security threat', 'infostealer', 'cisa', 'data leak'] },
   cloud: { category: 'tecnologia', terms: ['cloud computing', exact('Cloud'), 'aws', 'azure', 'cloudflare', 'serverless', 'data center', 'datacenter'] },
   startups: { category: 'tecnologia', terms: ['startup', 'venture capital', 'seed round', 'series a', 'series b', 'series c', 'y combinator', 'unicorn', 'valuation'] },
   'big-tech': { category: 'tecnologia', terms: [exact('Apple'), 'google', 'microsoft', exact('Amazon'), exact('Meta'), 'alphabet', 'big tech'] },
   ciencia: { category: 'tecnologia', terms: ['scientist', 'quantum', 'nasa', 'spacex', 'satellite', 'physics', 'biotech', 'crispr', 'genome', 'fusion', 'telescope', 'astronomer', 'climate', 'battery', 'batteries', 'spacecraft', 'spaceflight', 'starship', 'space station', 'rover', 'exoplanet', 'astrophysicist', 'deep space', 'clinical trial', 'biologist', 'biology', 'scientific'] },
+};
+
+/** Subtemas de cibersegurança. Só contam em notícias de cibersegurança: "breach" também é quebrar um contrato. @type {Record<string, Term[]>} */
+export const SECURITY_KINDS = {
+  falhas: ['vulnerability', 'vulnerabilities', 'zero-day', 'cve', 'flaw', 'patch', 'patches', 'patched', 'patching', 'unpatched', 'exploit', 'exploited', 'security update', 'security bug', 'remote code execution', 'rce', 'mitigation'],
+  'fugas-dados': ['breach', 'breaches', 'breached', 'data leak', 'leaked', 'data theft', 'stolen data', 'stolen credentials', 'customer data', 'customer record', 'million records'],
+  malware: ['ransomware', 'ransom', 'extortion', 'malware', 'botnet', 'spyware', 'trojan', 'infostealer', 'stealer', 'backdoor', 'wiper', 'rootkit', 'card-skimming', 'skimmer'],
+  burlas: ['phishing', 'smishing', 'vishing', 'scam', 'scammer', 'fraud', 'social engineering', 'sweet-talking', 'fake interview', 'pig butchering', 'deepfake', 'impersonate', 'impersonating'],
+  estados: ['nation-state', 'state-sponsored', 'state-backed', 'espionage', 'spies', 'cyberwar', 'cyber-conflict', 'cyber strategy', 'pentagon', 'beijing', 'kremlin', 'china-linked', 'chinese hacker', 'russian hacker', 'russia-linked', 'north korea', 'north korean', 'iranian hacker', 'iran-linked', 'lazarus', /\bapt-?\d+/i],
+  crime: ['indicted', 'indictment', 'arrested', 'arrest', 'pleads guilty', 'pleaded guilty', 'sentenced', 'extradited', 'charged with', 'prosecutor', 'fbi', 'europol', 'interpol', 'laundering', 'lawsuit', 'settlement'],
 };
 
 /** Nome a mostrar no site → palavras que o identificam. @type {Record<string, Term[]>} */

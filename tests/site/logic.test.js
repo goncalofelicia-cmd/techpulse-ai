@@ -1,7 +1,7 @@
 // @ts-check
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
-import { SUBCATEGORIES } from '../../pipeline/dictionaries.js';
+import { SECURITY_KINDS, SUBCATEGORIES } from '../../pipeline/dictionaries.js';
 import { countBy, filterArticles, filtersFromUrl, filtersToUrl, sortArticles } from '../../site/js/filters.js';
 import { clock, dayKey, dayLabel, shortTime, timeAgo } from '../../site/js/format.js';
 import { TOPICS } from '../../site/js/labels.js';
@@ -22,7 +22,7 @@ const titles = (/** @type {any[]} */ list) => list.map((a) => a.title);
 test('o site conhece exatamente os mesmos temas que o robô', () => {
   assert.deepEqual(
     Object.entries(TOPICS).map(([id, t]) => [id, t.category]),
-    Object.entries(SUBCATEGORIES).map(([id, s]) => [id, s.category]),
+    [...Object.entries(SUBCATEGORIES).map(([id, s]) => [id, s.category]), ...Object.keys(SECURITY_KINDS).map((id) => [id, 'ciberseguranca'])],
   );
 });
 
@@ -37,6 +37,13 @@ describe('filterArticles', () => {
     assert.deepEqual(run({ q: 'robos LISBOA' }), ['Robôs em Lisboa']);
     assert.deepEqual(run({ q: 'robos porto' }), []);
     assert.deepEqual(run({ q: 'wired' }), ['Robôs em Lisboa']);
+  });
+  test('cibersegurança é uma secção própria: sai de Tecnologia, mas pode estar também em IA', () => {
+    const list = [article({ title: 'cyber', subcategories: ['ciberseguranca'] }), article({ title: 'ia+cyber', category: 'ia', subcategories: ['ciberseguranca'] }), article({ title: 'tec' })];
+    const section = (/** @type {string} */ categoria) => titles(filterArticles(list, { categoria }));
+    assert.deepEqual(section('ciberseguranca'), ['cyber', 'ia+cyber']);
+    assert.deepEqual(section('ia'), ['ia+cyber']);
+    assert.deepEqual(section('tecnologia'), ['tec']);
   });
   test('filtra por categoria, tema, empresa e tecnologia', () => {
     assert.deepEqual(run({ categoria: 'ia' }), ['OpenAI ships GPT-6']);

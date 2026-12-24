@@ -1,5 +1,5 @@
 // @ts-check
-// Afasta o que não é notícia: promoções, cupões, listas de compras e conversas do Hacker News.
+// Afasta o que não é notícia: promoções, cupões, listas de compras, eventos para vender e conversas do Hacker News.
 
 const NOT_NEWS = [
   /\b\d+ ?(%|percent) off\b/i,
@@ -9,6 +9,7 @@ const NOT_NEWS = [
   /\b(best|thoughtful|great|last-minute|perfect)\b.{0,30}\bgifts\b/i,
   /^(the )?(\d+ )?best\b.*(\(20\d\d\)|\bin 20\d\d\b)/i, // "6 Best Phone Plans (2026)"
   /^(ask|tell) hn\b/i, // perguntas e recados da comunidade
+  /^\[(virtual event|webinar|sponsored)\]/i,
 ];
 
 /**

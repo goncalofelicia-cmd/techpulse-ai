@@ -96,8 +96,8 @@ techpulse-ai/
     dedupe.js
     classify.js       # dicionários de empresas/tecnologias/categorias
     score.js          # relevância
-    trends.js
-    daily.js
+    trends.js         # temas em subida
+    daily.js          # resumo do dia
     ai/
       provider.js     # interface comum
       none.js         # sem IA (regras)
@@ -110,7 +110,7 @@ techpulse-ai/
     run.js            # orquestra tudo
   site/
     index.html  ia.html  tecnologia.html  explorar.html  noticia.html  biblioteca.html  fontes.html  preferencias.html
-    (daily.html e tendencias.html chegam na fase 7)
+    ciberseguranca.html  daily.html  tendencias.html
     css/style.css
     js/  shell.js (cabeçalho, erros)  components.js  dom.js  data.js  store.js (memória)  filters.js  recommend.js
          highlights.js (notícia do dia, mais quentes)  translate.js  format.js  labels.js  theme.js  pages/ (uma por página)
@@ -126,31 +126,37 @@ techpulse-ai/
 - `data/articles.json` — notícias dos últimos 30 dias. Cada uma: `id` (hash do URL normalizado),
   `title`, `url`, `source`, `author?`, `publishedAt`, `fetchedAt`, `image?`, `excerpt` (do feed, curto),
   `category`, `subcategories[]`, `companies[]`, `technologies[]`, `tags[]`, `relevance`,
-  `coverage` (nº de fontes que deram a mesma notícia), `alsoIn[]` (as outras: fonte, id e link), `ai?`
+  `coverage` (nº de fontes que deram a mesma notícia), `alsoIn[]` (as outras: fonte, id, link e título), `ai?`
   (`summary`, `keyPoints[]`, `context`, `impact`, `explain`, `facts[]`, `claims[]`, `predictions[]`, `model`, `generatedAt`).
-- `data/daily/AAAA-MM-DD.json` + `data/daily/index.json` — arquivo de resumos diários.
-- `data/trends.json` — temas, contagem 24 h vs média 7 dias, notícias ligadas.
+- `data/daily/AAAA-MM-DD.json` + `data/daily/index.json` — arquivo de resumos diários (data, minutos, secções, temas em subida).
+- `data/trends.json` — temas, contagem das últimas 24 h, normal por dia (até 7 dias anteriores), fontes e notícias ligadas.
 - `data/sources.json` — por fonte: última tentativa, último sucesso, nº de itens, erro.
 - `data/meta.json` — hora da última atualização, versão, se a IA estava ativa.
 
 Prevenção de duplicados: `id` por URL normalizado (sem `utm_*`, `ref`, barra final, `www`),
-mais agrupamento por semelhança de títulos entre fontes.
+mais agrupamento por semelhança de título e excerto entre fontes. Cada notícia é comparada com todas as versões do grupo.
 
 ## 6. Páginas e funcionalidades
 
-- **Início:** notícia do dia (a mais relevante das últimas 24 h), as mais quentes (últimos 2 dias), IA, tecnologia,
+- **Início:** notícia do dia (a mais relevante das últimas 24 h), as mais quentes (últimos 2 dias), cartão do Daily, IA, tecnologia, cibersegurança,
   última hora (últimas 3 h, relevância 40 ou mais), recomendadas (pelos temas preferidos e histórico),
-  últimas adicionadas, hora da atualização. O cartão do Daily entra na fase 7.
+  últimas adicionadas, hora da atualização.
 - **IA** e **Tecnologia:** com as subcategorias pedidas como filtros (OpenAI, Anthropic, DeepMind,
   Microsoft AI, Meta AI, Nvidia/hardware, LLMs, agentes, ML, investigação / software, hardware,
-  programação, ciber, cloud, startups, big tech, ciência).
+  programação, cloud, startups, big tech, ciência).
+- **Cibersegurança:** página própria (pedida depois), com falhas e correções, fugas de dados, ransomware e malware,
+  phishing e burlas, estados e espionagem, crime e justiça. Estas notícias não aparecem em Tecnologia.
+  Se também forem sobre IA, aparecem nas duas páginas.
 - **Explorar:** filtros por categoria, empresa, tecnologia, fonte, intervalo de datas, relevância
   mínima; ordenar por data ou relevância; pesquisa global por texto.
 - **Notícia:** título, imagem, fonte, autor, data, resumo IA, pontos-chave, contexto, impacto,
   "Explica-me isto", factos vs declarações vs previsões, link para o original, relacionadas, partilhar.
-- **Daily:** top 5, IA, big tech, novos modelos/ferramentas, ciência, "merece a tua atenção",
-  tendências; navegação para dias anteriores.
-- **Tendências:** temas em subida, com as notícias de cada um.
+- **Daily:** as 5 mais importantes, IA, big tech, cibersegurança, novos modelos/ferramentas, ciência, "merece a tua
+  atenção", temas em subida; navegação para dias anteriores. Usa as notícias das 24 horas anteriores, não repete nenhuma
+  e, depois de feito, não muda. Uma notícia que já tenha saído do site (mais de 30 dias) abre no site original.
+- **Tendências:** compara as últimas 24 horas com o normal dos dias anteriores (até 7). Um tema só está "em subida" com
+  pelo menos 3 notícias de 2 fontes diferentes e 2 dias de histórico. O arXiv não conta, porque publica sempre muito.
+  Só são reconhecidos os nomes que estão em `pipeline/dictionaries.js`.
 - **Biblioteca:** favoritos e histórico de leitura.
 - **Fontes:** estado de cada fonte (ok / com erro / última atualização).
 - **Preferências:** categorias favoritas, tema claro/escuro, marcar tudo como lido, limpar histórico.
@@ -194,8 +200,7 @@ fontes que cobrem a mesma notícia (não há contagem de visitas).
 
 ## 9. Fontes
 
-Verificadas em 24 de dezembro de 2026: 15 fontes a funcionar. Só a Anthropic não tem feed oficial e fica de fora.
-Lista completa e notas em `docs/fontes.md`.
+Verificadas em 24 de dezembro de 2026: 22 fontes a funcionar, 7 delas de cibersegurança. Lista completa, notas e fontes que ficaram de fora em `docs/fontes.md`.
 
 ## 10. Agendamento e publicação
 
@@ -223,7 +228,7 @@ faz os commits, cria as contas e toma as decisões.
 8. Automação no GitHub Actions + GitHub Pages.
 9. Testes finais, README, relatório.
 
-Feito até agora: fases 0 a 5 (falta só criar o repositório no GitHub). O "Explica-me isto" e o resumo da página da notícia chegam na fase 6.
+Feito até agora: fases 0 a 5 e fase 7 (falta criar o repositório no GitHub). O "Explica-me isto" e o resumo da página da notícia chegam na fase 6.
 
 ## 12. Decisões deixadas ao construtor
 

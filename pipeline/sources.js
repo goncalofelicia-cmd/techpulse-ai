@@ -12,6 +12,16 @@ export const SOURCES = [
   { id: 'wired', name: 'Wired', url: 'https://www.wired.com/feed/rss', type: 'rss', homepage: 'https://www.wired.com/', tier: 2, defaultCategory: 'tecnologia' },
   { id: 'theregister', name: 'The Register', url: 'https://www.theregister.com/headlines.atom', type: 'atom', homepage: 'https://www.theregister.com/', tier: 2, defaultCategory: 'tecnologia' },
 
+  // ---- Cibersegurança ----
+  { id: 'bleepingcomputer', name: 'BleepingComputer', url: 'https://www.bleepingcomputer.com/feed/', type: 'rss', homepage: 'https://www.bleepingcomputer.com/', tier: 2, defaultCategory: 'tecnologia', subcategories: ['ciberseguranca'] },
+  { id: 'krebs', name: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/', type: 'rss', homepage: 'https://krebsonsecurity.com/', tier: 1, defaultCategory: 'tecnologia', subcategories: ['ciberseguranca'] },
+  { id: 'therecord', name: 'The Record', url: 'https://therecord.media/feed', type: 'rss', homepage: 'https://therecord.media/', tier: 2, defaultCategory: 'tecnologia', subcategories: ['ciberseguranca'] },
+  { id: 'securityweek', name: 'SecurityWeek', url: 'https://www.securityweek.com/feed/', type: 'rss', homepage: 'https://www.securityweek.com/', tier: 2, defaultCategory: 'tecnologia', subcategories: ['ciberseguranca'] },
+  { id: 'darkreading', name: 'Dark Reading', url: 'https://www.darkreading.com/rss.xml', type: 'rss', homepage: 'https://www.darkreading.com/', tier: 2, defaultCategory: 'tecnologia', subcategories: ['ciberseguranca'] },
+  { id: 'thehackernews', name: 'The Hacker News (segurança)', url: 'https://feeds.feedburner.com/TheHackersNews', type: 'rss', homepage: 'https://thehackernews.com/', tier: 2, defaultCategory: 'tecnologia', subcategories: ['ciberseguranca'] },
+  // O feed da CyberScoop traz também política tecnológica: o tema decide-se pelas palavras de cada notícia.
+  { id: 'cyberscoop', name: 'CyberScoop', url: 'https://cyberscoop.com/feed/', type: 'rss', homepage: 'https://cyberscoop.com/', tier: 2, defaultCategory: 'tecnologia' },
+
   // ---- Blogs oficiais ----
   { id: 'openai', name: 'OpenAI', url: 'https://openai.com/news/rss.xml', type: 'rss', homepage: 'https://openai.com/news/', tier: 1, defaultCategory: 'ia', subcategories: ['openai'], companies: ['OpenAI'] },
   { id: 'deepmind', name: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml', type: 'rss', homepage: 'https://deepmind.google/blog/', tier: 1, defaultCategory: 'ia', subcategories: ['deepmind'], companies: ['Google'] },

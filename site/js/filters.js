@@ -10,6 +10,17 @@ import { TOPICS } from './labels.js';
 /** @type {FilterName[]} */
 const NAMES = ['q', 'categoria', 'tema', 'empresa', 'tecnologia', 'fonte', 'de', 'ate', 'min', 'estado', 'ordem'];
 
+/**
+ * A cibersegurança tem secção própria, por isso não se repete em Tecnologia. Uma notícia de IA pode estar nas duas.
+ * @param {{ category: string, subcategories: string[] }} article
+ * @param {string} section 'ia', 'tecnologia' ou 'ciberseguranca'
+ */
+export function inSection({ category, subcategories }, section) {
+  const isSecurity = subcategories.includes('ciberseguranca');
+  if (section === 'ciberseguranca') return isSecurity;
+  return category === section && !(section === 'tecnologia' && isSecurity);
+}
+
 /** Tira acentos e maiúsculas: "Robôs" e "robos" ficam iguais. @param {string} text */
 const simplify = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
@@ -24,7 +35,7 @@ export function filterArticles(articles, filters, { read = new Set(), sourceName
 
   return articles.filter((a) => {
     const sources = [a.sourceId, ...a.alsoIn.map((other) => other.sourceId)];
-    if (filters.categoria && a.category !== filters.categoria) return false;
+    if (filters.categoria && !inSection(a, filters.categoria)) return false;
     if (filters.tema && !a.subcategories.includes(filters.tema)) return false;
     if (filters.empresa && !a.companies.includes(filters.empresa)) return false;
     if (filters.tecnologia && !a.technologies.includes(filters.tecnologia)) return false;

@@ -1,0 +1,134 @@
+{
+ "days": 2,
+ "rising": [
+  {
+   "kind": "empresa",
+   "name": "Anthropic",
+   "today": 5,
+   "usual": 2.3,
+   "sources": 4,
+   "articles": [
+    "030bc2c4c896",
+    "1b4114ac26e3",
+    "7961b417b7e5",
+    "595cd2c0e438"
+   ]
+  }
+ ],
+ "top": [
+  {
+   "kind": "tema",
+   "name": "falhas",
+   "today": 9,
+   "usual": 10.3,
+   "sources": 5,
+   "articles": [
+    "380b317eaf55",
+    "13da42e35f02",
+    "c3b19866b4e3",
+    "595cd2c0e438"
+   ]
+  },
+  {
+   "kind": "empresa",
+   "name": "Anthropic",
+   "today": 5,
+   "usual": 2.3,
+   "sources": 4,
+   "articles": [
+    "030bc2c4c896",
+    "1b4114ac26e3",
+    "7961b417b7e5",
+    "595cd2c0e438"
+   ]
+  },
+  {
+   "kind": "tecnologia",
+   "name": "Agentes de IA",
+   "today": 4,
+   "usual": 5.1,
+   "sources": 4,
+   "articles": [
+    "6d367b67e296",
+    "7961b417b7e5",
+    "952d98d0a6ac",
+    "221d75d98de8"
+   ]
+  },
+  {
+   "kind": "empresa",
+   "name": "OpenAI",
+   "today": 4,
+   "usual": 4.6,
+   "sources": 4,
+   "articles": [
+    "030bc2c4c896",
+    "6cf65b4ea4cd",
+    "22c048dda326",
+    "952d98d0a6ac"
+   ]
+  },
+  {
+   "kind": "tema",
+   "name": "fugas-dados",
+   "today": 4,
+   "usual": 8,
+   "sources": 3,
+   "articles": [
+    "bf3a4bf439d2",
+    "864789fcbc06",
+    "a10b953659f6",
+    "f7c2674b0216"
+   ]
+  },
+  {
+   "kind": "empresa",
+   "name": "Microsoft",
+   "today": 4,
+   "usual": 4,
+   "sources": 3,
+   "articles": [
+    "380b317eaf55",
+    "391c9ca60afc",
+    "4390e83b8880",
+    "952d98d0a6ac"
+   ]
+  },
+  {
+   "kind": "tecnologia",
+   "name": "Robótica",
+   "today": 3,
+   "usual": 1.7,
+   "sources": 3,
+   "articles": [
+    "56374d490475",
+    "4642b0eae6fe",
+    "f9723d4f526d"
+   ]
+  },
+  {
+   "kind": "empresa",
+   "name": "SpaceX",
+   "today": 3,
+   "usual": 1.7,
+   "sources": 3,
+   "articles": [
+    "56374d490475",
+    "1d5c685be1a2",
+    "f9723d4f526d"
+   ]
+  },
+  {
+   "kind": "tema",
+   "name": "malware",
+   "today": 3,
+   "usual": 5.1,
+   "sources": 2,
+   "articles": [
+    "36b882b9de62",
+    "85146fb91c01",
+    "0754c253199f"
+   ]
+  }
+ ]
+}

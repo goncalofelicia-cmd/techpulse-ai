@@ -43,7 +43,7 @@ describe('groupDuplicates', () => {
     assert.equal(result.length, 1);
     assert.equal(result[0].sourceId, 'techcrunch');
     assert.equal(result[0].coverage, 2);
-    assert.deepEqual(result[0].alsoIn, [{ sourceId: 'verge', id: articleId(verge.url), url: verge.url }]);
+    assert.deepEqual(result[0].alsoIn, [{ sourceId: 'verge', id: articleId(verge.url), url: verge.url, title: verge.title }]);
   });
   test('reconhece a mesma notícia escrita de outra forma', () => {
     const others = ['Apple opens a store in Lisbon', 'New Linux kernel released', 'Startup raises money for robots', 'Meta reports results', 'Researchers study smart batteries']
@@ -61,6 +61,40 @@ describe('groupDuplicates', () => {
     assert.equal(count({}), 1);
     assert.equal(count({ publishedAt: hoursAgo(25) }), 2); // já não é à mesma hora
     assert.equal(count({ title: b.title.replace('SpaceX', 'Company') }), 2); // não se sabe se é a mesma empresa
+  });
+  describe('grupos de três ou mais', () => {
+    const others = ['Apple opens a store in Lisbon', 'New Linux kernel released', 'Startup raises money for robots', 'Researchers study smart batteries', 'Court hears a privacy case', 'Google opens an office']
+      .map((title, i) => item({ title, url: `https://c.example/${i}`, sourceId: 'wired' }));
+    const a = item({ title: 'Apply mitigations now for this unpatched Windows SMB bug' });
+    const b = item({ ...verge, title: 'Microsoft shares mitigations for unpatched Windows SMB flaw' });
+    const c = item({ sourceId: 'krebs', url: 'https://d.example/1', title: 'Microsoft warns of SMB flaw that defeats signing', publishedAt: hoursAgo(3) });
+
+    test('basta ser parecida com uma das que já estão no grupo', () => {
+      const result = groupDuplicates([...others, a, b, c]);
+      assert.equal(result.length, others.length + 1);
+      assert.equal(result.find((x) => x.id === a.id)?.coverage, 3);
+    });
+    test('também quando o grupo vem de uma recolha anterior', () => {
+      assert.equal(groupDuplicates([c], groupDuplicates([...others, a, b])).length, others.length + 1);
+    });
+    test('o texto de uma repetida que volta no feed também serve para comparar', () => {
+      const long = 'Attackers can relay sessions because the signing step is skipped, researchers from Lisbon found.';
+      const first = groupDuplicates([...others, a, item({ ...b, excerpt: long })]);
+      const later = item({ sourceId: 'krebs', url: 'https://d.example/2', title: 'Signing skipped: how sessions get relayed', excerpt: long, publishedAt: hoursAgo(3) });
+      assert.equal(groupDuplicates([item({ ...b, excerpt: long }), later], first).length, others.length + 1);
+    });
+    test('duas já guardadas em separado juntam-se, e nenhum id se perde', () => {
+      const alone = (/** @type {any} */ x) => ({ ...x, coverage: 1, alsoIn: [] });
+      const result = groupDuplicates([], [...others.map(alone), alone(b), { ...alone(c), points: 9 }, alone(a)]);
+      assert.equal(result.length, others.length + 1);
+      const merged = result.find((x) => x.coverage === 3);
+      assert.equal(merged?.points, 9);
+      assert.deepEqual([merged?.id, ...(merged?.alsoIn.map((o) => o.id) ?? [])].sort(), [a.id, b.id, c.id].sort());
+    });
+    test('a mesma fonte não entra duas vezes no grupo com artigos diferentes', () => {
+      const again = item({ ...c, sourceId: 'verge' });
+      assert.equal(groupDuplicates([...others, a, b, again]).length, others.length + 2);
+    });
   });
   test('uma repetida já reconhecida continua reconhecida, mesmo que o título mude', () => {
     const once = groupDuplicates([item(), item(verge)]);

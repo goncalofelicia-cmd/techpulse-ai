@@ -8,8 +8,11 @@ import { store } from './store.js';
 
 const PAGES = [
   ['index.html', 'Início'],
+  ['daily.html', 'Daily'],
   ['ia.html', 'IA'],
   ['tecnologia.html', 'Tecnologia'],
+  ['ciberseguranca.html', 'Cibersegurança'],
+  ['tendencias.html', 'Tendências'],
   ['explorar.html', 'Explorar'],
   ['biblioteca.html', 'Biblioteca'],
   ['preferencias.html', 'Preferências'],
@@ -18,7 +21,7 @@ const STALE_HOURS = 12;
 
 /**
  * @param {string} current ficheiro desta página, ex.: 'ia.html'
- * @param {(main: HTMLElement, data: import('./data.js').SiteData) => void} render
+ * @param {(main: HTMLElement, data: import('./data.js').SiteData) => void | Promise<void>} render
  */
 export async function startPage(current, render) {
   const main = /** @type {HTMLElement} */ (document.getElementById('conteudo'));
@@ -33,7 +36,7 @@ export async function startPage(current, render) {
     const data = await loadData();
     showUpdated(updated, data.meta.lastUpdated);
     main.replaceChildren();
-    render(main, data);
+    await render(main, data);
     markRead();
   } catch (error) {
     console.error(error);

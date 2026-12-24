@@ -12,7 +12,7 @@ startPage('preferencias.html', (main, { articles }) => {
     el('legend', {}, CATEGORIES[/** @type {'ia'} */ (category)]),
     Object.entries(TOPICS).filter(([, t]) => t.category === category).map(([id, t]) =>
       el('label', { class: 'check' }, el('input', { type: 'checkbox', name: 'tema', value: id, checked: store.topics().includes(id) }), t.label)));
-  const topics = el('form', { class: 'two' }, topicBox('ia'), topicBox('tecnologia'));
+  const topics = el('form', { class: 'two' }, Object.keys(CATEGORIES).map(topicBox));
   topics.addEventListener('change', () => {
     const chosen = new FormData(topics).getAll('tema').map(String);
     store.setTopics(chosen);

@@ -1,12 +1,12 @@
 // @ts-check
-import { favoriteButton, picture, story } from '../components.js';
+import { favoriteButton, picture, story, translateButton } from '../components.js';
 import { el } from '../dom.js';
 import { fullDate } from '../format.js';
 import { TOPICS } from '../labels.js';
 import { related } from '../recommend.js';
 import { startPage } from '../shell.js';
 import { store } from '../store.js';
-import { canTranslateHere, translatedPageUrl, translateTexts } from '../translate.js';
+import { translatedPageUrl } from '../translate.js';
 
 /** @typedef {import('../../../pipeline/types.js').Article} Article */
 
@@ -40,7 +40,7 @@ startPage('noticia.html', (main, { articles, sources }) => {
         el('div', { class: 'actions' },
           el('a', { href: article.url, target: '_blank', rel: 'noopener', class: 'button strong' }, 'Ler o artigo original'),
           el('a', { href: translatedPageUrl(article.url), target: '_blank', rel: 'noopener', class: 'button' }, 'Ler o artigo em português'),
-          translateButton()),
+          translateButton('Traduzir título e excerto', () => [title, excerpt], status, 'Usa "Ler o artigo em português".')),
         el('div', { class: 'actions' }, favoriteButton(article, { withText: true }), shareButton(), unreadButton()),
         status,
         picture(article.image, { eager: true })),
@@ -50,46 +50,6 @@ startPage('noticia.html', (main, { articles, sources }) => {
   const similar = related(article, articles);
   if (similar.length > 0) {
     main.append(el('section', { class: 'recommended' }, el('h2', { class: 'section' }, 'Notícias relacionadas'), el('div', { class: 'grid' }, similar.map((a) => story(a, sources, { withPicture: true })))));
-  }
-
-  /** Só aparece em navegadores com tradutor próprio. Nos outros há sempre "Ler o artigo em português". */
-  function translateButton() {
-    const original = [article?.title ?? '', article?.excerpt ?? ''];
-    /** @type {string[] | null} */
-    let translated = null;
-    let isTranslated = false;
-    const button = el('button', { type: 'button', class: 'button', hidden: true }, 'Traduzir título e excerto');
-    canTranslateHere().then((can) => { button.hidden = !can; });
-
-    const show = (/** @type {string[]} */ [newTitle, newExcerpt], /** @type {string} */ lang) => {
-      title.textContent = newTitle;
-      excerpt.textContent = newExcerpt;
-      title.lang = lang;
-      excerpt.lang = lang;
-    };
-    button.addEventListener('click', async () => {
-      if (isTranslated) {
-        show(original, 'en');
-        button.textContent = 'Traduzir título e excerto';
-        status.textContent = '';
-        isTranslated = false;
-        return;
-      }
-      button.disabled = true;
-      status.textContent = 'A traduzir…';
-      try {
-        translated ??= await translateTexts(original, (p) => { status.textContent = `A preparar o tradutor pela primeira vez: ${Math.round(p * 100)}%`; });
-        show(translated, 'pt');
-        button.textContent = 'Ver original';
-        status.textContent = 'Tradução automática, feita pelo teu navegador.';
-        isTranslated = true;
-      } catch (error) {
-        console.error(error);
-        status.textContent = 'O navegador não conseguiu traduzir. Usa "Ler o artigo em português".';
-      }
-      button.disabled = false;
-    });
-    return button;
   }
 
   function shareButton() {
