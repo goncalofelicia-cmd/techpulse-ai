@@ -1,0 +1,10 @@
+# Bibliotecas instaladas pelo npm (recriam-se com "npm install")
+node_modules/
+
+# Chaves e segredos: nunca vão para o GitHub
+.env
+.env.*
+
+# Ficheiros temporários
+*.tmp
+*.log

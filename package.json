@@ -1,0 +1,17 @@
+{
+  "name": "techpulse-ai",
+  "version": "0.1.0",
+  "description": "Plataforma que recolhe, organiza e resume notícias de IA e tecnologia.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "update": "node pipeline/run.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2"
+  }
+}
