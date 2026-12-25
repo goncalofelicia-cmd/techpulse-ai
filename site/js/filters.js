@@ -50,7 +50,7 @@ export function filterArticles(articles, filters, { read = new Set(), sourceName
 
     if (words.length === 0) return true;
     const topics = a.subcategories.map((id) => TOPICS[id]?.label);
-    const text = simplify([a.title, a.excerpt, a.author, ...a.tags, ...topics, ...sources.map((id) => sourceNames[id])].join(' '));
+    const text = simplify([a.title, a.excerpt, a.ai?.title, a.ai?.summary, a.author, ...a.tags, ...topics, ...sources.map((id) => sourceNames[id])].join(' '));
     return words.every((word) => text.includes(word));
   });
 }

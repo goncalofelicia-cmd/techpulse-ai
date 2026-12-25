@@ -7,6 +7,7 @@ node_modules/
 # Chaves e segredos: nunca vão para o GitHub
 .env
 .env.*
+!.env.example
 
 # Ficheiros temporários
 *.tmp

@@ -46,6 +46,12 @@ describe('buildDaily', () => {
     assert.ok(daily && daily.minutes >= 1 && daily.minutes <= 6, String(daily?.minutes));
     for (const a of daily.sections.flatMap((s) => s.articles)) assert.ok(a.excerpt.length <= 301);
   });
+  test('com resumo em português, mostra esse e conta as suas palavras', () => {
+    const ai = { title: 'Título', summary: 'Resumo curto.' };
+    const [short, long] = [plenty().map((a) => ({ ...a, ai })), plenty()].map((list) => buildDaily(list, noTrends, now));
+    assert.deepEqual(short?.sections[0].articles[0].ai, ai);
+    assert.ok(Number(short?.minutes) < Number(long?.minutes));
+  });
   test('secções vazias não aparecem, e com poucas notícias não há resumo', () => {
     const daily = buildDaily([1, 2, 3, 4, 5, 6, 7].map((i) => article(`ia ${i}`, { category: 'ia' })), noTrends, now);
     assert.deepEqual(daily?.sections.map((s) => s.id), ['top', 'ia']);

@@ -1,8 +1,10 @@
 // @ts-check
 // O robô: junta todas as peças pela ordem certa. Corre com "npm run update".
 import { join } from 'node:path';
+import { addSummaries, removeOldSummaries } from './ai/enrich.js';
+import { createGroq } from './ai/groq.js';
 import { classify } from './classify.js';
-import { updateDaily } from './daily.js';
+import { buildDaily, updateDaily } from './daily.js';
 import { articleId, groupDuplicates, isFresh } from './dedupe.js';
 import { fetchSource } from './fetch.js';
 import { isNotNews } from './quality.js';
@@ -19,10 +21,10 @@ const KEEP_DAYS = 30;
 const DATA_DIR = join(import.meta.dirname, '..', 'data');
 
 /**
- * @param {{ now?: Date, fetchImpl?: typeof fetch, dataDir?: string, sources?: Source[] }} [options]
+ * @param {{ now?: Date, fetchImpl?: typeof fetch, dataDir?: string, sources?: Source[], ai?: import('./ai/groq.js').Ai | null, wait?: (ms: number) => Promise<unknown> }} [options] ai: sem ela, tudo o resto funciona na mesma
  * @returns {Promise<{ added: number, total: number, sourcesOk: number, sourcesFailed: number }>}
  */
-export async function run({ now = new Date(), fetchImpl = fetch, dataDir = DATA_DIR, sources = SOURCES } = {}) {
+export async function run({ now = new Date(), fetchImpl = fetch, dataDir = DATA_DIR, sources = SOURCES, ai = null, wait } = {}) {
   const file = (/** @type {string} */ name) => join(dataDir, name);
   const timestamp = now.toISOString();
 
@@ -82,29 +84,37 @@ export async function run({ now = new Date(), fetchImpl = fetch, dataDir = DATA_
     sourcesFailed: sources.length - sourcesOk,
   };
 
-  // 7. Gravar. Se nenhuma fonte respondeu, a hora da última atualização não muda.
+  // 7. Pedir à IA que resuma as mais importantes, a começar pelas que entrariam agora no Daily.
+  const trends = findTrends(articles, now);
+  const inDaily = buildDaily(articles, trends, now)?.sections.flatMap((section) => section.articles.map((a) => a.id));
+  const aiResult = ai && { model: ai.model, ...(await addSummaries(articles, { ai, now, dataDir, first: inDaily, wait })) };
+
+  // 8. Gravar as notícias.
   await writeJson(file('articles.json'), articles);
   await writeJson(file('sources.json'), status);
+  await removeOldSummaries(articles, dataDir);
+
+  // 9. Tendências e resumo do dia. Sem notícias frescas, ficam os que já existiam.
+  if (sourcesOk > 0) {
+    await writeJson(file('trends.json'), trends);
+    await updateDaily(articles, trends, now, dataDir);
+  }
+
+  // 10. Registar a recolha. Se nenhuma fonte respondeu, a hora da última atualização não muda.
   await writeJson(file('meta.json'), {
     lastUpdated: sourcesOk > 0 ? timestamp : (oldMeta.lastUpdated ?? null),
     lastAttempt: timestamp,
     ...summary,
-    aiEnabled: false,
+    ai: aiResult,
   });
-
-  // 8. Tendências e resumo do dia. Sem notícias frescas, ficam os que já existiam.
-  if (sourcesOk > 0) {
-    const trends = findTrends(articles, now);
-    await writeJson(file('trends.json'), trends);
-    await updateDaily(articles, trends, now, dataDir);
-  }
   return summary;
 }
 
 /** Mostra no terminal um resumo do que aconteceu. */
 async function main() {
-  console.log('A recolher notícias...\n');
-  const summary = await run();
+  const key = process.env.GROQ_API_KEY?.trim(); // a chave vem de fora (segredo do GitHub ou ficheiro .env), nunca do código
+  console.log(`A recolher notícias${key ? ' e a fazer resumos por IA (demora uns 3 minutos)' : ''}...\n`);
+  const summary = await run({ ai: key ? createGroq({ key }) : null });
 
   const status = await readJson(join(DATA_DIR, 'sources.json'), {});
   for (const source of Object.values(status)) {
@@ -120,6 +130,8 @@ async function main() {
   }
 
   console.log(`\n${summary.added} notícias novas, ${summary.total} guardadas. Fontes: ${summary.sourcesOk} a funcionar, ${summary.sourcesFailed} com erro.`);
+  const { ai } = await readJson(join(DATA_DIR, 'meta.json'), {});
+  console.log(ai ? `Resumos por IA: ${ai.added} novos, e mais ${ai.titles} títulos traduzidos.${ai.error ? ` Problema: ${ai.error}.` : ''}` : 'Resumos por IA: desligados (falta a chave GROQ_API_KEY).');
   if (summary.sourcesOk === 0) process.exitCode = 1;
 }
 

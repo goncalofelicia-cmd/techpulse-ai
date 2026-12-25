@@ -163,6 +163,18 @@ main > .field { max-width: 240px; margin-bottom: 32px; }
 .full h1 + .soft { margin-top: 16px; }
 .full figure { margin-top: 32px; }
 .full figure img { height: auto; max-height: 640px; }
+.full .body > .section { margin: 40px 0 0; }
+.full .body > .section + .sum { margin-top: 10px; }
+.explain { margin-top: 10px; padding: 26px; background: var(--band); }
+.explain h2 { font-size: 27px; line-height: 1.15; }
+.explain p.soft { margin-top: 14px; font-size: 15px; }
+.explain p:not(.soft) { margin-top: 12px; max-width: 62ch; font: 400 19px/1.55 var(--serif); }
+.analysis { max-width: 68ch; }
+.analysis .section { margin: 36px 0 10px; }
+.analysis > .soft { margin-top: 14px; font-size: 15px; }
+.points { display: grid; gap: 14px; }
+.points > div { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 18px; }
+.points dt { color: var(--soft); font-size: 15px; line-height: 1.6; }
 .status { min-height: 24px; margin-top: 14px; overflow-wrap: anywhere; }
 .facts { display: grid; gap: 20px; padding: 26px; background: var(--band); font-size: 15px; }
 .facts dt { margin-bottom: 4px; color: var(--soft); }
@@ -219,7 +231,8 @@ legend { margin-bottom: 8px; padding: 0; font-weight: 600; color: var(--mark); }
   .hot { margin-inline: -18px; padding-inline: 18px; }
   .filters { margin-inline: -18px; padding: 20px 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
   .two { grid-template-columns: minmax(0, 1fr); }
-  .facts { margin-inline: -18px; padding-inline: 18px; }
+  .facts, .explain { margin-inline: -18px; padding-inline: 18px; }
+  .points > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 
 /* ---------- Movimento discreto ---------- */

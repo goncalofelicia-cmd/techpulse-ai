@@ -1,5 +1,5 @@
 // @ts-check
-import { articleHref, favoriteButton, metaText, picture, story, trendHref } from '../components.js';
+import { articleHref, favoriteButton, metaText, picture, story, textOf, trendHref } from '../components.js';
 import { getOptionalJson } from '../data.js';
 import { el } from '../dom.js';
 import { inSection, sortArticles } from '../filters.js';
@@ -52,15 +52,22 @@ startPage('index.html', async (main, { articles, sources, meta }) => {
 
   /** @param {Article} article */
   function lead(article) {
+    const { title, summary, lang } = textOf(article);
     return el('article', { class: 'main-story', 'data-article': article.id },
       el('p', { class: 'kicker' }, 'Notícia do dia'),
-      el('h1', { lang: 'en' }, el('a', { href: articleHref(article.id) }, article.title)),
-      article.excerpt && el('p', { class: 'sum', lang: 'en' }, article.excerpt),
+      el('h1', { lang }, el('a', { href: articleHref(article.id) }, title)),
+      summary && el('p', { class: 'sum', lang }, summary),
       el('div', { class: 'meta' }, el('span', {}, metaText(article, sources)), el('span', { class: 'read-note' }, 'Lida'), favoriteButton(article)),
       el('p', { class: 'actions' },
         el('a', { href: articleHref(article.id), class: 'button strong' }, 'Abrir notícia'),
         el('a', { href: translatedPageUrl(article.url), target: '_blank', rel: 'noopener', class: 'button' }, 'Ler em português')),
       picture(article.image, { eager: true }));
+  }
+
+  /** @param {Article} a */
+  function titleLink(a) {
+    const { title, lang } = textOf(a);
+    return el('a', { href: articleHref(a.id), lang }, title);
   }
 
   /** @param {Article[]} list */
@@ -71,7 +78,7 @@ startPage('index.html', async (main, { articles, sources, meta }) => {
       el('h2', {}, 'As mais quentes'),
       el('p', { class: 'soft' }, 'O que está a dar mais que falar nos últimos 2 dias'),
       list.length > 0
-        ? el('ol', {}, list.map((a) => el('li', { 'data-article': a.id }, el('div', {}, el('a', { href: articleHref(a.id), lang: 'en' }, a.title), el('span', { class: 'soft' }, reason(a))))))
+        ? el('ol', {}, list.map((a) => el('li', { 'data-article': a.id }, el('div', {}, titleLink(a), el('span', { class: 'soft' }, reason(a))))))
         : el('p', {}, 'Ainda não há notícias com destaque na comunidade.'),
       el('a', { href: 'explorar.html?ordem=populares', class: 'button strong' }, 'Ver mais quentes'));
   }
@@ -108,7 +115,7 @@ startPage('index.html', async (main, { articles, sources, meta }) => {
     return el('section', { class: 'latest' }, el('h2', {}, title),
       el('ul', {}, list.map((a) => el('li', { 'data-article': a.id },
         el('time', { datetime: a.publishedAt }, shortTime(String(a.publishedAt))),
-        el('a', { href: articleHref(a.id), lang: 'en' }, a.title),
+        titleLink(a),
         el('span', {}, sources[a.sourceId]?.name)))),
       after);
   }

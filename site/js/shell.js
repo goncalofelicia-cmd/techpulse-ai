@@ -27,7 +27,8 @@ export async function startPage(current, render) {
   const main = /** @type {HTMLElement} */ (document.getElementById('conteudo'));
   const updated = el('a', { href: 'fontes.html', class: 'updated', title: 'Ver o estado das fontes' });
   document.getElementById('cabecalho')?.append(...header(current, updated));
-  document.getElementById('rodape')?.append(footer());
+  const credits = el('p', {}, 'O TechPulse mostra o título e um excerto, e liga sempre à publicação original. As notícias e imagens pertencem às respetivas fontes.');
+  document.getElementById('rodape')?.append(footer(credits));
 
   // Ao voltar atrás, o navegador mostra a página guardada: atualiza as marcas de "lida".
   addEventListener('pageshow', (event) => event.persisted && markRead());
@@ -35,6 +36,7 @@ export async function startPage(current, render) {
   try {
     const data = await loadData();
     showUpdated(updated, data.meta.lastUpdated);
+    if (data.articles.some((a) => a.ai)) credits.append(' Os títulos e resumos em português são escritos por IA e podem ter erros.');
     main.replaceChildren();
     await render(main, data);
     markRead();
@@ -82,9 +84,10 @@ function showUpdated(node, lastUpdated) {
   node.classList.toggle('stale', isStale);
 }
 
-function footer() {
+/** @param {HTMLElement} credits */
+function footer(credits) {
   return el('div', { class: 'wrap' },
-    el('p', {}, 'O TechPulse mostra o título e um excerto, e liga sempre à publicação original. As notícias e imagens pertencem às respetivas fontes.'),
+    credits,
     el('a', { href: 'fontes.html' }, 'Estado das fontes'));
 }
 

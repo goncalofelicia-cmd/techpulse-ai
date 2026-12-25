@@ -2,7 +2,7 @@
 // Testa o robô inteiro, do feed ao ficheiro, com uma internet a fingir.
 import { test, describe, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fetchSource } from '../pipeline/fetch.js';
@@ -98,6 +98,59 @@ describe('run', () => {
     assert.equal(meta.lastUpdated, now.toISOString());
     assert.equal(meta.lastAttempt, later.toISOString());
     assert.equal((await saved('sources.json')).alfa.lastSuccess, now.toISOString());
+  });
+
+  describe('com IA', () => {
+    const text = 'Enough words here to understand what happened to them this week, and why. ';
+    const feed = ['alfa', 'beta', 'gama', 'delta', 'epsilon', 'zeta'].map((word) =>
+      `<item><title>${word} ${word}corp ${word}phone ${word}land</title><link>https://alfa.example/${word}</link><pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate><description>${word} ${text.repeat(2)}</description></item>`);
+    const internet = /** @type {typeof fetch} */ (async () => new Response(`<rss><channel>${feed.join('')}</channel></rss>`));
+    const wait = async () => {};
+    const answer = (/** @type {any} */ { data }) => (Array.isArray(data)
+      ? { titles: [] }
+      : { title: `PT ${data.title}`, summary: 'Resumo.', keyPoints: [{ kind: 'fact', text: 'Ponto.' }], context: '', impact: '', explanation: 'Simples.' });
+    const options = (/** @type {any} */ ask, changes = {}) => ({ now, fetchImpl: internet, dataDir, sources: [source('alfa')], ai: { model: 'teste', ask }, wait, ...changes });
+
+    test('as notícias e o Daily ficam com os resumos', async () => {
+      await run(options(async (/** @type {any} */ q) => answer(q)));
+      const articles = await saved('articles.json');
+      assert.equal(articles.filter((/** @type {any} */ a) => a.ai.summary === 'Resumo.').length, 6);
+      assert.equal((await saved(`ai/${articles[0].id}.json`)).explanation, 'Simples.');
+      assert.deepEqual((await saved('meta.json')).ai, { model: 'teste', added: 6, titles: 0, error: null });
+
+      const daily = await saved('daily/2026-12-16.json');
+      assert.match(daily.sections[0].articles[0].ai.title, /^PT /);
+    });
+
+    test('na recolha seguinte os resumos continuam lá e não se pedem outra vez', async () => {
+      let asked = 0;
+      const ask = async (/** @type {any} */ q) => { asked++; return answer(q); };
+      await run(options(ask));
+      const before = asked;
+      await run(options(ask, { now: new Date(now.getTime() + 3_600_000) }));
+      assert.equal(asked, before);
+      assert.equal((await saved('articles.json')).filter((/** @type {any} */ a) => a.ai).length, 6);
+    });
+
+    test('os resumos saem com as notícias, ao fim de 30 dias', async () => {
+      await run(options(async (/** @type {any} */ q) => answer(q)));
+      await run(options(async (/** @type {any} */ q) => answer(q), { now: new Date('2027-02-01T00:00:00Z') }));
+      assert.deepEqual(await readdir(join(dataDir, 'ai')), []);
+    });
+
+    test('se a IA falhar, a recolha e o Daily fazem-se na mesma', async () => {
+      const result = await run(options(async () => { throw new Error('avaria'); }));
+      assert.equal(result.total, 6);
+      assert.deepEqual((await saved('meta.json')).ai, { model: 'teste', added: 0, titles: 0, error: 'avaria' });
+      const daily = await saved('daily/2026-12-16.json');
+      assert.equal(daily.sections[0].articles.length, 5);
+    });
+
+    test('sem IA configurada, fica registado que está desligada', async () => {
+      await run(options(null, { ai: null }));
+      assert.equal((await saved('meta.json')).ai, null);
+      assert.ok((await saved('articles.json')).every((/** @type {any} */ a) => !a.ai));
+    });
   });
 
   test('um ficheiro de dados estragado dá erro em vez de apagar tudo', async () => {

@@ -19,7 +19,7 @@ jobs:
   recolher:
     name: Recolher notícias
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     permissions:
       contents: write # para guardar as notícias no ramo "dados"
     steps:
@@ -43,6 +43,8 @@ jobs:
 
       - name: Recolher notícias novas
         run: npm run update
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }} # a chave da IA só existe neste passo; sem ela, não há resumos
 
       - name: Guardar as notícias
         run: node tools/dados.js guardar

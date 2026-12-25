@@ -2,6 +2,7 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import { SECURITY_KINDS, SUBCATEGORIES } from '../../pipeline/dictionaries.js';
+import { metaText, textOf } from '../../site/js/components.js';
 import { countBy, filterArticles, filtersFromUrl, filtersToUrl, sortArticles } from '../../site/js/filters.js';
 import { clock, dayKey, dayLabel, shortTime, timeAgo } from '../../site/js/format.js';
 import { TOPICS } from '../../site/js/labels.js';
@@ -37,6 +38,11 @@ describe('filterArticles', () => {
     assert.deepEqual(run({ q: 'robos LISBOA' }), ['Robôs em Lisboa']);
     assert.deepEqual(run({ q: 'robos porto' }), []);
     assert.deepEqual(run({ q: 'wired' }), ['Robôs em Lisboa']);
+  });
+  test('também encontra pelas palavras em português que a IA escreveu', () => {
+    const translated = article({ title: 'Court stops glasses', ai: { title: 'Tribunal trava óculos', summary: 'A decisão é dos Países Baixos.' } });
+    assert.equal(filterArticles([translated], { q: 'oculos baixos' }).length, 1);
+    assert.equal(filterArticles([translated], { q: 'court' }).length, 1);
   });
   test('cibersegurança é uma secção própria: sai de Tecnologia, mas pode estar também em IA', () => {
     const list = [article({ title: 'cyber', subcategories: ['ciberseguranca'] }), article({ title: 'ia+cyber', category: 'ia', subcategories: ['ciberseguranca'] }), article({ title: 'tec' })];
@@ -133,6 +139,23 @@ describe('datas em português', () => {
   });
 });
 
+describe('título e resumo a mostrar', () => {
+  const ai = { title: 'Título', summary: 'Resumo.' };
+  test('em português quando a IA já os escreveu; se não, os da fonte', () => {
+    assert.deepEqual(textOf(article({ excerpt: 'Text', ai })), { title: 'Título', summary: 'Resumo.', lang: 'pt' });
+    assert.deepEqual(textOf(article({ excerpt: 'Text' })), { title: 'Title', summary: 'Text', lang: 'en' });
+    assert.deepEqual(textOf(article({ excerpt: 'Text', ai: { title: 'Título' } })), { title: 'Título', summary: '', lang: 'pt' });
+  });
+  test('diz sempre quando o texto é da IA', () => {
+    const sources = /** @type {any} */ ({ verge: { name: 'The Verge' }, wired: { name: 'Wired' } });
+    const now = new Date().toISOString();
+    assert.equal(metaText(article({ publishedAt: now }), sources), 'The Verge, agora mesmo');
+    assert.equal(metaText(article({ publishedAt: now, ai }), sources), 'The Verge, agora mesmo. Resumo por IA.');
+    assert.equal(metaText(article({ publishedAt: now, ai: { title: 'Título' } }), sources), 'The Verge, agora mesmo. Título traduzido por IA.');
+    assert.equal(metaText(article({ publishedAt: now, ai, alsoIn: [{ sourceId: 'wired', id: 'x', url: '' }] }), sources), 'The Verge, agora mesmo. Também noticiado por Wired. Resumo por IA.');
+  });
+});
+
 describe('memória do navegador', () => {
   const fakeStorage = () => {
     /** @type {Map<string, string>} */
@@ -149,6 +172,11 @@ describe('memória do navegador', () => {
     assert.equal(again.favorites()[0].title, 'guardada');
     assert.equal(again.toggleFavorite(a), false);
     assert.deepEqual(again.favorites(), []);
+  });
+  test('os favoritos guardam também o resumo por IA', () => {
+    const store = createStore(fakeStorage());
+    store.toggleFavorite(article({ ai: { title: 'Título', summary: 'Resumo.' } }));
+    assert.deepEqual(store.favorites()[0].ai, { title: 'Título', summary: 'Resumo.' });
   });
   test('histórico sem repetidos, a mais recente primeiro', () => {
     const store = createStore(fakeStorage());

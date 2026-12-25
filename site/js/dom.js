@@ -1,13 +1,13 @@
 // @ts-check
 // Cria elementos da página. O texto entra sempre como texto, nunca como HTML: uma notícia não consegue meter código no site.
 
-/** @typedef {Node | string | null | undefined | false} Child */
+/** @typedef {Node | string | null | undefined | false | Child[]} Child */
 
 /**
  * el('a', { href: '/x', class: 'link' }, 'texto')
  * @param {string} tag
  * @param {Record<string, any>} [props]
- * @param {...(Child | Child[])} children
+ * @param {...Child} children listas dentro de listas também servem
  * @returns {any}
  */
 export function el(tag, props = {}, ...children) {
@@ -18,7 +18,7 @@ export function el(tag, props = {}, ...children) {
     else if ((name === 'href' || name === 'src') && !isSafe(value)) continue;
     else node.setAttribute(name, value === true ? '' : String(value));
   }
-  node.append(.../** @type {any[]} */ (children.flat().filter((child) => child !== null && child !== undefined && child !== false)));
+  node.append(.../** @type {any[]} */ (children.flat(Infinity).filter((child) => child !== null && child !== undefined && child !== false)));
   return node;
 }
 

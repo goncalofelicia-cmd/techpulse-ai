@@ -52,7 +52,7 @@ startPage('daily.html', async (main, { articles, sources }) => {
     el('h1', { class: 'page-title' }, 'TechPulse Daily'),
     el('p', { class: 'intro' }, `${dayName(daily.date)}. Lê-se em ${plural(daily.minutes, 'minuto', 'minutos')}. Feito às ${clock(daily.generatedAt)} com as notícias das 24 horas anteriores.`),
     el('div', { class: 'actions' },
-      translateButton('Traduzir o resumo', () => [...main.querySelectorAll('.daily h3 a, .daily .sum')].map((n) => /** @type {HTMLElement} */ (n)), status, 'Abre uma notícia e usa "Ler o artigo em português".'),
+      translateButton('Traduzir o resumo', () => [...main.querySelectorAll('.daily h3[lang="en"] a, .daily .sum[lang="en"]')].map((n) => /** @type {HTMLElement} */ (n)), status, 'Abre uma notícia e usa "Ler o artigo em português".'),
       older && el('a', { href: dayHref(older.date), class: 'button' }, 'Dia anterior'),
       newer && el('a', { href: dayHref(newer.date), class: 'button' }, 'Dia seguinte')),
     status,

@@ -32,7 +32,8 @@
  */
 
 /**
- * Uma notícia pronta a mostrar no site.
+ * Uma notícia pronta a mostrar no site. "ai" é o que a IA escreveu em português, quando existe: só o título, ou
+ * também o resumo (e então há mais em data/ai/<id>.json); "aiFailed" conta as respostas da IA que não se aproveitaram.
  * @typedef {RawItem & {
  *   id: string,
  *   fetchedAt: string,
@@ -43,7 +44,9 @@
  *   tags: string[],
  *   relevance: number,
  *   coverage: number,
- *   alsoIn: { sourceId: string, id: string, url: string, title?: string }[]
+ *   alsoIn: { sourceId: string, id: string, url: string, title?: string }[],
+ *   ai?: { title: string, summary?: string },
+ *   aiFailed?: number
  * }} Article
  */
 

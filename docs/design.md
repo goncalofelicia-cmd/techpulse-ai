@@ -99,11 +99,11 @@ techpulse-ai/
     trends.js         # temas em subida
     daily.js          # resumo do dia
     ai/
-      provider.js     # interface comum
-      none.js         # sem IA (regras)
-      gemini.js       # opcional, plano gratuito
-      groq.js         # opcional, plano gratuito
-      ollama.js       # opcional, modelo local (só ao correr no PC)
+      groq.js         # fala com o serviço de IA; é o único ficheiro que o conhece
+      article.js      # instruções e formato do resumo de uma notícia
+      titles.js       # tradução dos títulos que ficam sem resumo
+      check.js        # confirma o que a IA escreveu
+      enrich.js       # escolhe as notícias e respeita os limites gratuitos
     quality.js        # afastar promoções e listas de compras
     dictionaries.js   # palavras para classificar
     store.js          # ler/gravar JSON
@@ -132,11 +132,14 @@ Se não houver ligação a esse ramo, a recolha pára com erro, em vez de começ
   `title`, `url`, `source`, `author?`, `publishedAt`, `fetchedAt`, `image?`, `excerpt` (do feed, curto),
   `category`, `subcategories[]`, `companies[]`, `technologies[]`, `tags[]`, `relevance`,
   `coverage` (nº de fontes que deram a mesma notícia), `alsoIn[]` (as outras: fonte, id, link e título), `ai?`
-  (`summary`, `keyPoints[]`, `context`, `impact`, `explain`, `facts[]`, `claims[]`, `predictions[]`, `model`, `generatedAt`).
+  (`title` em português e, se houver resumo, `summary`).
+- `data/ai/<id>.json` — o resto do que a IA escreveu sobre uma notícia: `keyPoints[]` (cada um com o tipo: facto, declaração
+  ou previsão), `context`, `impact`, `explanation`, `model`, `generatedAt`. Está à parte porque só a página da notícia o lê.
+  É apagado quando a notícia sai do site.
 - `data/daily/AAAA-MM-DD.json` + `data/daily/index.json` — arquivo de resumos diários (data, minutos, secções, temas em subida).
 - `data/trends.json` — temas, contagem das últimas 24 h, normal por dia (até 7 dias anteriores), fontes e notícias ligadas.
 - `data/sources.json` — por fonte: última tentativa, último sucesso, nº de itens, erro.
-- `data/meta.json` — hora da última atualização, versão, se a IA estava ativa.
+- `data/meta.json` — hora da última atualização, números da recolha, e como correu a IA (modelo, resumos, títulos, erro).
 
 Prevenção de duplicados: `id` por URL normalizado (sem `utm_*`, `ref`, barra final, `www`),
 mais agrupamento por semelhança de título e excerto entre fontes. Cada notícia é comparada com todas as versões do grupo.
@@ -171,25 +174,47 @@ mais agrupamento por semelhança de título e excerto entre fontes. Cada notíci
 - "Ler em português" abre o artigo original no Google Tradutor. Funciona em qualquer navegador; alguns sites podem recusar.
 - "Traduzir título e excerto" usa o tradutor que já vem no Chrome e no Edge recentes. A tradução é feita no computador
   de quem lê; na primeira vez o navegador descarrega o dicionário. Nos outros navegadores o botão não aparece.
-- Quando a IA estiver ligada, o título em português passa a vir já pronto (ver §7).
+- As notícias que a IA já tratou têm o título e o resumo em português (ver §7). Nessas, o botão traduz só o excerto original.
 
 **Popularidade ("mais quentes"):** como o site é de uma pessoa, "mais populares" = pontos do Hacker News + nº de
 fontes que cobrem a mesma notícia (não há contagem de visitas).
 
 ## 7. IA
 
-- Interface única `generate(article) → resultado validado`; fornecedor escolhido por variável
-  `AI_PROVIDER` (`none` | `gemini` | `groq` | `ollama`). Chaves só em GitHub Secrets.
-- **Sem chave:** classificação e relevância por regras; resumo = excerto do feed, marcado
-  claramente como "excerto da fonte", e sem "Explica-me isto" (botão escondido, não decorativo).
-- **Com chave:** IA só para as ~25 notícias novas mais relevantes por execução (limites gratuitos).
-  Recebe apenas título + excerto do feed → resumos originais, sem reproduzir o artigo.
-  Indica-se sempre que o resumo se baseia no excerto da fonte.
-- **Segurança contra instruções nos artigos:** o texto externo vai delimitado e identificado
-  como dados; a IA não tem ferramentas nem acesso a nada; a resposta tem de ser JSON com
-  formato fixo, validada e com tamanhos limitados — se falhar, cai para o modo sem IA.
-- Daily: com IA é um texto corrido; sem IA são listas estruturadas pelas mesmas secções.
-- Títulos ficam no original; com IA acrescenta-se título em português.
+**Serviço escolhido: Groq, modelo `openai/gpt-oss-120b`** (visto nas páginas oficiais em 25 de dezembro de 2026). Tem plano gratuito
+sem cartão, 100 pedidos e 200 mil tokens por dia, aceita clientes no Espaço Económico Europeu e, por omissão, não guarda o que recebe.
+Garante também que a resposta vem no formato pedido. O que ficou de fora:
+
+- **Gemini:** as regras da Google só permitem o plano pago em serviços disponíveis no Espaço Económico Europeu, e este site é público.
+- **GitHub Models:** foi encerrado em 30 de julho de 2026.
+- **Ollama** (modelo no próprio computador): só trabalharia com o PC ligado, e o site tem de se atualizar sem ele.
+
+Para trocar de serviço basta outro ficheiro como `groq.js`, que devolva `{ model, ask }`.
+
+- **O interruptor é a chave.** Com `GROQ_API_KEY` há IA; sem ela tudo o resto funciona na mesma, com o excerto da fonte, e o
+  "Explica-me isto" não aparece. Online, a chave é um segredo do GitHub que só existe no passo da recolha. No computador, está no
+  ficheiro `.env`, que o git ignora.
+- **Limites:** por recolha, 6 resumos e 1 pedido que traduz até 30 títulos. Em 8 recolhas são 56 pedidos.
+  O que limita são os tokens: cada resumo gasta perto de 3 mil.
+  Primeiro vão as notícias que entrariam no Daily, depois as mais relevantes, só das últimas 48 horas. Com menos de 120 letras de
+  excerto não se pede resumo: nos testes, a IA completava a história com coisas inventadas.
+- **Crime e justiça sem resumo:** com a notícia de um suspeito real, a IA transformou "planear" em "tentar" um homicídio, mesmo com regras
+  contra isso. Nestas notícias só traduz o título.
+- **Esforço médio** (`reasoning_effort`): com o esforço baixo, mais barato, inventava pormenores nas notícias curtas.
+- **O que a IA recebe:** só o título e o excerto públicos, uma notícia por pedido, para uma não influenciar o resumo de outra.
+- **Contra instruções escondidas nas notícias:** o texto externo vai numa mensagem à parte das regras, em JSON, e as regras dizem que
+  é matéria e não ordens. A IA não tem ferramentas nem acesso a nada: só pode devolver texto.
+- **O que se confirma na resposta** (`check.js`): formato, tamanho, sem HTML nem links, nenhum número com 2 ou mais algarismos que não
+  esteja na notícia, e nenhuma referência a Portugal que a notícia não faça. Uma parte má desaparece; se faltar o título, o resumo ou os pontos, fica o excerto da fonte. Só se tenta 2 vezes.
+- **Factos, declarações e previsões:** cada ponto-chave tem o seu tipo à vista. O contexto e o impacto estão marcados como conhecimento
+  geral da IA.
+- **Honestidade:** cada texto diz que é da IA, com base em quê, e tem o título original e o link ao lado.
+- **Daily:** mostra os títulos e resumos em português das notícias que a IA já tratou. Chegou a ter um texto corrido sobre o dia inteiro,
+  retirado nos testes: ao juntar várias notícias, a IA trocava factos entre elas (deu como proibida em Portugal uma venda proibida nos
+  Países Baixos).
+- **Se a IA falhar:** a recolha e o Daily fazem-se na mesma, e a página *Estado das fontes* diz o que aconteceu.
+
+Limitação conhecida: a verificação apanha números inventados, mas não todas as frases erradas. Por isso o aviso e o link para o original.
 
 ## 8. Segurança e qualidade
 
@@ -235,7 +260,7 @@ faz os commits, cria as contas e toma as decisões.
 8. Automação no GitHub Actions + GitHub Pages.
 9. Testes finais, README, relatório.
 
-Feito até agora: fases 0 a 5, 7 e 8. O "Explica-me isto" e o resumo da página da notícia chegam na fase 6.
+Feito até agora: fases 0 a 8. Falta o relatório final.
 
 ## 12. Decisões deixadas ao construtor
 

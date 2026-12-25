@@ -2,7 +2,7 @@
 // A memória do site: favoritos, histórico e preferências. Fica só neste navegador, nunca sai do computador.
 
 /** @typedef {import('../../pipeline/types.js').Article} Article */
-/** @typedef {Pick<Article, 'id' | 'title' | 'url' | 'sourceId' | 'publishedAt' | 'excerpt' | 'image' | 'category' | 'subcategories' | 'companies' | 'technologies' | 'tags'>} Snapshot */
+/** @typedef {Pick<Article, 'id' | 'title' | 'url' | 'sourceId' | 'publishedAt' | 'excerpt' | 'image' | 'category' | 'subcategories' | 'companies' | 'technologies' | 'tags' | 'ai'>} Snapshot */
 /** @typedef {Snapshot & { openedAt: string }} Opened */
 /** @typedef {{ favorites: Snapshot[], history: Opened[], read: Record<string, string>, topics: string[], theme: 'dark' | 'light' }} State */
 
@@ -11,8 +11,8 @@ const MAX_HISTORY = 300;
 const MAX_READ = 5000;
 
 /** Cópia dos dados essenciais: a notícia continua nos favoritos depois de sair do site (30 dias). @param {Article | Snapshot} a @returns {Snapshot} */
-const snapshot = ({ id, title, url, sourceId, publishedAt, excerpt, image, category, subcategories, companies, technologies, tags }) =>
-  ({ id, title, url, sourceId, publishedAt, excerpt, image, category, subcategories, companies, technologies, tags });
+const snapshot = ({ id, title, url, sourceId, publishedAt, excerpt, image, category, subcategories, companies, technologies, tags, ai }) =>
+  ({ id, title, url, sourceId, publishedAt, excerpt, image, category, subcategories, companies, technologies, tags, ai });
 
 /** @param {Pick<Storage, 'getItem' | 'setItem'>} storage */
 export function createStore(storage) {

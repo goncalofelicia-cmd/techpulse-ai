@@ -56,7 +56,7 @@ export function buildDaily(articles, trends, now) {
     pick('atencao', today.filter((a) => popularity(a) >= 100).sort((a, b) => popularity(b) - popularity(a)), 3),
   ].filter((section) => section.articles.length > 0).sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
-  const words = sections.flatMap((s) => s.articles).map((a) => `${a.title} ${a.excerpt}`).join(' ').split(/\s+/).length;
+  const words = sections.flatMap((s) => s.articles).map((a) => (a.ai ? `${a.ai.title} ${a.ai.summary ?? ''}` : `${a.title} ${a.excerpt}`)).join(' ').trim().split(/\s+/).length;
   return {
     date: lisbon(now).date,
     generatedAt: now.toISOString(),
@@ -79,8 +79,8 @@ function varied(sorted, count) {
 }
 
 /** Só o que a página precisa: o resumo continua completo quando a notícia sair do site. @param {Article} a */
-function snapshot({ id, title, url, sourceId, publishedAt, excerpt, image, category, subcategories, companies, technologies, tags, coverage, points, alsoIn }) {
-  return { id, title, url, sourceId, publishedAt, excerpt: shorten(excerpt), image, category, subcategories, companies, technologies, tags, coverage, points, alsoIn };
+function snapshot({ id, title, url, sourceId, publishedAt, excerpt, image, category, subcategories, companies, technologies, tags, coverage, points, alsoIn, ai }) {
+  return { id, title, url, sourceId, publishedAt, excerpt: shorten(excerpt), image, category, subcategories, companies, technologies, tags, coverage, points, alsoIn, ai };
 }
 
 /** Corta sem partir palavras. @param {string} text */
@@ -117,7 +117,7 @@ export async function updateDaily(articles, trends, now, dataDir) {
   const daily = buildDaily(articles, trends, now);
   if (!daily) return null;
   await writeJson(join(dataDir, 'daily', `${date}.json`), daily);
-  const entry = { date, minutes: daily.minutes, headline: daily.sections[0].articles[0].title };
+  const entry = { date, minutes: daily.minutes, headline: daily.sections[0].articles[0].ai?.title ?? daily.sections[0].articles[0].title };
   await writeJson(indexFile, [entry, ...index].sort((a, b) => b.date.localeCompare(a.date)));
   return date;
 }

@@ -3,7 +3,7 @@
 
 /** @typedef {import('../../pipeline/types.js').Article} Article */
 /** @typedef {{ name: string, homepage: string, ok: boolean, error: string | null, items: number, lastAttempt: string, lastSuccess: string | null }} SourceStatus */
-/** @typedef {{ articles: Article[], sources: Record<string, SourceStatus>, meta: { lastUpdated: string | null } }} SiteData */
+/** @typedef {{ articles: Article[], sources: Record<string, SourceStatus>, meta: { lastUpdated: string | null, ai?: { model: string, added: number, titles: number, error: string | null } | null } }} SiteData */
 
 /** @param {string} name ex.: 'articles.json' */
 export async function getJson(name) {

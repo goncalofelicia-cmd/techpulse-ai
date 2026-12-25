@@ -1,7 +1,7 @@
 // @ts-check
 import { el } from '../dom.js';
 import { countBy } from '../filters.js';
-import { fullDate, timeAgo } from '../format.js';
+import { fullDate, plural, timeAgo } from '../format.js';
 import { startPage } from '../shell.js';
 
 startPage('fontes.html', (main, { articles, sources, meta }) => {
@@ -19,5 +19,6 @@ startPage('fontes.html', (main, { articles, sources, meta }) => {
         el('td', { class: s.ok ? 'ok' : 'bad' }, s.ok ? 'A funcionar' : s.error),
         el('td', {}, s.lastSuccess ? timeAgo(s.lastSuccess) : 'Nunca'),
         el('td', {}, String(saved.get(id) ?? 0))))))),
-    el('p', { class: 'soft intro' }, 'Algumas fontes publicam pouco: 0 notícias não quer dizer que haja um problema.'));
+    el('p', { class: 'soft intro' }, 'Algumas fontes publicam pouco: 0 notícias não quer dizer que haja um problema.'),
+    meta.ai && el('p', { class: 'intro' }, `Resumos por IA: ${plural(meta.ai.added, 'novo', 'novos')} na última recolha, e mais ${plural(meta.ai.titles, 'título traduzido', 'títulos traduzidos')}. Modelo: ${meta.ai.model}.`, meta.ai.error && ` Houve um problema: ${meta.ai.error}.`));
 });

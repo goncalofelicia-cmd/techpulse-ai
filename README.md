@@ -10,17 +10,19 @@ As notícias de inteligência artificial, tecnologia e cibersegurança num só s
 - Reconhece quando vários sites dão a mesma notícia e mostra-a uma vez, com todas as fontes.
 - Escolhe a notícia do dia e mostra as mais quentes.
 - Faz o **TechPulse Daily**, um resumo do dia para ler em cerca de 5 minutos, com arquivo por dia.
+- Com IA, escreve em português o título, o resumo, os pontos-chave, o contexto e o impacto das notícias mais importantes, e tem o
+  botão **Explica-me isto**, que explica a notícia sem termos técnicos. Diz sempre o que foi escrito pela IA.
 - Mostra **tendências**: temas de que se fala mais do que o normal.
 - Tem pesquisa, filtros, favoritos, histórico, lidas e não lidas, recomendações por tema, modo escuro e claro.
 - Traduz: o artigo inteiro pelo Google Tradutor, ou o título e o excerto no próprio Chrome ou Edge.
 
-O site mostra o título e um excerto curto e liga sempre ao artigo original.
+Os resumos partem só do título e do excerto que as fontes publicam, e cada notícia liga sempre ao artigo original.
 
 ## Como funciona
 
 ```
 GitHub Actions, a cada 3 horas
-  robô (pipeline/): recolhe, limpa, junta repetidas, classifica, dá uma nota, calcula tendências, faz o Daily
+  robô (pipeline/): recolhe, limpa, junta repetidas, classifica, dá uma nota, resume com IA, calcula tendências, faz o Daily
   notícias: guardadas no ramo "dados"
   site (site/) + notícias: publicados no GitHub Pages
 ```
@@ -42,6 +44,23 @@ Precisas do [Node.js](https://nodejs.org) 24.2 ou mais recente.
 
 O que recolhes no computador não vai para o site. Só a automação atualiza as notícias online.
 
+## Os resumos por IA
+
+São feitos pelo [Groq](https://console.groq.com), no plano gratuito, que não pede cartão. Sem chave o site funciona na mesma, com os
+excertos das fontes. Para ligar:
+
+1. Cria uma chave em https://console.groq.com/keys.
+2. No computador: copia `.env.example` com o nome `.env` e põe a chave a seguir ao `=`. O git ignora este ficheiro.
+3. No site: `gh secret set -f .env` guarda a mesma chave como segredo no GitHub. Também dá em *Settings*, *Secrets and variables*,
+   *Actions*, com o nome `GROQ_API_KEY`.
+
+- **Limites:** cada recolha faz até 6 resumos e traduz até 30 títulos. O plano gratuito dá 100 pedidos e 200 mil tokens (pedaços de
+  palavras) por dia, o que chega para as 8 recolhas automáticas e algumas à mão. Se o limite acabar, a recolha continua sem IA.
+- **Crime e justiça:** estas notícias só levam o título traduzido. Nos testes, a IA agravou uma acusação contra uma pessoa.
+- **Desligar:** apaga o segredo no GitHub, ou a chave no `.env`.
+- **Se a chave aparecer nalgum lado por engano:** apaga-a em https://console.groq.com/keys e cria outra.
+- **Se o modelo for descontinuado:** a página *Estado das fontes* avisa. Muda o nome em `pipeline/ai/groq.js`.
+
 ## A automação
 
 O ficheiro é [.github/workflows/atualizar.yml](.github/workflows/atualizar.yml). Corre às 1h15, 4h15, 7h15, 10h15, 13h15,
@@ -58,7 +77,9 @@ O Daily sai na primeira recolha depois das 7h.
 
 ## Segurança
 
-- Não há chaves nem palavras-passe no código. Se um dia forem precisas, ficam em *Settings*, *Secrets and variables*, *Actions*.
+- Não há chaves no código nem no site. A chave da IA é um segredo do GitHub, usado só no passo que recolhe as notícias.
+- A IA recebe as notícias como texto para resumir, nunca como ordens, e não tem acesso a nada. O que responde é verificado antes de ser
+  publicado.
 - Tudo o que vem das fontes é tratado como não confiável: o HTML é removido, só são aceites links `http(s)`, e no site
   o texto entra sempre como texto.
 - Cada página tem uma política de segurança (CSP) que não deixa correr código de outros sites.
@@ -76,6 +97,8 @@ O Daily sai na primeira recolha depois das 7h.
 
 ## O que ainda não faz
 
-- Os resumos por IA e o "Explica-me isto" ainda não estão ligados. Por agora os textos são excertos das fontes, em inglês.
+- A IA só resume as notícias mais importantes e com texto suficiente. Das outras traduz o título, ou ficam em inglês.
+- A IA pode errar. Números que não estejam na notícia são recusados, mas uma frase errada pode passar. O português também tem
+  falhas de vez em quando.
 - As tendências só conhecem os nomes que estão em `pipeline/dictionaries.js`.
 - Algumas notícias repetidas podem escapar, se os títulos forem muito diferentes.

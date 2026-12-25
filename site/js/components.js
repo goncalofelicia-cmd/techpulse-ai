@@ -12,15 +12,21 @@ import { canTranslateHere, translateTexts } from './translate.js';
 /** @param {string} id */
 export const articleHref = (id) => `noticia.html?id=${encodeURIComponent(id)}`;
 
-/** Ex.: The Verge, há 5 horas, 309 pontos. Também noticiado por Hacker News. @param {Article | Snapshot} article @param {Sources} sources */
+/** Título e resumo em português quando a IA já os escreveu; se não, os da fonte. @param {Pick<Article, 'title' | 'excerpt' | 'ai'>} article */
+export const textOf = ({ title, excerpt, ai }) => (ai ? { title: ai.title, summary: ai.summary ?? '', lang: 'pt' } : { title, summary: excerpt, lang: 'en' });
+
+/** Ex.: The Verge, há 5 horas, 309 pontos. Também noticiado por Hacker News. Resumo por IA. @param {Article | Snapshot} article @param {Sources} sources */
 export function metaText(article, sources) {
   const { alsoIn = [], points } = /** @type {Partial<Article>} */ (article);
   const name = (/** @type {string} */ id) => sources[id]?.name ?? id;
   const others = [...new Set(alsoIn.map((o) => o.sourceId))].filter((id) => id !== article.sourceId).map(name);
   const parts = [name(article.sourceId), timeAgo(String(article.publishedAt))];
   if (points) parts.push(plural(points, 'ponto', 'pontos'));
-  const also = others.length > 0 ? `. Também noticiado por ${new Intl.ListFormat('pt-PT').format(others)}.` : '';
-  return parts.join(', ') + also;
+  const notes = [
+    others.length > 0 && `Também noticiado por ${new Intl.ListFormat('pt-PT').format(others)}.`,
+    article.ai && (article.ai.summary ? 'Resumo por IA.' : 'Título traduzido por IA.'),
+  ].filter(Boolean);
+  return parts.join(', ') + (notes.length > 0 ? `. ${notes.join(' ')}` : '');
 }
 
 /** @param {Article | Snapshot} article @param {{ withText?: boolean }} [options] */
@@ -56,10 +62,11 @@ export function picture(src, { eager = false } = {}) {
 export function story(article, sources, { size = 'normal', withPicture = false, withExcerpt = false, isGone = false } = {}) {
   const link = isGone ? { href: article.url, target: '_blank', rel: 'noopener' } : { href: articleHref(article.id) };
   const figure = withPicture ? picture(article.image) : null;
+  const { title, summary, lang } = textOf(article);
   return el('article', { class: ['story', size, figure && 'pic'].filter(Boolean).join(' '), 'data-article': article.id },
     el('div', {},
-      el('h3', { lang: 'en' }, el('a', link, article.title)),
-      withExcerpt && article.excerpt && el('p', { class: 'sum', lang: 'en' }, article.excerpt),
+      el('h3', { lang }, el('a', link, title)),
+      withExcerpt && summary && el('p', { class: 'sum', lang }, summary),
       el('div', { class: 'meta' }, el('span', {}, metaText(article, sources)), el('span', { class: 'read-note' }, 'Lida'), favoriteButton(article))),
     figure);
 }
@@ -107,7 +114,8 @@ export function storyList(articles, sources, { byDay = false, empty }) {
 }
 
 /**
- * Traduz textos da página e volta ao original. Só aparece em navegadores com tradutor próprio (Chrome e Edge).
+ * Traduz textos da página e volta ao original. Só aparece em navegadores com tradutor próprio (Chrome e Edge),
+ * e se houver alguma coisa por traduzir.
  * @param {string} label
  * @param {() => HTMLElement[]} getNodes elementos a traduzir
  * @param {HTMLElement} status onde explicar o que está a acontecer
@@ -118,7 +126,7 @@ export function translateButton(label, getNodes, status, advice) {
   let texts = null;
   let isTranslated = false;
   const button = el('button', { type: 'button', class: 'button', hidden: true }, label);
-  canTranslateHere().then((can) => { button.hidden = !can; });
+  canTranslateHere().then((can) => { button.hidden = !can || getNodes().length === 0; });
 
   button.addEventListener('click', async () => {
     button.disabled = true;

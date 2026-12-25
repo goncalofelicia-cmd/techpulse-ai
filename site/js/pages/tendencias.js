@@ -1,5 +1,5 @@
 // @ts-check
-import { articleHref, trendHref } from '../components.js';
+import { articleHref, textOf, trendHref } from '../components.js';
 import { getOptionalJson } from '../data.js';
 import { el } from '../dom.js';
 import { plural } from '../format.js';
@@ -34,6 +34,6 @@ startPage('tendencias.html', async (main, { articles }) => {
     return el('article', {},
       el('h3', {}, el('a', { href: trendHref(t) }, trendLabel(t))),
       el('p', { class: 'soft' }, `${plural(t.today, 'notícia', 'notícias')} de ${plural(t.sources, 'fonte', 'fontes')}. ${usual === 0 ? 'Num dia normal quase não aparece.' : `Num dia normal ${usual === 1 ? 'seria' : 'seriam'} cerca de ${usual}.`}`),
-      el('ul', {}, t.articles.map((id) => byId.get(id)).filter((a) => a !== undefined).map((a) => el('li', { 'data-article': a.id }, el('a', { href: articleHref(a.id), lang: 'en' }, a.title)))));
+      el('ul', {}, t.articles.map((id) => byId.get(id)).filter((a) => a !== undefined).map((a) => el('li', { 'data-article': a.id }, el('a', { href: articleHref(a.id), lang: textOf(a).lang }, textOf(a).title)))));
   }
 });
