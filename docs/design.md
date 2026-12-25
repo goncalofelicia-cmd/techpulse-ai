@@ -69,7 +69,7 @@ GitHub Actions (cron a cada 3 h + botão manual)
         8. tendências → temas que sobem em várias fontes
         9. daily      → uma vez por dia (07:00 Lisboa) gera o TechPulse Daily
        10. gravar     → ficheiros JSON em data/ + estado das fontes + hora da atualização
-   └─ commit dos dados → publica no GitHub Pages
+   └─ guarda data/ no ramo "dados" → publica site/ + data/ no GitHub Pages
 
 Navegador
    └─ páginas HTML + CSS + JavaScript (módulos), lêem data/*.json
@@ -87,7 +87,7 @@ incluído no Node (`node --test`). Pedidos HTTP com `fetch` nativo.
 
 ```
 techpulse-ai/
-  .github/workflows/update.yml   # agendamento
+  .github/workflows/atualizar.yml   # a automação
   pipeline/
     sources.js        # lista de fontes (nome, url, tipo, categoria por omissão)
     fetch.js          # recolha com timeout e limite de tamanho
@@ -115,13 +115,18 @@ techpulse-ai/
     js/  shell.js (cabeçalho, erros)  components.js  dom.js  data.js  store.js (memória)  filters.js  recommend.js
          highlights.js (notícia do dia, mais quentes)  translate.js  format.js  labels.js  theme.js  pages/ (uma por página)
   tools/serve.js       # ver o site no computador: npm run dev
-  data/                # gerado pela automação (vai para o site)
+  tools/dados.js       # guardar e trazer as notícias do ramo "dados"
+  data/                # gerado pelo robô; não vai para o ramo do código
   tests/  + fixtures/  # feeds de exemplo para testes
   docs/
   README.md
 ```
 
 ### Dados (o "modelo de dados" em ficheiros)
+
+Os ficheiros vivem no ramo `dados`, separados do código. Assim o histórico do `main` tem só trabalho do autor e o robô
+nunca entra em conflito com ele. O ramo tem sempre um único commit, para o repositório não crescer sem parar.
+Se não houver ligação a esse ramo, a recolha pára com erro, em vez de começar do zero e apagar o arquivo.
 
 - `data/articles.json` — notícias dos últimos 30 dias. Cada uma: `id` (hash do URL normalizado),
   `title`, `url`, `source`, `author?`, `publishedAt`, `fetchedAt`, `image?`, `excerpt` (do feed, curto),
@@ -204,11 +209,13 @@ Verificadas em 24 de dezembro de 2026: 22 fontes a funcionar, 7 delas de ciberse
 
 ## 10. Agendamento e publicação
 
-- GitHub Actions: `cron: "15 */3 * * *"` (8×/dia) + `workflow_dispatch`. O Daily é gerado na
-  primeira execução depois das 07:00 de Lisboa.
+- GitHub Actions: 8×/dia, das 1h15 às 22h15, no fuso horário de Lisboa, mais o botão manual e cada envio de código novo.
+  O Daily é gerado na recolha das 7h15.
+- Os testes correm em cada envio de código. Se falharem, o site não é publicado e fica a versão anterior.
+- A parte que recolhe só pode escrever no repositório; a que publica só pode publicar.
 - Grátis em repositório público (necessário também para GitHub Pages grátis).
 - Riscos conhecidos: o GitHub pode atrasar execuções agendadas alguns minutos; workflows agendados
-  podem ser desativados após 60 dias sem atividade no repositório — documentar como reativar.
+  podem ser desativados após 60 dias sem atividade no repositório. O README explica como reativar.
 - Correr localmente: `npm run update` (pipeline) e um servidor estático para o site.
 - **v2 possível:** mover dados para PostgreSQL (Neon) + API, se for preciso IA a pedido ou multi-utilizador.
 
@@ -228,7 +235,7 @@ faz os commits, cria as contas e toma as decisões.
 8. Automação no GitHub Actions + GitHub Pages.
 9. Testes finais, README, relatório.
 
-Feito até agora: fases 0 a 5 e fase 7 (falta criar o repositório no GitHub). O "Explica-me isto" e o resumo da página da notícia chegam na fase 6.
+Feito até agora: fases 0 a 5, 7 e 8. O "Explica-me isto" e o resumo da página da notícia chegam na fase 6.
 
 ## 12. Decisões deixadas ao construtor
 

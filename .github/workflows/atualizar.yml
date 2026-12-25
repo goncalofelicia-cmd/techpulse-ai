@@ -1,0 +1,74 @@
+# A automação: um computador do GitHub faz isto sozinho, mesmo com o teu desligado.
+name: Atualizar o site
+
+on:
+  schedule:
+    - cron: '15 1-22/3 * * *' # às 1h15, 4h15, 7h15, 10h15, 13h15, 16h15, 19h15 e 22h15
+      timezone: 'Europe/Lisbon'
+  push:
+    branches: [main] # quando envias código novo
+  workflow_dispatch: # botão "Run workflow", só para quem tem acesso ao repositório
+
+permissions: {} # nada por omissão: cada parte pede só o que precisa
+
+concurrency: # nunca duas ao mesmo tempo
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  recolher:
+    name: Recolher notícias
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # para guardar as notícias no ramo "dados"
+    steps:
+      - name: Copiar o código
+        uses: actions/checkout@v7
+
+      - name: Instalar o Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: Instalar as bibliotecas
+        run: npm ci --ignore-scripts
+
+      - name: Testar o código
+        if: github.event_name != 'schedule' # o código só muda quando é enviado
+        run: npm test
+
+      - name: Ir buscar as notícias já guardadas
+        run: node tools/dados.js buscar
+
+      - name: Recolher notícias novas
+        run: npm run update
+
+      - name: Guardar as notícias
+        run: node tools/dados.js guardar
+
+      - name: Juntar as páginas e as notícias
+        run: |
+          cp -r site publicar
+          cp -r data publicar/data
+
+      - name: Entregar para publicação
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: publicar
+
+  publicar:
+    name: Publicar o site
+    needs: recolher # se a recolha ou os testes falharem, fica online a versão anterior
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: site
+        uses: actions/deploy-pages@v5

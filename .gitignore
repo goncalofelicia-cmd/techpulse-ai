@@ -1,6 +1,9 @@
 # Bibliotecas instaladas pelo npm (recriam-se com "npm install")
 node_modules/
 
+# Notícias: vivem no ramo "dados", atualizado pela automação (para as trazer: npm run dados)
+/data/
+
 # Chaves e segredos: nunca vão para o GitHub
 .env
 .env.*

@@ -10,7 +10,8 @@
   "scripts": {
     "test": "node --test \"tests/**/*.test.js\"",
     "update": "node pipeline/run.js",
-    "dev": "node tools/serve.js"
+    "dev": "node tools/serve.js",
+    "dados": "node tools/dados.js buscar"
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.2"
