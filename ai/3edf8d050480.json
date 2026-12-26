@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Swift Native é uma prova de conceito que executa um framework semelhante ao SwiftUI em iOS e Android."
+  },
+  {
+   "kind": "claim",
+   "text": "Claude Code afirma que o projeto foi inspirado no Blood Native."
+  },
+  {
+   "kind": "claim",
+   "text": "O autor afirma que o Swift Native ainda está longe de alcançar a paridade de funcionalidades do SwiftUI."
+  },
+  {
+   "kind": "prediction",
+   "text": "O autor sugere que pode não ser vantajoso continuar a desenvolver o projeto na atual era de agentes de IA."
+  }
+ ],
+ "context": "SwiftUI é a estrutura da Apple para criar interfaces em Swift; React Native permite desenvolver aplicações nativas com JavaScript; Fabric é a nova arquitetura de renderização do React Native.",
+ "impact": "Pode incentivar a experimentação de código Swift em Android, mas o impacto será limitado enquanto o projeto permanecer numa fase de prova de conceito.",
+ "explanation": "O Swift Native é um pequeno projecto que tenta levar a forma de criar interfaces da Apple, o SwiftUI, para Android também. Usa partes do React Native, nomeadamente o seu motor de renderização chamado Fabric, e permite atualizar o código sem reiniciar a aplicação. Foi criado por Claude Code, inspirado num outro projecto chamado Blood Native. O criador ainda acha que falta muito para ser tão completo quanto o SwiftUI da Apple.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T19:17:39.778Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "O autor afirma que milhares de projectos de software são lançados todos os dias"
+  },
+  {
+   "kind": "claim",
+   "text": "Ele alega que poucos utilizadores instalam ou utilizam esses projectos"
+  },
+  {
+   "kind": "claim",
+   "text": "Diz que os membros de comunidades de nicho passam o tempo a desenvolver as suas próprias ferramentas, que também não são adotadas"
+  }
+ ],
+ "context": "Software são programas informáticos que permitem a execução de tarefas em computadores ou dispositivos eletrónicos.",
+ "impact": "Esta situação pode reduzir a eficiência do desenvolvimento de software e dificultar a adoção de novas tecnologias.",
+ "explanation": "Existe muito mais software a ser criado do que o número de utilizadores que o utilizam. Muitos projectos são lançados, mas permanecem sem ser instalados. As pessoas que pertencem a comunidades específicas acabam por criar as suas próprias ferramentas. Essas ferramentas também acabam por não ser adotadas pelos utilizadores.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T18:03:55.572Z"
+}

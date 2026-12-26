@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Dispositivos de rastreio minúsculos foram colocados numa borboleta monarca para monitorizar o seu percurso."
+  },
+  {
+   "kind": "fact",
+   "text": "Os dados de localização são mostrados num aplicativo de telemóvel como pontos azuis que se deslocam de Gainesville a Ohio."
+  },
+  {
+   "kind": "fact",
+   "text": "O acompanhamento foi realizado por Jaret Daniels, entomologista da Universidade da Flórida."
+  }
+ ],
+ "context": "A borboleta monarca (Danaus plexippus) é conhecida pela sua migração anual entre a América do Norte e o México. Pequenos rastreadores são transmissores de rádio de tamanho reduzido que podem ser fixados a animais para enviar a sua posição.",
+ "impact": "Esta tecnologia pode melhorar o conhecimento sobre rotas de migração de insetos e apoiar esforços de conservação.",
+ "explanation": "Pequenos rastreadores são dispositivos quase invisíveis que enviam sinais de localização. Quando são presos a uma borboleta monarca, o sinal chega a um receptor que o mostra num aplicativo no telemóvel. O cientista vê então uma linha de pontos azuis que indica onde a borboleta passou, permitindo seguir a viagem completa do inseto.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T02:18:49.435Z"
+}

@@ -1,0 +1,222 @@
+{
+ "techcrunch": {
+  "name": "TechCrunch",
+  "homepage": "https://techcrunch.com/",
+  "ok": true,
+  "error": null,
+  "ms": 204,
+  "items": 20,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "verge": {
+  "name": "The Verge",
+  "homepage": "https://www.theverge.com/",
+  "ok": true,
+  "error": null,
+  "ms": 62,
+  "items": 10,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "arstechnica": {
+  "name": "Ars Technica",
+  "homepage": "https://arstechnica.com/",
+  "ok": true,
+  "error": null,
+  "ms": 77,
+  "items": 20,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "mittr": {
+  "name": "MIT Technology Review",
+  "homepage": "https://www.technologyreview.com/",
+  "ok": true,
+  "error": null,
+  "ms": 124,
+  "items": 10,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "wired": {
+  "name": "Wired",
+  "homepage": "https://www.wired.com/",
+  "ok": true,
+  "error": null,
+  "ms": 105,
+  "items": 50,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "theregister": {
+  "name": "The Register",
+  "homepage": "https://www.theregister.com/",
+  "ok": false,
+  "error": "boolean attribute 'defer' is not allowed.:7:17",
+  "ms": 324,
+  "items": 0,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T10:56:39.378Z"
+ },
+ "bleepingcomputer": {
+  "name": "BleepingComputer",
+  "homepage": "https://www.bleepingcomputer.com/",
+  "ok": true,
+  "error": null,
+  "ms": 88,
+  "items": 15,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "krebs": {
+  "name": "Krebs on Security",
+  "homepage": "https://krebsonsecurity.com/",
+  "ok": false,
+  "error": "O site respondeu com o erro 403",
+  "ms": 237,
+  "items": 0,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T10:56:39.378Z"
+ },
+ "therecord": {
+  "name": "The Record",
+  "homepage": "https://therecord.media/",
+  "ok": true,
+  "error": null,
+  "ms": 206,
+  "items": 5,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "securityweek": {
+  "name": "SecurityWeek",
+  "homepage": "https://www.securityweek.com/",
+  "ok": true,
+  "error": null,
+  "ms": 133,
+  "items": 10,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "darkreading": {
+  "name": "Dark Reading",
+  "homepage": "https://www.darkreading.com/",
+  "ok": true,
+  "error": null,
+  "ms": 858,
+  "items": 50,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "thehackernews": {
+  "name": "The Hacker News (segurança)",
+  "homepage": "https://thehackernews.com/",
+  "ok": true,
+  "error": null,
+  "ms": 470,
+  "items": 50,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "cyberscoop": {
+  "name": "CyberScoop",
+  "homepage": "https://cyberscoop.com/",
+  "ok": true,
+  "error": null,
+  "ms": 367,
+  "items": 10,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "openai": {
+  "name": "OpenAI",
+  "homepage": "https://openai.com/news/",
+  "ok": true,
+  "error": null,
+  "ms": 305,
+  "items": 1492,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "deepmind": {
+  "name": "Google DeepMind",
+  "homepage": "https://deepmind.google/blog/",
+  "ok": true,
+  "error": null,
+  "ms": 229,
+  "items": 100,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "googleai": {
+  "name": "Google AI Blog",
+  "homepage": "https://blog.google/innovation-and-ai/technology/ai/",
+  "ok": true,
+  "error": null,
+  "ms": 325,
+  "items": 20,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "googleresearch": {
+  "name": "Google Research",
+  "homepage": "https://research.google/blog/",
+  "ok": true,
+  "error": null,
+  "ms": 596,
+  "items": 100,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "msresearch": {
+  "name": "Microsoft Research",
+  "homepage": "https://www.microsoft.com/en-us/research/blog/",
+  "ok": true,
+  "error": null,
+  "ms": 820,
+  "items": 10,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "nvidianews": {
+  "name": "NVIDIA Newsroom",
+  "homepage": "https://nvidianews.nvidia.com/",
+  "ok": true,
+  "error": null,
+  "ms": 321,
+  "items": 20,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "nvidiablog": {
+  "name": "NVIDIA Blog",
+  "homepage": "https://blogs.nvidia.com/",
+  "ok": true,
+  "error": null,
+  "ms": 374,
+  "items": 18,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "hackernews": {
+  "name": "Hacker News",
+  "homepage": "https://news.ycombinator.com/",
+  "ok": true,
+  "error": null,
+  "ms": 1244,
+  "items": 29,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ },
+ "arxiv": {
+  "name": "arXiv",
+  "homepage": "https://arxiv.org/",
+  "ok": true,
+  "error": null,
+  "ms": 312,
+  "items": 30,
+  "lastAttempt": "2026-12-26T18:03:55.572Z",
+  "lastSuccess": "2026-12-26T18:03:55.572Z"
+ }
+}

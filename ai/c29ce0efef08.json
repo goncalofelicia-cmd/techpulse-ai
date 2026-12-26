@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Investigadores de IA começaram a abandonar projetos em 2026 por temer que o desenvolvimento ultrapassasse a segurança."
+  },
+  {
+   "kind": "claim",
+   "text": "A comunidade de IA diz que a pressão regulatória está a ganhar força."
+  },
+  {
+   "kind": "prediction",
+   "text": "Prevê-se que a nova regulamentação possa remodelar a corrida para a superinteligência a partir de 2027."
+  }
+ ],
+ "context": "IA (inteligência artificial) são sistemas informáticos capazes de executar tarefas que normalmente exigiriam inteligência humana.",
+ "impact": "Pode influenciar o ritmo de desenvolvimento de tecnologias de IA, levando a maior escrutínio regulatório e possivelmente atrasando a chegada de sistemas de superinteligência.",
+ "explanation": "Alguns investigadores de IA estão a parar de trabalhar em projectos porque acham que a tecnologia está a avançar mais rápido do que as medidas de segurança. Chamam a isto \"abandonar de ritmo\". Esse medo tem estimulado pedidos de novas regras. Se forem aprovadas, essas regras podem mudar a forma como a corrida pela superinteligência se desenvolve nos próximos anos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T02:18:49.435Z"
+}

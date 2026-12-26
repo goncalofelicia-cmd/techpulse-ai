@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um professor de física que toca metal desenvolveu uma guitarra quântica."
+  },
+  {
+   "kind": "fact",
+   "text": "O som da guitarra é alterado por um qubit integrado num sintetizador."
+  },
+  {
+   "kind": "fact",
+   "text": "O artigo descreve detalhadamente como a guitarra quântica funciona."
+  }
+ ],
+ "context": "Qubit: unidade básica de informação na computação quântica, capaz de representar simultaneamente os estados 0 e 1.",
+ "impact": "Pode inspirar novas formas de combinar música e computação quântica, estimulando experimentos criativos na área sonora.",
+ "explanation": "Um professor que também toca guitarra de metal criou um instrumento onde o som é influenciado por um qubit, um tipo de bit quântico. O qubit está ligado a um sintetizador e muda o timbre da guitarra. Assim, ao tocar, o músico controla tanto as notas como o estado quântico que altera o som. O artigo mostra passo a passo como este sistema foi montado.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T02:18:49.435Z"
+}

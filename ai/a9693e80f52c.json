@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Kali Linux lançou a versão 2026.4, a atualização final do ano."
+  },
+  {
+   "kind": "fact",
+   "text": "A nova versão traz cinco novas ferramentas de hacking."
+  },
+  {
+   "kind": "fact",
+   "text": "Inclui o ambiente de trabalho GNOME 51."
+  },
+  {
+   "kind": "fact",
+   "text": "Melhora o suporte do Kali NetHunter para relógios inteligentes."
+  }
+ ],
+ "context": "Kali Linux é uma distribuição Linux focada em testes de penetração e segurança informática. GNOME é um ambiente de trabalho gráfico para sistemas Linux. Kali NetHunter é a plataforma móvel de penetração da equipa Kali, adaptada a dispositivos como smartphones e relógios inteligentes.",
+ "impact": "Pode facilitar a realização de testes de segurança em dispositivos portáteis e acelerar a adoção de ferramentas de hacking em ambientes Linux.",
+ "explanation": "Kali Linux é um sistema operativo usado por profissionais para avaliar a segurança de redes e dispositivos. Quando lança uma nova versão, adiciona funcionalidades e corrige vulnerabilidades. A versão 2026.4 traz cinco novas ferramentas que ajudam a descobrir falhas, um novo visual GNOME 51 e atualizações de segurança. Também melhora o Kali NetHunter, permitindo que relógios inteligentes sejam usados para testes de penetração.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T18:03:55.572Z"
+}

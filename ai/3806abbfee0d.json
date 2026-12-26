@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Apple lançou um portátil MacBook Pro com ecrã tátil OLED que pode ser personalizado pelo utilizador."
+  },
+  {
+   "kind": "fact",
+   "text": "É possível mudar a intensidade da luz do logótipo da Apple na tampa do MacBook Pro."
+  }
+ ],
+ "context": "MacBook Pro é uma linha de portáteis da Apple. OLED (Organic Light-Emitting Diode) é uma tecnologia de ecrã que oferece cores vivas e pretos profundos.",
+ "impact": "Esta personalização pode incentivar outros fabricantes a oferecerem mais opções de configuração e iluminação nos seus dispositivos.",
+ "explanation": "A Apple introduziu um portátil com ecrã que responde ao toque, semelhante ao que se vê em smartphones. O utilizador pode ajustar como o sistema reage ao toque e escolher diferentes modos de funcionamento. Além disso, a luz do logótipo da Apple na tampa pode ser alterada em brilho ou cor, permitindo um aspeto mais pessoal. Estas opções dão ao utilizador maior controlo sobre a aparência e o comportamento do portátil.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T19:17:39.778Z"
+}

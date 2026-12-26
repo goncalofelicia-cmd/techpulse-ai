@@ -1,0 +1,14 @@
+{
+ "lastUpdated": "2026-12-26T18:03:55.572Z",
+ "lastAttempt": "2026-12-26T18:03:55.572Z",
+ "added": 27,
+ "total": 449,
+ "sourcesOk": 20,
+ "sourcesFailed": 2,
+ "ai": {
+  "model": "openai/gpt-oss-120b",
+  "added": 6,
+  "titles": 30,
+  "error": null
+ }
+}

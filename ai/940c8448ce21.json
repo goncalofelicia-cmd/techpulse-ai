@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O BMW iX3 50 xDrive 2027 tem uma autonomia real de aproximadamente 430 milhas."
+  },
+  {
+   "kind": "fact",
+   "text": "Esta autonomia é cerca de 130 milhas superior à do Tesla Model Y Performance."
+  },
+  {
+   "kind": "fact",
+   "text": "O teste comparativo incluiu também o Mercedes-Benz GLC 2027."
+  }
+ ],
+ "context": "EV (veículo elétrico) é um automóvel que funciona com energia elétrica armazenada em baterias. BMW é uma fabricante alemã de automóveis.",
+ "impact": "Pode aumentar a competitividade no segmento de veículos elétricos, pressionando outros fabricantes a melhorar a autonomia dos seus modelos.",
+ "explanation": "A autonomia de um veículo elétrico indica quantos quilómetros ou milhas pode percorrer antes de precisar de recarregar a bateria. No teste, o BMW iX3 50 xDrive 2027 conseguiu percorrer cerca de 430 milhas, o que equivale a mais de duas horas adicionais de condução comparado com o Tesla Model Y Performance. Essa diferença permite que os condutores viajem distâncias maiores sem pararem para recarregar, sobretudo em percursos urbanos. O modelo foi avaliado ao lado do Mercedes-Benz GLC 2027 para comparar o desempenho.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T18:03:55.572Z"
+}

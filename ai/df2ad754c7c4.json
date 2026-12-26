@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Rachel Zaslow tem treinado parteiras em regiões remotas da África Oriental durante duas décadas."
+  },
+  {
+   "kind": "fact",
+   "text": "O aumento das temperaturas está a tornar a gravidez e a vida dos recém-nascidos mais perigosa."
+  }
+ ],
+ "context": "Maternal mortality é o número de mortes de mulheres ligadas à gravidez; a mudança climática refere-se ao aquecimento global causado por atividades humanas.",
+ "impact": "Pode incentivar a criação de ferramentas digitais que ajudem a monitorizar a saúde de grávidas em áreas afetadas por temperaturas extremas.",
+ "explanation": "Rachel Zaslow é uma profissional que, há vinte anos, forma parteiras em zonas isoladas da África Oriental para melhorar o cuidado à gravidez. O seu trabalho ajudou a baixar o número de mortes de mães em Uganda. Agora, o clima está a mudar e as temperaturas mais altas aumentam os riscos durante a gestação e para os bebés recém-nascidos. Assim, as condições de calor podem tornar o parto mais perigoso.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T10:56:39.378Z"
+}

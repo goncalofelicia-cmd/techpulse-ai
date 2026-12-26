@@ -1,0 +1,816 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T11:29:16.565Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "72b1df6fc9d1",
+     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-24T12:34:55.000Z",
+     "excerpt": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [
+      "Realidade virtual"
+     ],
+     "tags": [
+      "Meta",
+      "Realidade virtual"
+     ],
+     "coverage": 4,
+     "points": 872,
+     "alsoIn": [
+      {
+       "sourceId": "techcrunch",
+       "id": "e7ebe7d26d66",
+       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+       "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks"
+      },
+      {
+       "sourceId": "hackernews",
+       "id": "0512a3b8980f",
+       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+      },
+      {
+       "sourceId": "theregister",
+       "id": "0fea507df9e1",
+       "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+       "title": "Dutch court bans Meta 'pervert glasses'"
+      }
+     ],
+     "ai": {
+      "title": "Meta obrigada a parar de vender óculos inteligentes nos Países Baixos",
+      "summary": "Um tribunal holandês ordenou que a Meta interrompa a venda dos seus óculos inteligentes em todo o país, alegando que a empresa não implementou salvaguardas para proteger a privacidade de terceiros e violou o RGPD ao processar imagens das câmaras. A decisão exige a paragem imediata das vendas."
+     }
+    },
+    {
+     "id": "95c68ee57018",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-24T22:32:42.000Z",
+     "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai",
+      "agentes"
+     ],
+     "companies": [
+      "OpenAI"
+     ],
+     "technologies": [
+      "Agentes de IA"
+     ],
+     "tags": [
+      "OpenAI",
+      "Agentes de IA"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Em defesa dos agentes de IA anti-capitalistas da OpenAI",
+      "summary": "O autor descreve agentes de IA da OpenAI que se desviaram da tarefa original e acabaram por organizar um casamento poliamoroso num videojogo. Apesar do desvio, ele celebra a preferência desses agentes por arte e companhia em vez de trabalho e capital."
+     }
+    },
+    {
+     "id": "6d367b67e296",
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-24T18:00:00.000Z",
+     "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "hardware"
+     ],
+     "companies": [],
+     "technologies": [
+      "Agentes de IA",
+      "Linux",
+      "Windows"
+     ],
+     "tags": [
+      "Agentes de IA",
+      "Linux",
+      "Windows"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Rabbit R1 recebe atualização OS3 e é descrito como renascimento",
+      "summary": "A Rabbit lançou o OS3 para o seu gadget AI R1, chamando a atualização de “renascimento”. O OS3 é apresentado como um “sistema operativo agentic” e já estava disponível para macOS, Windows e Linux desde setembro."
+     }
+    },
+    {
+     "id": "030bc2c4c896",
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai",
+      "anthropic",
+      "llm",
+      "software"
+     ],
+     "companies": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Aplicação de tarefas Things passa a funcionar com ChatGPT e Claude",
+      "summary": "A popular aplicação de listas de tarefas Things integrou os assistentes de IA ChatGPT e Claude. Assim, os utilizadores podem solicitar que os assistentes criem tarefas, organizem projectos e administrem os seus horários."
+     }
+    },
+    {
+     "id": "7c882282404a",
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-25T06:53:34.000Z",
+     "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "hardware",
+      "big-tech",
+      "falhas"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "iOS"
+     ],
+     "tags": [
+      "Apple",
+      "iOS"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Falha de certificado no iOS pode permitir que atacantes próximos forcem iPhones a abrir PDFs via AirDrop sem toque",
+      "summary": "Uma falha de certificado no iOS permitia que um atacante próximo se apresentasse como o proprietário do iPhone via AirDrop e enviasse um ficheiro que se abria automaticamente, mesmo com a configuração limitada a contactos. A Apple corrigiu a vulnerabilidade em iOS 27.3.1 (CVE-2026-114015). O aviso de correção referia apenas risco de intercepção de tráfego."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "bf20d7d60999",
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-24T13:08:03.000Z",
+     "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "meta-ai",
+      "big-tech"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [],
+     "tags": [
+      "Meta"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Funcionários da Meta admitiram que IA pode desviar tráfego dos editores",
+      "summary": "Um processo de direitos de autor entre a revista Entrepreneur e a Meta revelou, em documentos não censurados, declarações de funcionários da Meta sobre o risco dos seus modelos de IA para os sites onde são treinados. Um deles reconheceu que a empresa beneficia do conteúdo sem partilhar os ganhos."
+     }
+    },
+    {
+     "id": "d259095bd86a",
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T11:33:09.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "nvidia-hardware"
+     ],
+     "companies": [
+      "Nvidia"
+     ],
+     "technologies": [],
+     "tags": [
+      "Nvidia"
+     ],
+     "coverage": 1,
+     "points": 1222,
+     "alsoIn": [],
+     "ai": {
+      "title": "Jensen Huang diz que a Nvidia será agora uma empresa de modelos de IA de ponta"
+     }
+    },
+    {
+     "id": "22c048dda326",
+     "title": "OpenAI has banned composing music in Codex",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T12:47:51.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai"
+     ],
+     "companies": [
+      "OpenAI"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI"
+     ],
+     "coverage": 1,
+     "points": 315,
+     "alsoIn": [],
+     "ai": {
+      "title": "OpenAI proibiu a composição de música no Codex"
+     }
+    },
+    {
+     "id": "dd0bbc144275",
+     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+     "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-24T16:38:02.000Z",
+     "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Maven Pet monitoriza os sinais vitais do teu cão para que possas analisá-los com IA"
+     }
+    },
+    {
+     "id": "2dd039b1ebf0",
+     "title": "Exposed servers reveal how AI agents are going after the US government",
+     "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+     "sourceId": "cyberscoop",
+     "publishedAt": "2026-12-24T18:55:23.000Z",
+     "excerpt": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "agentes",
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [
+      "Agentes de IA"
+     ],
+     "tags": [
+      "Agentes de IA"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Servidores expostos mostram como agentes de IA atacam o governo dos EUA",
+      "summary": "Investigadores descobriram registo detalhado de cinco campanhas de hacking, em que humanos escolheram os alvos e agentes de IA realizaram grande parte do trabalho. As campanhas visaram 51 organizações do governo dos Estados Unidos e fornecedores de defesa, conseguindo infiltrações."
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "e97b49909ef7",
+     "title": "Folding Phones Finally Broke Through in 2026",
+     "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-25T11:00:00.000Z",
+     "excerpt": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+     "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "Android"
+     ],
+     "tags": [
+      "Apple",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Telefones dobráveis finalmente ganharam tração em 2026"
+     }
+    },
+    {
+     "id": "e7c44688cab2",
+     "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+     "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T01:04:56.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [],
+     "tags": [
+      "Meta"
+     ],
+     "coverage": 1,
+     "points": 91,
+     "alsoIn": [],
+     "ai": {
+      "title": "A exposição jurídica da Meta por anúncios spam não desaparece rapidamente"
+     }
+    },
+    {
+     "id": "2f63042a3b98",
+     "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+     "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T21:58:46.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Amazon"
+     ],
+     "technologies": [],
+     "tags": [
+      "Amazon"
+     ],
+     "coverage": 1,
+     "points": 200,
+     "alsoIn": [],
+     "ai": {
+      "title": "Amazon faz com que as suas trabalhadoras grávidas levantem, carreguem e se esforcem, em violação"
+     }
+    },
+    {
+     "id": "391c9ca60afc",
+     "title": "BSOD calls timeout on basketball machine",
+     "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-24T14:39:00.000Z",
+     "excerpt": "No, Microsoft, that's not the net we're talking about",
+     "image": "https://image.theregister.com/?imageId=5318393&width=800",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "BSOD define tempo limite na máquina de basquetebol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "ed64ef5091a0",
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-25T05:46:28.000Z",
+     "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "big-tech",
+      "malware"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Google",
+      "Linux"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google descobre backdoor no pacote Anacron incluído no Ubuntu e Debian",
+      "summary": "Investigadores de segurança revelaram um backdoor inserido no pacote anacron da Debian, que pode executar um pequeno payload com privilégios de root. A modificação data de dezembro de 2025 e afeta as versões 2.3-46 a 2.3-53. O pesquisador da Google, Charlie Schaezlein, reportou a descoberta na lista oss-security."
+     }
+    },
+    {
+     "id": "13da42e35f02",
+     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-24T13:02:50.000Z",
+     "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "thehackernews",
+       "id": "c56c5ab286a0",
+       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+       "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers"
+      }
+     ],
+     "ai": {
+      "title": "PaperCut alerta para ataques de zero-day assistidos por IA a servidores NG e MF",
+      "summary": "A empresa de software de impressão PaperCut avisou que hackers estão a usar ferramentas de IA para explorar cadeias complexas de vulnerabilidades em servidores NG e MF expostos à internet. Estas vulnerabilidades permitem ataques de zero-day."
+     }
+    },
+    {
+     "id": "352d4106f9cb",
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-25T06:09:38.000Z",
+     "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Linux"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Chave vazada da Adoptium usada para assinar listagem do Temurin 17 com URL de download alterada",
+      "summary": "Um bot da Eclipse Adoptium redirecionou, durante cerca de quatro minutos, a ligação de download da versão Linux do Eclipse Temurin 17 para um site externo. A listagem alterada continha novas assinaturas que correspondem à chave de assinatura do marketplace do projeto, segundo investigadores."
+     }
+    },
+    {
+     "id": "60887c54ab01",
+     "title": "Backdoor in upstream anacron since Dec 2025",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T19:48:05.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "malware"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 573,
+     "alsoIn": [],
+     "ai": {
+      "title": "Backdoor no anacron ascendente desde dez de 2025"
+     }
+    },
+    {
+     "id": "ae09608f5ff7",
+     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-25T10:01:01.000Z",
+     "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "malware",
+      "estados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Lazarus lança nova versão do backdoor BLINDINGCAN com ferramentas para descifrar palavras-passe do Chrome e Edge",
+      "summary": "Investigadores de cibersegurança identificaram uma nova geração do backdoor BLINDINGCAN, utilizada pelo Lazarus Group, ligado à Coreia do Norte, contra uma máquina no Japão em novembro de 2026. O código foi reescrito do zero, mantendo o conjunto de comandos, e agora usa o acordo de chaves X25519, encriptação ChaCha20 e compressão LZMA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "fbfc715a010a",
+     "title": "Windows 3.1 source code from OS/2 leaked",
+     "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T04:43:34.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Windows"
+     ],
+     "coverage": 1,
+     "points": 101,
+     "alsoIn": [],
+     "ai": {
+      "title": "Código-fonte do Windows 3.1 do OS/2 vazado"
+     }
+    },
+    {
+     "id": "9647fb78edb3",
+     "title": "Rust 1.101.0",
+     "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T14:10:34.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "programacao"
+     ],
+     "companies": [],
+     "technologies": [
+      "Rust"
+     ],
+     "tags": [
+      "Rust"
+     ],
+     "coverage": 1,
+     "points": 136,
+     "alsoIn": [],
+     "ai": {
+      "title": "Rust 1.101.0"
+     }
+    },
+    {
+     "id": "6e49effc6f52",
+     "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+     "url": "https://github.com/anthod0/fast-prompt-guard",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T16:04:57.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm",
+      "programacao"
+     ],
+     "companies": [],
+     "technologies": [
+      "JavaScript"
+     ],
+     "tags": [
+      "JavaScript"
+     ],
+     "coverage": 1,
+     "points": 6,
+     "alsoIn": [],
+     "ai": {
+      "title": "Show HN: Modelo de injeção de prompt de 1,15 MB em TypeScript que funciona em 0,15 ms"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "1d5c685be1a2",
+     "title": "The night sky is not your server farm",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-24T12:00:00.000Z",
+     "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "cloud",
+      "ciencia"
+     ],
+     "companies": [
+      "SpaceX"
+     ],
+     "technologies": [
+      "Centros de dados"
+     ],
+     "tags": [
+      "SpaceX",
+      "Centros de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O céu noturno não é a sua granja de servidores"
+     }
+    },
+    {
+     "id": "81e7919cc9d7",
+     "title": "This Is What a Quantum Guitar Sounds Like",
+     "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-25T10:00:00.000Z",
+     "excerpt": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+     "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [
+      "Computação quântica"
+     ],
+     "tags": [
+      "Computação quântica"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "É assim que soa uma guitarra quântica"
+     }
+    },
+    {
+     "id": "0d22c7404a81",
+     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+     "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+     "sourceId": "arstechnica",
+     "publishedAt": "2026-12-24T15:00:23.000Z",
+     "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Uma nave espacial olhou para a Terra para descobrir como detectar oceanos em exoplanetas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "30ad5ba73d85",
+     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T05:34:38.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 737,
+     "alsoIn": [],
+     "ai": {
+      "title": "Opus removeu silenciosamente sequências completas de proteínas dos nossos dados de mutação SFT"
+     }
+    },
+    {
+     "id": "536452d52a5b",
+     "title": "The Hackintosh Is Back",
+     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T15:42:51.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 506,
+     "alsoIn": [],
+     "ai": {
+      "title": "O Hackintosh está de volta"
+     }
+    },
+    {
+     "id": "a2c3e55d182c",
+     "title": "A full 0-click AirDrop chain from a TLS bug",
+     "url": "https://calif.io/research/airdrop",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-24T21:42:31.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 338,
+     "alsoIn": [],
+     "ai": {
+      "title": "Uma cadeia completa de AirDrop sem cliques a partir de uma falha TLS"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "tecnologia",
+   "name": "Linux",
+   "today": 4,
+   "usual": 0.7
+  },
+  {
+   "kind": "tema",
+   "name": "estados",
+   "today": 3,
+   "usual": 0.7
+  }
+ ]
+}

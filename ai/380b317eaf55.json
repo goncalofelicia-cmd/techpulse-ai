@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Microsoft avisou que o Windows 11 e o Windows Server têm uma falha não corrigida no SMB signing."
+  },
+  {
+   "kind": "claim",
+   "text": "A Microsoft diz que um atacante que intercepte uma sessão assinada com AES-GMAC pode falsificar o tráfego e aceder a ficheiros sem conta no servidor."
+  },
+  {
+   "kind": "fact",
+   "text": "A falha permite ler, alterar ou eliminar ficheiros que o utilizador autenticado pode aceder."
+  }
+ ],
+ "context": "SMB signing é um mecanismo de segurança que adiciona assinaturas criptográficas ao tráfego do protocolo SMB para garantir que não seja alterado durante a transmissão.",
+ "impact": "Esta vulnerabilidade pode permitir que atacantes comprometam a integridade e confidencialidade de ficheiros em sistemas Windows, exigindo que as organizações apliquem mitigação ou aguardem correção.",
+ "explanation": "O SMB (Server Message Block) é o protocolo que o Windows usa para partilhar ficheiros e impressoras na rede. O SMB signing adiciona uma assinatura ao tráfego para impedir que seja alterado. A Microsoft descobriu que, nos sistemas Windows 11 e Windows Server, essa assinatura pode ser contornada se o atacante conseguir interceptar a comunicação assinada com o algoritmo AES-GMAC. Assim, o atacante pode falsificar pedidos e aceder a ficheiros que o utilizador tem permissão para ver, mesmo sem ter uma conta no servidor.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T03:48:37.674Z"
+}

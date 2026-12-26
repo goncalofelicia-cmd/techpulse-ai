@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "A Coinbase afirma que a perda foi de um pequeno montante de dinheiro da empresa"
+  },
+  {
+   "kind": "claim",
+   "text": "A Coinbase declara que a falha já foi corrigida"
+  },
+  {
+   "kind": "claim",
+   "text": "A Coinbase garante que fundos de clientes não foram afetados e que não houve acesso aos seus sistemas"
+  }
+ ],
+ "context": "Coinbase é uma exchange de criptomoedas que permite a compra, venda e custódia de ativos digitais.",
+ "impact": "Pode levar a uma maior atenção à segurança dos processos de depósito em exchanges de criptomoedas e a reforçar auditorias internas.",
+ "explanation": "Uma falha no sistema que gere os depósitos da Coinbase foi descoberta e usada por hackers para retirar uma pequena quantia de dinheiro da própria empresa. A Coinbase detectou a falha, corrigiu-a e informou que não houve acesso a contas nem a fundos de utilizadores. Os clientes não foram prejudicados. A empresa descreveu a perda como um valor pequeno.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T19:17:39.778Z"
+}

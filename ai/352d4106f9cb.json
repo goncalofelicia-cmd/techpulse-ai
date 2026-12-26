@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um bot associado à Eclipse Adoptium apontou a ligação de download do Eclipse Temurin 17 para um anfitrião externo durante pouco mais de quatro minutos."
+  },
+  {
+   "kind": "fact",
+   "text": "A listagem modificada continha assinaturas que verificam com a chave de assinatura do marketplace do projeto."
+  },
+  {
+   "kind": "fact",
+   "text": "Investigadores detectaram a anomalia horas depois de a chave e outros componentes de CI terem sido divulgados."
+  }
+ ],
+ "context": "Eclipse Adoptium é um projeto que fornece builds gratuitos do OpenJDK; o Eclipse Temurin é a sua distribuição do kit de desenvolvimento Java (JDK).",
+ "impact": "Pode reduzir a confiança nos downloads oficiais do JDK e expor utilizadores a versões potencialmente comprometidas.",
+ "explanation": "Um bot controlado pela equipa da Eclipse Adoptium alterou temporariamente o endereço onde se obtém o Eclipse Temurin 17 para Linux, enviando-o para outro site. Embora a página parecesse legítima, continha assinaturas que coincidiam com a chave oficial do projecto. Os investigadores perceberam o problema poucos minutos depois e alertaram a comunidade. Isto demonstra como uma chave de assinatura vazada pode ser usada para enganar utilizadores que confiam nos downloads oficiais.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T11:29:16.565Z"
+}

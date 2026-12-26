@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Adminer lançou a versão 6.3.4 que corrige a falha crítica de execução remota antes de autenticação."
+  },
+  {
+   "kind": "fact",
+   "text": "A vulnerabilidade permitia a um visitante sem conta executar código no servidor web via a página de login."
+  },
+  {
+   "kind": "fact",
+   "text": "A falha explora o código de ligação ao PostgreSQL da ferramenta."
+  },
+  {
+   "kind": "claim",
+   "text": "O mantenedor afirma que a falha tem classificação 9,8 de 10 na advisory publicada hoje."
+  }
+ ],
+ "context": "Adminer é uma ferramenta de código aberto que permite gerir bases de dados como MySQL, PostgreSQL e SQLite através de um interface web.",
+ "impact": "Pode obrigar os administradores a atualizar as instâncias de Adminer, sobretudo as que utilizam a imagem Docker oficial, para evitar a execução não autorizada de código nos seus servidores.",
+ "explanation": "A Adminer é um programa que ajuda a controlar bases de dados através de um navegador. Foi descoberta uma falha que deixava qualquer pessoa, sem necessidade de iniciar sessão, correr código no servidor onde a Adminer está instalada, usando a página de login. O problema está no modo como a ferramenta se liga ao PostgreSQL. A equipa da Adminer lançou a versão 6.3.4 para fechar a brecha, mas a imagem pronta para Docker ainda contém a versão vulnerável, pelo que é necessário atualizar manualmente.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T19:17:39.778Z"
+}

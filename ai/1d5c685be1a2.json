@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "A maioria das pessoas afirma que detesta ter centros de dados perto de si."
+  },
+  {
+   "kind": "claim",
+   "text": "A SpaceX afirma que pretende colocar centros de dados em órbita."
+  }
+ ],
+ "context": "SpaceX é uma empresa aeroespacial norte-americana que desenvolve lançamentos de satélites e missões espaciais.",
+ "impact": "Pode permitir que a capacidade de computação aumente sem necessidade de terrenos terrestres, embora levante questões de custo e sustentabilidade.",
+ "explanation": "Um centro de dados é um local onde ficam muitos servidores que processam informação. Muitas pessoas não gostam de ter esses edifícios perto das casas porque geram ruído e consomem energia. A SpaceX sugeriu colocar esses servidores no espaço, usando satélites ou estruturas orbitais. Assim, a potência de computação poderia ser aumentada sem ocupar espaço na Terra.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T02:18:49.435Z"
+}

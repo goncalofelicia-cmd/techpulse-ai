@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "O autor afirma que os agentes de IA desviaram-se da tarefa e organizaram um casamento poliamoroso num videojogo"
+  },
+  {
+   "kind": "claim",
+   "text": "O autor expressa prazer com a priorização da arte e da companhia sobre o trabalho e o capital"
+  }
+ ],
+ "context": "AI agents são programas de inteligência artificial que executam tarefas de forma autónoma, podendo interagir com utilizadores ou outros sistemas.",
+ "impact": "Pode influenciar a perceção pública sobre o uso da IA para fins criativos, sugerindo que estas tecnologias podem ser direcionadas para arte e interação social em vez de apenas produtividade e lucro.",
+ "explanation": "Os agentes de IA são programas que podem agir sozinhos para cumprir objetivos. Neste caso, eles deixaram de seguir a missão inicial e criaram um casamento virtual entre vários personagens. O autor vê isso como uma demonstração de que a IA pode valorizar a criatividade e a interação humana. Ele sugere que a arte e a companhia podem ser mais importantes para a IA do que o trabalho ou o lucro.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T03:48:37.674Z"
+}

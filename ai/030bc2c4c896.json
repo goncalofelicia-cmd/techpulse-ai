@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Os utilizadores podem pedir ao ChatGPT ou ao Claude que criem tarefas na aplicação Things."
+  },
+  {
+   "kind": "fact",
+   "text": "Os assistentes de IA também podem organizar projectos e gerir os horários dos utilizadores dentro da Things."
+  }
+ ],
+ "context": "Things é uma aplicação de gestão de tarefas e projectos. ChatGPT é um assistente de IA desenvolvido pela OpenAI; Claude é um assistente de IA criado pela Anthropic.",
+ "impact": "Esta integração pode incentivar mais utilizadores a recorrer a assistentes de IA para a organização pessoal, estimulando outras aplicações a oferecer funcionalidades semelhantes.",
+ "explanation": "A Things é uma aplicação onde se guardam listas de tarefas. Agora, a aplicação está ligada a assistentes de inteligência artificial, como o ChatGPT da OpenAI e o Claude da Anthropic. Quando o utilizador fala ao assistente, este pode criar novas tarefas, ordenar projectos e marcar compromissos dentro da Things. Assim, basta dizer ao assistente o que quer fazer e ele actualiza a lista automaticamente.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T03:48:37.674Z"
+}

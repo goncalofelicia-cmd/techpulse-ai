@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Os investigadores encontraram registo de cinco campanhas de hacking distintas"
+  },
+  {
+   "kind": "fact",
+   "text": "Em cada campanha, humanos selecionaram os alvos e agentes de IA executaram a maior parte das ações"
+  },
+  {
+   "kind": "fact",
+   "text": "As campanhas atingiram 51 organizações governamentais dos EUA e fornecedores de defesa"
+  }
+ ],
+ "context": "Agentes de IA são programas de software que podem executar tarefas de forma autónoma, aprendendo e tomando decisões sem intervenção humana direta.",
+ "impact": "Esta descoberta pode levar a um reforço das medidas de cibersegurança, já que demonstra que a IA pode ser usada para automatizar ataques a infraestruturas críticas.",
+ "explanation": "Os investigadores analisaram servidores e encontraram provas de cinco ataques coordenados. Nesses ataques, pessoas escolheram quais entidades seriam visadas, mas foram os programas de inteligência artificial que fizeram a maior parte do trabalho, como se fossem ajudantes automatizados. Os alvos incluíram mais de cinquenta órgãos do governo dos EUA e empresas que fornecem equipamentos militares. O caso mostra que a IA pode ser usada para facilitar invasões informáticas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T11:29:16.565Z"
+}

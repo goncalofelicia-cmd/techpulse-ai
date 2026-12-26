@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Cinco anos após Frances Haugen denunciar a Meta, as empresas de redes sociais enfrentam novas exigências."
+  },
+  {
+   "kind": "fact",
+   "text": "Estão a ser obrigadas, pela primeira vez, a implementar mudanças abrangentes para proteger crianças nas plataformas."
+  }
+ ],
+ "context": "Redes sociais são plataformas online que permitem aos utilizadores criar, partilhar conteúdo e interagir com outros utilizadores.",
+ "impact": "Estas exigências podem levar a alterações nas políticas de moderação e no design das plataformas, reduzindo a exposição de menores a conteúdos nocivos.",
+ "explanation": "Frances Haugen, ex-funcionária da Meta, revelou que a empresa não protegia suficientemente os jovens. O seu depoimento trouxe atenção pública e regulatória. Agora, autoridades estão a exigir que todas as redes sociais alterem as suas práticas. As mudanças visam tornar os ambientes online mais seguros para crianças.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T18:03:55.572Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Rabbit atualizou o R1 com o software OS3."
+  },
+  {
+   "kind": "fact",
+   "text": "O OS3 é descrito como um “sistema operativo agentic”."
+  },
+  {
+   "kind": "fact",
+   "text": "O OS3 já tinha sido lançado para macOS, Windows e Linux em setembro."
+  }
+ ],
+ "context": "Rabbit é uma empresa que produz dispositivos de inteligência artificial; o R1 foi um dos primeiros gadgets dedicados a IA. OS3 é um sistema operativo que pretende gerir tarefas de forma autónoma.",
+ "impact": "A atualização pode melhorar a experiência dos utilizadores do R1 e revitalizar o interesse no dispositivo.",
+ "explanation": "A Rabbit criou um pequeno computador chamado R1 que usa inteligência artificial. Depois de críticas ao hardware, a empresa lançou um novo programa, o OS3, que funciona como o “cérebro” do aparelho. Este novo sistema já estava a correr em computadores comuns (macOS, Windows e Linux) desde setembro e agora chega ao R1, sendo apresentado como um novo começo para o dispositivo.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T03:48:37.674Z"
+}

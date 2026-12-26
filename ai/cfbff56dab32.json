@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O autor é engenheiro de software e entusiasta de LEGO."
+  },
+  {
+   "kind": "fact",
+   "text": "Utilizou o Opus 5.6 para gerar novos projetos dos seus conjuntos Technic."
+  },
+  {
+   "kind": "fact",
+   "text": "Demorou cerca de dois dias a criar prompts até obter designs fiáveis."
+  },
+  {
+   "kind": "claim",
+   "text": "Ele afirma que os designs gerados foram verificados."
+  }
+ ],
+ "context": "Opus é um modelo de IA generativa que cria designs a partir de instruções de texto.",
+ "impact": "Pode demonstrar como a IA pode ajudar hobbyistas a reinventar conjuntos LEGO existentes, estimulando a criatividade assistida por máquinas.",
+ "explanation": "Um programador que também gosta de LEGO experimentou uma ferramenta de inteligência artificial chamada Opus. Ele pediu ao Opus que criasse novos projetos usando peças de três conjuntos Technic que já tinha. Depois de alguns dias a ajustar os pedidos, a IA produziu desenhos que ele conferiu e aprovou. Assim, mostrou que a IA pode ser usada para reinventar brinquedos já existentes.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T02:18:49.435Z"
+}

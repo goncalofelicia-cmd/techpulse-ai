@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Nexi detectou acesso não autorizado aos seus sistemas a 10 de dezembro de 2026."
+  },
+  {
+   "kind": "fact",
+   "text": "Os atacantes recolheram dados de transações de pagamento de um número limitado de clientes."
+  },
+  {
+   "kind": "fact",
+   "text": "Os dados roubados incluíram detalhes de cartões e, em alguns casos, os códigos CVV."
+  },
+  {
+   "kind": "fact",
+   "text": "A violação afetou cerca de 42 000 transações."
+  }
+ ],
+ "context": "Nexi é um grupo italiano que fornece serviços de pagamento e processa transações com cartões.",
+ "impact": "A exposição de detalhes de cartões e CVVs pode levar a fraudes e aumentar a vigilância sobre a segurança de pagamentos.",
+ "explanation": "Em dezembro de 2026, a empresa italiana Nexi percebeu que alguém tinha entrado nos seus sistemas sem autorização. Os invasores copiaram informações de pagamentos de alguns clientes, como números de cartão e, em poucos casos, os códigos de segurança (CVV). A empresa informou que o incidente afetou cerca de 42 mil transações. Esta situação demonstra a vulnerabilidade dos dados de pagamento a ataques.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T10:56:39.378Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um backdoor foi inserido no pacote anacron da Debian, permitindo executar um payload pequeno com privilégios de root."
+  },
+  {
+   "kind": "fact",
+   "text": "A modificação ocorreu em dezembro de 2025 e afeta as versões 2.3-46 a 2.3-53 do anacron."
+  },
+  {
+   "kind": "claim",
+   "text": "O investigador de segurança da Google, Charlie Schaezlein, relatou a descoberta na lista de discussão oss-security."
+  }
+ ],
+ "context": "Anacron é um utilitário do Linux que executa tarefas programadas em intervalos de tempo, mesmo quando o computador não está ligado continuamente.",
+ "impact": "A presença de um backdoor com privilégios de root pode permitir que atacantes executem código arbitrário nos sistemas afetados, comprometendo a segurança de servidores e computadores que utilizem as versões vulneráveis.",
+ "explanation": "Um backdoor é um caminho secreto que permite a quem o conhece controlar um sistema. Neste caso, foi encontrado num componente chamado anacron, usado para agendar tarefas no Linux. O código malicioso pode correr com poderes de administrador, dando controlo total ao atacante. A descoberta foi feita por um investigador da Google e divulgada numa lista de segurança.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T11:29:16.565Z"
+}

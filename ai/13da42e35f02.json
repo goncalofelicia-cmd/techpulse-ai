@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "A PaperCut afirma que hackers utilizam ferramentas de IA para explorar cadeias complexas de vulnerabilidades em servidores NG e MF expostos à internet."
+  },
+  {
+   "kind": "fact",
+   "text": "Os servidores NG e MF são componentes de impressão que podem estar acessíveis pela internet."
+  },
+  {
+   "kind": "fact",
+   "text": "A exploração pode resultar em ataques de zero-day contra infraestruturas de impressão."
+  }
+ ],
+ "context": "PaperCut é uma empresa que desenvolve software de gestão e controlo de impressão para empresas.",
+ "impact": "Pode comprometer a segurança das redes corporativas que utilizam impressão gerida, forçando actualizações e reforço das defesas nos servidores de impressão.",
+ "explanation": "A PaperCut cria programas que controlam quem pode imprimir e onde. Alguns dos seus servidores, chamados NG e MF, podem ser acedidos pela internet para receber tarefas de impressão. Hackers estão a usar ferramentas de inteligência artificial para encontrar e combinar vulnerabilidades nesses servidores. Ao conseguir explorar essas falhas, podem executar código ou aceder a dados da rede. A empresa alertou os clientes para o risco e recomenda a aplicação de patches.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T11:29:16.565Z"
+}
