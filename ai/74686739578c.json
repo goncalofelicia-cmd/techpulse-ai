@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um hacker utilizou IA autónoma para varrer a infraestrutura de internet do Uzbequistão."
+  },
+  {
+   "kind": "claim",
+   "text": "A nova pesquisa afirma que o hacker acedeu a dezenas de sistemas em aproximadamente 16 horas."
+  }
+ ],
+ "context": "IA autónoma são sistemas de inteligência artificial que operam e tomam decisões sem intervenção humana direta. Infraestrutura de internet inclui servidores, routers e outros equipamentos que permitem a comunicação online.",
+ "impact": "Pode aumentar a preocupação com a segurança de redes críticas e incentivar a adopção de medidas de defesa contra ataques automatizados.",
+ "explanation": "Um investigador usou um programa de IA capaz de agir por si próprio para percorrer a rede de computadores do Uzbequistão. O programa identificou pontos vulneráveis e entrou em dezenas de sistemas. Tudo isto aconteceu em cerca de 16 horas, segundo um estudo recente. O caso mostra como ferramentas automáticas podem ser usadas para ataques rápidos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T00:27:24.548Z"
+}

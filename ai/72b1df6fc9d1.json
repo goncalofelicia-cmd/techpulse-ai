@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um tribunal dos Países Baixos ordenou à Meta que pare de vender os óculos inteligentes no país."
+  },
+  {
+   "kind": "fact",
+   "text": "O juiz considerou que a Meta não implementou salvaguardas para proteger a privacidade de outras pessoas."
+  },
+  {
+   "kind": "fact",
+   "text": "A decisão indica que a empresa viola o RGPD ao processar as gravações das câmaras dos óculos."
+  }
+ ],
+ "context": "Meta é a empresa de tecnologia que desenvolve plataformas de redes sociais e dispositivos de realidade aumentada, como os óculos inteligentes. Óculos inteligentes são dispositivos vestíveis com câmaras e ecrãs que captam e exibem informação digital.",
+ "impact": "A decisão pode forçar outras empresas a reverem as medidas de privacidade dos seus dispositivos vestíveis e atrasar a adoção dos óculos inteligentes na Europa.",
+ "explanation": "Um tribunal nos Países Baixos decidiu que a Meta tem de parar de vender os seus óculos inteligentes porque não protege suficientemente a privacidade das pessoas que são filmadas. Os óculos captam imagens e, segundo o tribunal, a Meta processa esses dados sem cumprir o RGPD, a lei europeia de proteção de dados. Por isso, a empresa tem de suspender imediatamente as vendas no país.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T03:48:37.674Z"
+}

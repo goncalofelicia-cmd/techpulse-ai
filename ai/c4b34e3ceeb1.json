@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O PhotoBomb3D permite gerar um ficheiro imprimível que, ao ser dobrado, forma um cubo tridimensional."
+  },
+  {
+   "kind": "fact",
+   "text": "A ferramenta aceita qualquer imagem como entrada e produz um mapa cúbico pronto para impressão."
+  },
+  {
+   "kind": "claim",
+   "text": "O criador afirma que utilizou IA para transformar a cabeça de um amigo num mapa cúbico."
+  },
+  {
+   "kind": "claim",
+   "text": "O autor diz que não encontrou online outra solução com qualidade semelhante."
+  }
+ ],
+ "context": "Um mapa cúbico é um conjunto de seis imagens quadradas que representam as faces de um cubo, usado em gráficos 3D. Origami de água é um brinquedo de papel que se enche de água ao ser dobrado.",
+ "impact": "Pode incentivar mais projetos que combinam IA e impressão caseira, facilitando a criação de arte em papel 3D.",
+ "explanation": "O PhotoBomb3D é um site onde carregas uma foto e ele devolve um desenho dividido em seis partes. Cada parte corresponde a uma face de um cubo. Imprimes o desenho, recortas e dobras as peças como um origami, obtendo um cubo tridimensional. O autor usou inteligência artificial para gerar o desenho a partir de uma foto de rosto.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T08:11:34.401Z"
+}

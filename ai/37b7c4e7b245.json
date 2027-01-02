@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Foxit recomenda que utilizadores mudem a palavra-passe da conta Foxit imediatamente."
+  },
+  {
+   "kind": "fact",
+   "text": "A investigação detectou atividade não autorizada em Foxit eSign, Foxit Account, sistemas internos e Foxit Admin Console."
+  },
+  {
+   "kind": "claim",
+   "text": "A Foxit diz que a violação pode ter exposto credenciais de fornecedor de identidade para até 5 000 organizações."
+  },
+  {
+   "kind": "fact",
+   "text": "O alcance inclui informações de configuração de início de sessão para cerca de 11 000 clientes."
+  }
+ ],
+ "context": "Foxit é uma empresa que desenvolve software de PDF e soluções de assinatura eletrónica.",
+ "impact": "Pode levar organizações a reforçar a segurança das contas e a rever os processos de gestão de credenciais.",
+ "explanation": "A Foxit descobriu que alguém acedeu indevidamente a alguns dos seus serviços. Por isso, pede a todos os utilizadores que alterem a palavra-passe da conta Foxit. A situação pode ter revelado detalhes de como os utilizadores iniciam sessão, afetando milhares de clientes e possivelmente credenciais de identidade de várias organizações. Alterar a palavra-passe ajuda a impedir que os invasores usem as contas comprometidas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T16:54:11.328Z"
+}

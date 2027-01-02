@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Nvidia investiu em mais de 100 startups de IA nos últimos anos."
+  },
+  {
+   "kind": "fact",
+   "text": "O artigo lista as maiores apostas da Nvidia, que abrangem laboratórios de IA e robôs."
+  }
+ ],
+ "context": "Nvidia é uma empresa norte-americana que fabrica processadores gráficos e desenvolve tecnologia de inteligência artificial.",
+ "impact": "Pode acelerar o desenvolvimento de aplicações de IA e robótica, ao disponibilizar mais capital e recursos para startups inovadoras.",
+ "explanation": "A Nvidia fabrica chips que ajudam computadores a processar imagens e a executar inteligência artificial. Com muito dinheiro, a empresa tem comprado partes de mais de 100 novas empresas que trabalham com IA. Estas compras são chamadas de apostas. O artigo mostra quais são as maiores dessas apostas, desde laboratórios de IA até projetos de robôs.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T17:57:10.125Z"
+}

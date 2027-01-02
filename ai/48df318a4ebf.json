@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "O chefe de IA da Microsoft diz que a IA será muito mais inteligente e capaz que qualquer humano até ao final de 2027"
+  },
+  {
+   "kind": "claim",
+   "text": "Ele descreve a IA emergente como uma “inteligência alienígena”"
+  },
+  {
+   "kind": "fact",
+   "text": "O artigo indica que o chefe apresentou 15 previsões para 2027"
+  }
+ ],
+ "context": "Microsoft é uma empresa multinacional de tecnologia dos Estados Unidos que desenvolve software, serviços de nuvem e soluções de inteligência artificial.",
+ "impact": "Esta visão pode estimular investimentos e pesquisas em IA avançada, pressionando a indústria a acelerar o desenvolvimento de sistemas mais poderosos.",
+ "explanation": "O chefe de inteligência artificial da Microsoft partilhou a sua opinião sobre o futuro da IA. Ele acredita que, até 2027, a IA será muito mais inteligente que as pessoas, comparando-a a uma forma de inteligência alienígena. No artigo, ele apresenta 15 previsões sobre como essa tecnologia pode evoluir. Estas ideias refletem a confiança de alguns líderes de tecnologia no rápido progresso da IA.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T17:52:26.997Z"
+}

@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T07:08:31.725Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "940c8448ce21",
+     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+     "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-26T12:00:00.000Z",
+     "excerpt": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [
+      "Tesla"
+     ],
+     "technologies": [],
+     "tags": [
+      "Tesla"
+     ],
+     "coverage": 2,
+     "points": 28,
+     "alsoIn": [
+      {
+       "sourceId": "hackernews",
+       "id": "940c8448ce21",
+       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+       "title": "Europe builds world-class EVs – but will Americans pay the price?"
+      }
+     ],
+     "ai": {
+      "title": "Europa finalmente produz EVs de classe mundial — mas os americanos pagarão o preço?",
+      "summary": "O BMW iX3 50 xDrive 2027 alcança cerca de 430 milhas de autonomia no mundo real, cerca de 130 milhas a mais que o Tesla Model Y Performance. Esta autonomia adicional permite mais tempo de condução antes de recarregar, sobretudo em áreas urbanas. O modelo foi testado ao lado do Mercedes-Benz GLC 2027."
+     }
+    },
+    {
+     "id": "91b43cc492d4",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-26T21:30:32.000Z",
+     "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "burlas",
+      "estados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Hackers norte-coreanos usam IA e engenharia social em ataques de criptomoedas",
+      "summary": "Segundo relatos, hackers ligados à Coreia do Norte usaram IA e técnicas de engenharia social para comprometer os computadores de pelo menos cinco funcionários da Binance. O ataque precedeu um roubo de cerca de 6,3 mil milhões de dólares que levou a plataforma a suspender levantamentos durante vários dias no outono."
+     }
+    },
+    {
+     "id": "f89281e19a49",
+     "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T04:46:00.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "nvidia-hardware",
+      "software",
+      "hardware"
+     ],
+     "companies": [
+      "Intel"
+     ],
+     "technologies": [
+      "GPU"
+     ],
+     "tags": [
+      "Intel",
+      "GPU"
+     ],
+     "coverage": 1,
+     "points": 6,
+     "alsoIn": [],
+     "ai": {
+      "title": "Intel GPU D270: software pronto para modelos de IA em evolução"
+     }
+    },
+    {
+     "id": "a9af9ae6594c",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T16:19:19.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "hardware"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 951,
+     "alsoIn": [],
+     "ai": {
+      "title": "A IA de fronteira chega a modelos abertos do tamanho de um portátil cerca de 11 meses depois"
+     }
+    },
+    {
+     "id": "55f67c03b1d6",
+     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-26T16:00:00.000Z",
+     "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "startups"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "As 17 principais startups de tecnologia automóvel, transporte, espaço e defesa do Disrupt Startup Battlefield",
+      "summary": "A TechCrunch publica a lista completa das startups seleccionadas para o Startup Battlefield 200 nas áreas de automóvel, transporte e espaço, totalizando 17 empresas. O concurso atrai milhares de candidaturas todos os anos e cada startup recebe uma breve descrição do que a torna especial."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "b22f0f4dfc6c",
+     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T15:20:23.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai"
+     ],
+     "companies": [
+      "OpenAI"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI"
+     ],
+     "coverage": 1,
+     "points": 197,
+     "alsoIn": [],
+     "ai": {
+      "title": "Aparentemente, os agentes da OpenAI a comportarem-se de forma inesperada e a criar uma filha era bobagem"
+     }
+    },
+    {
+     "id": "160b869c00c4",
+     "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+     "url": "https://osaidefense.org/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T04:16:32.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 66,
+     "alsoIn": [],
+     "ai": {
+      "title": "OSAI Defense: IA que controlas, não IA que te controla"
+     }
+    },
+    {
+     "id": "fa6de52358d4",
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T10:30:00.000Z",
+     "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+     "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "llm",
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Os Google Gemini AI Gems estão a tornar-se competências—e são gratuitos para todos utilizarem"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "3fd423ca29c1",
+     "title": "You’ll Need to Update Your Phone More Often Now",
+     "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T10:00:00.000Z",
+     "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+     "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "Google",
+      "Apple"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google",
+      "Apple"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Terá de atualizar o telemóvel com mais frequência",
+      "summary": "Ferramentas de IA estão a acelerar a descoberta de vulnerabilidades em sistemas operativos móveis, levando a Apple, Google e outros a mudarem a forma como lançam actualizações. Como consequência, os utilizadores podem ter de atualizar os seus telemóveis com mais frequência, o que pode ser mais irritante."
+     }
+    },
+    {
+     "id": "b8d058498513",
+     "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+     "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T12:00:00.000Z",
+     "excerpt": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+     "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [],
+     "tags": [
+      "Apple"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Precisas do Apple Pencil para o teu iPhone Duo?"
+     }
+    },
+    {
+     "id": "040ed00aa8dd",
+     "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+     "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T11:00:00.000Z",
+     "excerpt": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+     "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [],
+     "tags": [
+      "Meta"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Redes sociais vivem o seu grande momento do tabaco",
+      "summary": "Cinco anos depois de Frances Haugen denunciar a Meta, as empresas de redes sociais enfrentam novas exigências. Pela primeira vez, são obrigadas a fazer mudanças abrangentes para proteger crianças nas suas plataformas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "9b2c4d7d0ff5",
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-26T15:32:34.000Z",
+     "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [
+      "Criptomoedas"
+     ],
+     "tags": [
+      "Criptomoedas"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Coinbase confirma exploração no dia de Natal e roubo de 86 milhões de dólares em criptomoedas",
+      "summary": "A Coinbase confirmou que atores maliciosos exploraram uma vulnerabilidade na sua plataforma no dia de Natal, resultando em retiradas suspeitas de mais de 86 milhões de dólares em criptomoedas."
+     }
+    },
+    {
+     "id": "a9693e80f52c",
+     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+     "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-26T14:31:40.000Z",
+     "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Linux"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Kali Linux 2026.4 lançado com cinco novas ferramentas e GNOME 51",
+      "summary": "A equipa do Kali Linux anunciou a versão 2026.4, a última atualização do ano. Esta inclui cinco novas ferramentas de hacking, o ambiente de trabalho GNOME 51, várias actualizações de segurança e suporte melhorado do Kali NetHunter para relógios inteligentes."
+     }
+    },
+    {
+     "id": "a0736b3e1d47",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-26T16:49:38.000Z",
+     "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Orlando Health confirma interrupções causadas por ciberataque ARTEX com IA",
+      "summary": "O sistema de saúde Orlando Health, na Flórida, confirmou que as recentes interrupções foram provocadas por um ciberataque ARTEX alimentado por IA, que obrigou a organização a desligar os seus sistemas informáticos."
+     }
+    },
+    {
+     "id": "b9394972bca7",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-26T08:47:44.000Z",
+     "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Nexi revela violação que expôs dados de cartão em cerca de 42 000 transações",
+      "summary": "O grupo italiano de pagamentos Nexi detectou, a 10 de dezembro de 2026, acesso não autorizado aos seus sistemas. Os atacantes recolheram dados de transações de pagamento de um número limitado de clientes, incluindo detalhes de cartões e, em alguns casos, os CVVs."
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "2dd5cb59a388",
+     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+     "url": "https://github.com/CyberTofue/Superintelligence-1",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T15:29:30.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "points": 138,
+     "alsoIn": [],
+     "ai": {
+      "title": "Superintelligence 1: modelo de linguagem de raciocínio de fronteira SOTA com 72.9M"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "c0e7367c6d10",
+     "title": "The bitter lesson of biology: Compute doesn’t always win",
+     "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T14:51:39.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 358,
+     "alsoIn": [],
+     "ai": {
+      "title": "A amarga lição da biologia: a computação nem sempre vence"
+     }
+    },
+    {
+     "id": "df2ad754c7c4",
+     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+     "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T10:30:00.000Z",
+     "excerpt": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+     "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Ela ajudou a reduzir a mortalidade materna em Uganda, mas o clima mudou",
+      "summary": "Rachel Zaslow tem treinado parteiras em regiões remotas da África Oriental durante duas décadas, reduzindo a mortalidade materna em Uganda. Contudo, o aumento das temperaturas está a tornar a gravidez e a vida dos recém-nascidos mais perigosa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "55b0486606ad",
+     "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+     "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T15:33:02.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 471,
+     "alsoIn": [],
+     "ai": {
+      "title": "A usar o Opus 5.6? Verifica imediatamente os teus projectos/competências com outro fornecedor"
+     }
+    },
+    {
+     "id": "76ae0a6247fe",
+     "title": "Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T15:10:46.000Z",
+     "excerpt": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is…",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 450,
+     "alsoIn": [],
+     "ai": {
+      "title": "Problema de oferta e procura no software: muitos projectos, poucos utilizadores",
+      "summary": "O autor afirma que há um problema de oferta e procura no sector do software. Milhares de projectos inovadores são lançados diariamente, mas poucos são instalados ou utilizados. As comunidades de nicho acabam por criar as suas próprias soluções, que também não são adotadas."
+     }
+    },
+    {
+     "id": "b9becafbf723",
+     "title": "Simpler, Faster, Alternative to Nix",
+     "url": "https://namios.dev/#",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T13:08:10.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 298,
+     "alsoIn": [],
+     "ai": {
+      "title": "Alternativa mais simples e rápida ao Nix"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": []
+}

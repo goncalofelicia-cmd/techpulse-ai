@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O skimmer WebRTC esteve presente na página de checkout da Supré de 10 de novembro a 24 de dezembro de 2026."
+  },
+  {
+   "kind": "claim",
+   "text": "A Supré afirma que mais de 32 000 clientes podem ter tido os seus dados de cartão de crédito roubados."
+  }
+ ],
+ "context": "WebRTC é uma tecnologia que permite comunicação em tempo real entre navegadores sem necessidade de plugins. Skimming, neste contexto, consiste na captura não autorizada de informações de pagamento inseridas num site.",
+ "impact": "Pode gerar perdas financeiras para os clientes afetados e reduzir a confiança nos pagamentos online.",
+ "explanation": "Um skimmer é um código que se esconde numa página de pagamento e copia os números de cartão que o utilizador introduz. Neste caso, o skimmer usou a tecnologia WebRTC para operar sem ser detectado. Foi inserido na página de checkout da Supré entre 10 de novembro e 24 de dezembro de 2026. A empresa avisou que mais de 32 mil clientes podem ter sido afetados, o que pode levar a fraudes com os cartões.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T10:56:39.378Z"
+}

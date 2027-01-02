@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Alexandr Wang, chefe de IA da Meta, afirmou que os humanos são “retardados” numa gravação obtida pelo The New York Times."
+  },
+  {
+   "kind": "claim",
+   "text": "Wang previu que a IA desenvolvida pela Meta e por outras empresas “obviamente” superará as capacidades humanas e levará a uma sociedade pós-IA onde as pessoas não trabalharão."
+  },
+  {
+   "kind": "fact",
+   "text": "O comentário foi feito num evento privado para fundadores de startups, segundo o The New York Times."
+  }
+ ],
+ "context": "Meta é a empresa que controla as redes sociais Facebook e Instagram e investe em tecnologias de inteligência artificial.",
+ "impact": "Pode intensificar o debate sobre o efeito da IA no emprego e na estrutura da sociedade.",
+ "explanation": "Alexandr Wang, de 29 anos, lidera a equipa de inteligência artificial da Meta. Num evento privado para empreendedores, descreveu os humanos como “retardados” e disse que a IA vai ultrapassar a nossa capacidade. Também sugeriu que, no futuro, a IA poderá fazer a maior parte do trabalho, deixando as pessoas sem necessidade de trabalhar. Estas declarações foram divulgadas pelo The New York Times.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T00:34:51.079Z"
+}

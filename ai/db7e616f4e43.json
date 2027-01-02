@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Em 2026, quase 190 startups atingiram o estatuto de unicórnio."
+  },
+  {
+   "kind": "fact",
+   "text": "A inteligência artificial impulsionou um aumento mensal de novas empresas unicórnio."
+  },
+  {
+   "kind": "fact",
+   "text": "O artigo disponibiliza a lista completa das startups que se tornaram unicórnios este ano."
+  }
+ ],
+ "context": "Unicórnio é uma startup avaliada em mil milhões de dólares ou mais. IA (inteligência artificial) refere-se a sistemas que imitam capacidades humanas.",
+ "impact": "O crescimento de unicórnios pode atrair mais investimento em IA, acelerando o desenvolvimento de novas aplicações e tecnologias.",
+ "explanation": "Um unicórnio é uma empresa emergente cujo valor de mercado ultrapassa mil milhões de dólares. Em 2026, a inteligência artificial despertou grande interesse dos investidores, fazendo com que muitas startups atingissem esse valor rapidamente. Cada mês surgiam novas empresas com esse estatuto, quase chegando a 190 no total. O artigo reúne todas elas numa lista para consulta.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T08:11:34.401Z"
+}

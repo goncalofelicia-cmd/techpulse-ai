@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O artigo enumera várias aplicações que ajudam a reduzir o doomscrolling."
+  },
+  {
+   "kind": "fact",
+   "text": "As aplicações sugeridas focam em oferecer conteúdo mais envolvente e produtivo."
+  },
+  {
+   "kind": "claim",
+   "text": "A autora afirma que usar estas aplicações pode tornar a navegação mais produtiva."
+  }
+ ],
+ "context": "Doomscrolling é o hábito de percorrer continuamente notícias ou conteúdos negativos nas redes sociais, mesmo quando isso gera ansiedade ou stress.",
+ "impact": "Pode incentivar utilizadores a adotar hábitos digitais mais saudáveis, reduzindo o stress associado ao consumo excessivo de notícias negativas.",
+ "explanation": "O doomscrolling consiste em ficar a olhar para notícias negativas sem parar, o que pode cansar e preocupar. O artigo indica aplicações que substituem esse hábito por actividades mais úteis, como leitura, aprendizagem ou meditação. Estas aplicações mostram conteúdos que prendem a atenção e são mais produtivos, ajudando o utilizador a usar o ecrã de forma mais equilibrada.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T02:06:59.691Z"
+}

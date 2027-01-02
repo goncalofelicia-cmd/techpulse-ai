@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "O artigo afirma que compreender as siglas dos processadores ajuda a avaliar o desempenho."
+  },
+  {
+   "kind": "claim",
+   "text": "Recomenda comparar as diferentes opções de armazenamento, como SSD e HDD, para equilibrar velocidade e capacidade."
+  },
+  {
+   "kind": "claim",
+   "text": "Sugere considerar funcionalidades adicionais, como ecrãs táteis ou teclados retroiluminados, conforme as necessidades do utilizador."
+  }
+ ],
+ "context": "Portátil (laptop) é um computador pequeno e leve, projetado para ser usado em diferentes locais, com teclado, ecrã e bateria integrados.",
+ "impact": "Pode influenciar consumidores a fazer escolhas mais informadas, pressionando fabricantes a melhorar especificações e transparência.",
+ "explanation": "Um portátil é um computador que podes levar contigo. Cada modelo tem siglas que indicam o tipo de processador, a quantidade de memória e outras características. O artigo recomenda analisar essas siglas, escolher entre SSD (memória rápida) ou HDD (maior capacidade) e olhar para extras como ecrã tátil ou teclado iluminado, para encontrar o modelo que melhor se adapta ao teu uso.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T07:08:31.725Z"
+}

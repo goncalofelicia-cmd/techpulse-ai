@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um processo de direitos de autor entre a revista Entrepreneur e a Meta trouxe à luz um documento não censurado que cita funcionários da Meta."
+  },
+  {
+   "kind": "claim",
+   "text": "Um funcionário da Meta admitiu que a empresa beneficia do conteúdo dos editores sem partilhar os benefícios."
+  },
+  {
+   "kind": "fact",
+   "text": "Os funcionários da Meta discutiram o risco de os seus modelos de IA desviarem tráfego dos sites onde são treinados."
+  }
+ ],
+ "context": "Meta é a empresa controladora das plataformas Facebook e Instagram, que desenvolve tecnologias de inteligência artificial.",
+ "impact": "Pode levar a maior escrutínio legal sobre o uso de conteúdo protegido por direitos de autor no treino de IA, influenciando políticas de partilha de receitas.",
+ "explanation": "Um tribunal recebeu um documento que mostra funcionários da Meta a falar sobre as suas ferramentas de IA. Eles disseram que estas ferramentas aprendem com artigos de sites como o da Entrepreneur. Um dos funcionários reconheceu que a Meta usa esse conteúdo sem dar dinheiro aos criadores. Isto levanta dúvidas sobre se as empresas devem pagar pelos dados que utilizam.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T03:48:37.674Z"
+}

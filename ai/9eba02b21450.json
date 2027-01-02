@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Amazon lançou o Echo Show 16, um ecrã inteligente de 16 polegadas."
+  },
+  {
+   "kind": "fact",
+   "text": "O Echo Show 16 pode servir como painel de controlo de casa inteligente e como ferramenta de organização familiar."
+  },
+  {
+   "kind": "fact",
+   "text": "Inclui a assistente de voz Alexa Plus, que fornece respostas mais conversacionais."
+  }
+ ],
+ "context": "Echo Show é um ecrã inteligente da Amazon que combina uma tela tátil com a assistente de voz Alexa. Alexa é a assistente de voz da Amazon que responde a comandos de voz e controla dispositivos conectados.",
+ "impact": "Pode incentivar mais utilizadores a integrar controlos domésticos e assistentes de voz nas cozinhas, aumentando a adoção de dispositivos de casa inteligente.",
+ "explanation": "O Echo Show 16 é um ecrã de 16 polegadas que funciona como um computador pequeno na cozinha. Permite ver fotos, organizar tarefas familiares e controlar luzes, termostatos e outros aparelhos conectados. Através da voz, a Alexa Plus responde de forma mais natural, como se fosse uma conversa. Assim, o ecrã junta várias funções num só dispositivo, facilitando o dia-a-dia em casa.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T23:20:46.939Z"
+}

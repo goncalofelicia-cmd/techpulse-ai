@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A diagonalização exata produz eigenestados exactos de Hamiltonianos de muitos corpos, mas só quando o espaço de Hilbert não cresce exponencialmente."
+  },
+  {
+   "kind": "fact",
+   "text": "Os autores treinam estados quânticos neurais com dados de diagonalização exata de sistemas eletrónicos fortemente correlacionados de tamanho computacionalmente viável."
+  },
+  {
+   "kind": "claim",
+   "text": "A equipa afirma que as redes neurais podem extrapolar para sistemas maiores que os usados no treino."
+  },
+  {
+   "kind": "prediction",
+   "text": "Se bem sucedida, a técnica poderia permitir a simulação de sistemas quânticos muito maiores sem necessidade de diagonalização completa."
+  }
+ ],
+ "context": "Diagonalização exata é um método que resolve exatamente as equações de Schrödinger para sistemas de muitos corpos, obtendo todos os eigenestados, mas limitado pelo crescimento exponencial do espaço de Hilbert.",
+ "impact": "A abordagem pode facilitar a investigação de materiais fortemente correlacionados e acelerar o desenvolvimento de algoritmos de computação quântica ao permitir simulações de sistemas maiores.",
+ "explanation": "A diagonalização exata calcula com precisão todas as possíveis configurações de um pequeno conjunto de partículas, mas torna-se inviável à medida que o número de partículas aumenta. Os investigadores usam redes neurais para aprender a partir desses cálculos pequenos. Depois, testam se a rede consegue prever os resultados para sistemas maiores. Se funcionar, seria como ensinar a um computador a resolver um puzzle grande a partir de versões menores que já conhece.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T18:10:40.198Z"
+}

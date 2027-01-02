@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Yoto Mini é um reprodutor de música e histórias concebido para crianças."
+  },
+  {
+   "kind": "fact",
+   "text": "O filho do autor, com quase três anos, passa muito tempo a usar o dispositivo."
+  },
+  {
+   "kind": "claim",
+   "text": "O autor diz que o Yoto Mini é o único gadget que o filho tem."
+  }
+ ],
+ "context": "Yoto Mini é um pequeno aparelho de áudio para crianças que reproduz conteúdos a partir de cartões físicos.",
+ "impact": "Pode incentivar o consumo de conteúdo áudio por crianças, reduzindo o tempo em ecrãs.",
+ "explanation": "O Yoto Mini é um pequeno dispositivo que permite às crianças ouvir música, histórias e podcasts ao inserir cartões especiais. Cada cartão contém o conteúdo que o aparelho reproduz. O autor comprou o modelo mais recente e o seu filho, quase três anos, usa-o com frequência. O autor descreve-o como o gadget favorito do filho.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T14:29:57.140Z"
+}

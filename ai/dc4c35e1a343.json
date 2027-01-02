@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Kiri é um editor de texto para macOS que abre ficheiros remotos via SSH."
+  },
+  {
+   "kind": "fact",
+   "text": "O editor consegue pesquisar rapidamente em ficheiros de log muito grandes."
+  },
+  {
+   "kind": "claim",
+   "text": "O criador afirma que o Kiri arranca em cerca de meio segundo."
+  }
+ ],
+ "context": "macOS é o sistema operativo da Apple para computadores Mac. SSH (Secure Shell) é um protocolo que permite aceder a outros computadores de forma segura.",
+ "impact": "Pode facilitar a edição rápida de ficheiros em projetos distribuídos, reduzindo a necessidade de IDEs pesados.",
+ "explanation": "Kiri é um programa de edição de texto para computadores Mac. Foi desenvolvido com a ajuda da inteligência artificial Claude e foi pensado para ser rápido e leve. Permite abrir ficheiros que estão noutro computador usando SSH, pesquisar dentro de registos muito grandes e ver como o texto em Markdown ficará formatado ao mesmo tempo. O programa inicia em cerca de meio segundo, o que o torna útil para alterações rápidas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T02:18:49.435Z"
+}

@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Grupo Volkswagen registou uma perda trimestral de 6,5 mil milhões de dólares"
+  },
+  {
+   "kind": "fact",
+   "text": "A empresa enfrenta uma ameaça existencial que o dinheiro não consegue resolver"
+  },
+  {
+   "kind": "claim",
+   "text": "Alguns comentadores questionam se a Volkswagen chegará ao seu 90.º aniversário no próximo ano"
+  },
+  {
+   "kind": "fact",
+   "text": "A Volkswagen ultrapassou o escândalo Dieselgate sem colapsar"
+  }
+ ],
+ "context": "Volkswagen é um fabricante alemão de automóveis, um dos maiores do mundo.",
+ "impact": "Esta crise pode influenciar a confiança dos investidores e acelerar mudanças estratégicas no sector automóvel.",
+ "explanation": "A Volkswagen, uma grande empresa alemã de carros, está a perder muito dinheiro num trimestre, cerca de 6,5 mil milhões de dólares. Essa perda coloca a empresa numa situação muito difícil, que o dinheiro sozinho não resolve. Algumas pessoas chegam a duvidar se a empresa vai ainda celebrar 90 anos. Apesar de ter sobrevivido a crises anteriores, como o escândalo Dieselgate, esta situação pode mudar a forma como o mercado vê a empresa.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T07:08:31.725Z"
+}

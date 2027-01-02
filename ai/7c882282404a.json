@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Apple corrigiu a vulnerabilidade em iOS 27.3.1, identificada como CVE-2026-114015."
+  },
+  {
+   "kind": "claim",
+   "text": "A empresa de segurança Calif informou que a vulnerabilidade existia e que o aviso de correção mencionava apenas risco de intercepção de tráfego."
+  }
+ ],
+ "context": "AirDrop é uma funcionalidade dos dispositivos Apple que permite a transferência sem fios de ficheiros entre dispositivos próximos. iOS é o sistema operativo móvel da Apple.",
+ "impact": "Esta vulnerabilidade poderia ter permitido a divulgação não autorizada de documentos ou a execução automática de código ao abrir ficheiros, comprometendo a privacidade dos utilizadores.",
+ "explanation": "Um certificado no iOS verifica a identidade do dispositivo. A falha permitia que alguém próximo fingisse ser o dono do iPhone ao usar o AirDrop. Assim, podia enviar um PDF que se abria sem que o utilizador tocasse no ecrã, mesmo que o AirDrop estivesse limitado a contactos. A Apple lançou uma atualização que removeu a falha. Depois da correção, o AirDrop volta a exigir a aceitação do utilizador antes de abrir ficheiros.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T11:29:16.565Z"
+}

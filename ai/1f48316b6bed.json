@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Vários estados implementaram regras para limitar perigos à saúde mental online, custos energéticos e deepfakes não revelados"
+  },
+  {
+   "kind": "fact",
+   "text": "As novas leis proíbem feeds algorítmicos nas redes sociais para crianças"
+  },
+  {
+   "kind": "fact",
+   "text": "Exigem que empresas de modelos avançados de IA forneçam maior transparência"
+  },
+  {
+   "kind": "fact",
+   "text": "Impedem determinadas formas de utilização da IA, conforme especificado nas normas"
+  }
+ ],
+ "context": "IA (inteligência artificial) são sistemas que realizam tarefas que normalmente exigiriam inteligência humana. Deepfake são vídeos ou imagens manipulados por IA para parecerem reais. Feed algorítmico é a lista de conteúdos que uma rede social mostra ao utilizador com base em algoritmos.",
+ "impact": "Pode levar as empresas a tornar os seus modelos de IA mais transparentes e a limitar a personalização de conteúdos para menores, alterando práticas de desenvolvimento e de negócios no sector tecnológico.",
+ "explanation": "Novas regras foram aprovadas em vários estados para proteger as pessoas dos efeitos negativos da IA e das redes sociais. Elas impedem que crianças recebam feeds personalizados baseados em algoritmos e obrigam as empresas a explicar como funcionam os seus modelos avançados de IA. Também visam reduzir o consumo de energia e impedir a divulgação de deepfakes sem aviso prévio.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T07:41:59.305Z"
+}

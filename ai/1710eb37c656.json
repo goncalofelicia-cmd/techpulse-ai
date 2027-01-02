@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "A Google afirma que o AI Mode, o Search Live, a Personal Intelligence e o Google Flights podem ajudar a cumprir resoluções em 2027."
+  },
+  {
+   "kind": "fact",
+   "text": "O artigo descreve seis formas de utilizar o Search para apoiar metas de Ano Novo."
+  }
+ ],
+ "context": "Google Search é um motor de busca na web. AI Mode usa inteligência artificial para melhorar resultados. Search Live fornece informações em tempo real. Personal Intelligence oferece insights personalizados. Google Flights permite pesquisar e reservar voos.",
+ "impact": "Pode incentivar mais utilizadores a recorrer ao Search como assistente pessoal para planear e monitorizar objetivos, aumentando a dependência de ferramentas de IA.",
+ "explanation": "O Google criou funcionalidades que utilizam inteligência artificial para tornar as pesquisas mais úteis. O AI Mode adapta os resultados ao utilizador, enquanto o Search Live mostra dados atualizados ao instante. A Personal Intelligence dá sugestões baseadas nos hábitos do utilizador e o Google Flights ajuda a encontrar voos. Juntas, estas ferramentas podem facilitar o cumprimento de metas para o próximo ano.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T08:18:29.290Z"
+}

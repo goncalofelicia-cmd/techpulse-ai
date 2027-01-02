@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A IA ainda não provocou uma crise de empregos"
+  },
+  {
+   "kind": "fact",
+   "text": "Está a pressionar programadores júnior e a gerar trabalho no sector da construção"
+  },
+  {
+   "kind": "prediction",
+   "text": "Pode aumentar a procura por profissionais de segurança cibernética para corrigir vulnerabilidades"
+  }
+ ],
+ "context": "IA (inteligência artificial) são sistemas informáticos capazes de executar tarefas que normalmente exigiriam inteligência humana, como reconhecimento de padrões ou tomada de decisões",
+ "impact": "Pode levar a uma maior necessidade de ferramentas que automatizem a deteção de vulnerabilidades e a formação de programadores em segurança",
+ "explanation": "A inteligência artificial ainda não fez desaparecer empregos, mas está a tornar o trabalho dos programadores menos experientes mais difícil. Ao mesmo tempo, a IA está a criar novas oportunidades, como projetos de construção de infra-estruturas digitais. Como resultado, pode haver mais necessidade de especialistas que protejam sistemas contra possíveis falhas de segurança",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T08:18:29.290Z"
+}

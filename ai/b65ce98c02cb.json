@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A máquina utiliza uma caneta real para escrever."
+  },
+  {
+   "kind": "fact",
+   "text": "A escrita gerada é considerada totalmente convincente graças à aleatoriedade programável."
+  },
+  {
+   "kind": "claim",
+   "text": "O revisor afirma que o dispositivo é difícil de usar."
+  }
+ ],
+ "context": "Uma Handwriting Machine é um dispositivo que automatiza a escrita à mão usando uma caneta controlada por software.",
+ "impact": "Pode influenciar o desenvolvimento de ferramentas de automação de escrita, mas a sua complexidade pode limitar a adoção.",
+ "explanation": "O equipamento tem uma caneta física que se move sobre o papel. O movimento é controlado por um programa que introduz variações aleatórias para imitar a escrita humana. O resultado parece escrito à mão por uma pessoa. No entanto, o utilizador considera o aparelho complicado de operar.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T07:08:31.725Z"
+}

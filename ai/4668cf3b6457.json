@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Rogers Communications, empresa canadiana de telecomunicações, alertou os seus clientes sobre uma violação de dados."
+  },
+  {
+   "kind": "fact",
+   "text": "Os atacantes conseguiram aceder a um sistema interno que continha informações dos clientes."
+  }
+ ],
+ "context": "Rogers Communications é uma empresa canadiana que fornece serviços de telecomunicações, como internet, televisão e telefonia móvel.",
+ "impact": "Pode reduzir a confiança dos utilizadores nos serviços de telecomunicações e levar a reforço das medidas de segurança.",
+ "explanation": "Uma violação de dados ocorre quando alguém não autorizado consegue ver informações guardadas por uma empresa. Neste caso, atacantes entraram num sistema interno da Rogers que continha dados dos clientes. A Rogers avisou os utilizadores para que estejam cientes do risco. Os clientes podem precisar mudar passwords ou ficar atentos a comunicações suspeitas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T20:38:27.504Z"
+}

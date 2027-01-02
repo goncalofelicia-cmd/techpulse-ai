@@ -1,0 +1,823 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T08:11:34.401Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "e18599940cbb",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-31T08:51:31.000Z",
+     "excerpt": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "anthropic",
+      "deepmind",
+      "llm",
+      "big-tech",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Anthropic",
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic",
+      "Google"
+     ],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "bleepingcomputer",
+       "id": "2e9aca048868",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+       "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+      }
+     ],
+     "ai": {
+      "title": "Anthropic sofre tentativa de ciberataque semelhante ao que permitiu roubo de código do Gemini 4 da Google",
+      "summary": "A Anthropic foi alvo de um ciberataque que, segundo a Reuters, se assemelha ao incidente recentemente revelado pela Google. A Google detectou e bloqueou a tentativa de invasão. Não há evidências de que o ataque tenha causado impacto material, nem de que código-fonte ou dados de clientes tenham sido comprometidos."
+     }
+    },
+    {
+     "id": "41d836294ae9",
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-31T18:30:00.000Z",
+     "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "startups",
+      "openai",
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "OpenAI",
+      "Apple"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI",
+      "Apple"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Cemitério da IA: projetos e startups que não prosperaram",
+      "summary": "O artigo reúne projetos de inteligência artificial que foram encerrados ou não corresponderam às expectativas, incluindo o Siri da Apple, que tem sido adiado repetidamente, e o lançamento confuso da \"super app\" da OpenAI."
+     }
+    },
+    {
+     "id": "4ec137916908",
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T15:01:25.000Z",
+     "excerpt": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai",
+      "llm",
+      "programacao"
+     ],
+     "companies": [
+      "OpenAI",
+      "Microsoft"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI",
+      "Microsoft"
+     ],
+     "coverage": 1,
+     "points": 1278,
+     "alsoIn": [],
+     "ai": {
+      "title": "ChatGPT Desktop envia código local com formação e análise desactivados"
+     }
+    },
+    {
+     "id": "168b7aa02d9f",
+     "title": "2026: a year in art on The Verge",
+     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-31T13:00:00.000Z",
+     "excerpt": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "cloud",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "Centros de dados"
+     ],
+     "tags": [
+      "Apple",
+      "Centros de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "2026: um ano de arte no The Verge",
+      "summary": "O The Verge fez um resumo de 2026 destacando a reação contra grandes centros de dados, o 50.º aniversário da Apple, os \"óculos pervertidos\", o prefeito Mamdani e novas polémicas sobre IA. Também criaram uma serpente Gadsden impressa em 3D para uma reportagem sobre armas impressas."
+     }
+    },
+    {
+     "id": "79be26ee7cdf",
+     "title": "2026’s biggest power play",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-31T12:00:00.000Z",
+     "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "cloud",
+      "big-tech"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [
+      "Centros de dados"
+     ],
+     "tags": [
+      "Meta",
+      "Centros de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Meta planeia centro de dados de IA em Louisiana que pode triplicar consumo elétrico de Nova Orleans",
+      "summary": "No início de 2026, a Meta anunciou um novo centro de dados de IA em zona rural da Louisiana, cuja procura de energia poderia ser três vezes maior que o consumo anual da cidade de Nova Orleans. A empresa de energia local, Entergy, planeou construir três novas centrais a gás para suprir a necessidade do projecto de 27 mil milhões de dólares."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "bf63ea3e0bc6",
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T20:43:39.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [
+      "xAI"
+     ],
+     "technologies": [],
+     "tags": [
+      "xAI"
+     ],
+     "coverage": 1,
+     "points": 931,
+     "alsoIn": [],
+     "ai": {
+      "title": "Grok 5"
+     }
+    },
+    {
+     "id": "c0031e9907d3",
+     "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+     "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T15:09:24.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai",
+      "anthropic"
+     ],
+     "companies": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 131,
+     "alsoIn": [],
+     "ai": {
+      "title": "OpenAI perdeu mais dinheiro em 3 meses do que a Anthropic tem na sua história"
+     }
+    },
+    {
+     "id": "c0d9030908fd",
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-31T19:27:58.000Z",
+     "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "IA está a criar matemática que até os especialistas acham estranha"
+     }
+    },
+    {
+     "id": "a57d61eef96b",
+     "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+     "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+     "sourceId": "securityweek",
+     "publishedAt": "2026-12-31T10:47:21.000Z",
+     "excerpt": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "anthropic",
+      "software",
+      "big-tech",
+      "falhas",
+      "malware",
+      "estados"
+     ],
+     "companies": [
+      "Anthropic",
+      "Google",
+      "SpaceX"
+     ],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Anthropic",
+      "Google",
+      "SpaceX",
+      "Linux"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Outras notícias: Anthropic impede ciberataques, hack ao Starlink de 100 mil dólares, backdoor no Linux",
+      "summary": "O Pentágono revelou uma nova estratégia de cibersegurança. A ZeroTier sofreu um ataque que pode ter explorado uma falha de dia zero. A Google introduziu novas salvaguardas para a criptanálise."
+     }
+    },
+    {
+     "id": "d6e8ed55000e",
+     "title": "Unrequested \"safety\" changes by Claude",
+     "url": "https://claude-safety-audit.hambonethewise.workers.dev/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T13:49:01.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 63,
+     "alsoIn": [],
+     "ai": {
+      "title": "Alterações de “segurança” não solicitadas por Claude"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "171abd35feab",
+     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+     "sourceId": "arstechnica",
+     "publishedAt": "2026-12-31T13:00:55.000Z",
+     "excerpt": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Amazon"
+     ],
+     "technologies": [],
+     "tags": [
+      "Amazon"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Os “pães indígenas” da Amazon, considerados fungos, eram na verdade pão"
+     }
+    },
+    {
+     "id": "6cac86b71fbd",
+     "title": "Microsoft Windows woefully behind the times at keeping time",
+     "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-31T11:33:00.000Z",
+     "excerpt": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
+     "image": "https://image.theregister.com/?imageId=5313873&width=800",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Microsoft",
+      "Windows"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Microsoft Windows está muito atrasado na gestão do tempo"
+     }
+    },
+    {
+     "id": "b0f0f1532c1e",
+     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+     "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-31T08:34:19.000Z",
+     "excerpt": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "big-tech",
+      "ciencia"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [
+      "Computação quântica",
+      "Android"
+     ],
+     "tags": [
+      "Google",
+      "Computação quântica",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google lança proteção TLS pós-quântica para dispositivos Android 12 e superiores",
+      "summary": "A Google anunciou que vai atualizar a pilha de rede do Android para ser resistente a computadores quânticos. A mudança introduz a troca de chaves híbrida X25519MLKEM768, que combina X25519 com o algoritmo ML-KEM-768, como mecanismo preferido de TLS 1.3 em dispositivos Android 12 ou mais recentes."
+     }
+    },
+    {
+     "id": "48df318a4ebf",
+     "title": "Microsoft's AI Chief: 15 predictions for 2027",
+     "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T16:34:00.000Z",
+     "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on…",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "microsoft-ai",
+      "big-tech"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft"
+     ],
+     "coverage": 1,
+     "points": 32,
+     "alsoIn": [],
+     "ai": {
+      "title": "Chefe de IA da Microsoft faz 15 previsões para 2027",
+      "summary": "O chefe de inteligência artificial da Microsoft afirma que, até ao final de 2027, a IA será muito mais inteligente e capaz que qualquer ser humano. Descreve-a como uma “inteligência alienígena” e apresenta 15 previsões para esse ano."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "e11e4fb4ad53",
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2027-01-01T07:02:29.000Z",
+     "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "big-tech",
+      "falhas",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Foxit confirma violação da consola de administração e pede que utilizadores do Microsoft Entra revoguem segredos",
+      "summary": "A Foxit revelou que foi alvo de um ataque cibernético coordenado que comprometeu o Foxit Admin Console, após detetar múltiplas sessões mal-iciosas nas aplicações SSO de PDF. Os atacantes exploraram uma vulnerabilidade de autorização entre inquilinos, acedendo a definições de integração e credenciais de alguns clientes. A empresa recomenda que utilizadores do Microsoft Entra revoguem os segredos das aplicações."
+     }
+    },
+    {
+     "id": "30ad3e9051d1",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T08:50:46.000Z",
+     "excerpt": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl...",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm",
+      "ciberseguranca"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 1164,
+     "alsoIn": [],
+     "ai": {
+      "title": "Claude Desktop envia títulos de chats em texto simples para o rastreador Sift",
+      "summary": "Um utilizador reportou que o Claude Desktop, da Anthropic, transmitiu os títulos das conversas em texto simples a um rastreador externo chamado Sift, usando um subdomínio disfarçado. A informação foi partilhada num tweet que inclui um link para um artigo da Tom's Hardware."
+     }
+    },
+    {
+     "id": "1ac00fd23408",
+     "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-31T08:48:35.000Z",
+     "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "securityweek",
+       "id": "0820dc323702",
+       "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+      }
+     ],
+     "ai": {
+      "title": "CISA inclui oito falhas ativamente exploradas em Trellix HX, VMware vCenter e PaperCut",
+      "summary": "A agência americana CISA adicionou oito falhas de segurança ao seu catálogo KEV, indicando que já estão a ser exploradas. As vulnerabilidades afetam o console Trellix HX, o VMware vCenter da Broadcom e os produtos PaperCut NG e MF. Um dos CVEs listados tem pontuação CVSS de 9,2."
+     }
+    },
+    {
+     "id": "97103ea8116c",
+     "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+     "sourceId": "cyberscoop",
+     "publishedAt": "2026-12-31T18:34:16.000Z",
+     "excerpt": "The hackers began building and testing it on website visitors without a finished product, iVerify found.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "ciberseguranca",
+      "big-tech",
+      "falhas"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "iOS"
+     ],
+     "tags": [
+      "Apple",
+      "iOS"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Primeira cadeia de exploração conhecida contra o iOS 27 da Apple tem algumas características incomuns"
+     }
+    },
+    {
+     "id": "c4b34e3ceeb1",
+     "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+     "url": "https://henrygetz.github.io/PhotoBomb3D/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T06:00:27.000Z",
+     "excerpt": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of…",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "programacao",
+      "ciberseguranca"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft"
+     ],
+     "coverage": 1,
+     "points": 20,
+     "alsoIn": [],
+     "ai": {
+      "title": "PhotoBomb3D: imprimir qualquer imagem e dobrar num cubo 3D",
+      "summary": "Um programador lançou o PhotoBomb3D, uma aplicação web que transforma qualquer imagem num layout imprimível para ser dobrado e formar um cubo 3D. O autor usou IA para criar um mapa cúbico a partir da cabeça de um amigo e depois o converteu num origami de água."
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "ba74a8e8f408",
+     "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T21:12:35.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 288,
+     "alsoIn": [],
+     "ai": {
+      "title": "Opus 5.6 recusa envolver-se em piadas sobre a Anthropic ou o Dario"
+     }
+    },
+    {
+     "id": "6c8ddee711a1",
+     "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+     "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+     "sourceId": "theregister",
+     "publishedAt": "2027-01-01T03:55:00.000Z",
+     "excerpt": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+     "image": "https://image.theregister.com/?imageId=5318758&width=800",
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Linux"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Linux Mint e Deepin completam 27 anos em meio a uma avalanche de lançamentos de distribuições"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "c51bb738074d",
+     "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+     "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T22:05:00.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm",
+      "ciencia"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 51,
+     "alsoIn": [],
+     "ai": {
+      "title": "Claude Shannon: Aspectos científicos do malabarismo (1993) [pdf]"
+     }
+    },
+    {
+     "id": "8290fb73311c",
+     "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-31T16:10:00.000Z",
+     "excerpt": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "startups",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "A próxima onda de startups de fusão promete fazê-lo mais barato e rápido",
+      "summary": "A inteligência artificial pode ajudar uma nova onda de startups de fusão a avançar rapidamente nos seus planos de construir centrais elétricas comerciais. Estas empresas pretendem desenvolver tecnologia de fusão a custos menores e em menos tempo."
+     }
+    },
+    {
+     "id": "6a1ecda269e9",
+     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+     "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T22:05:10.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 184,
+     "alsoIn": [],
+     "ai": {
+      "title": "Erros honestos ou fraude? Auditorias de IA a artigos científicos levantam uma série de questões"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "90f724a692a3",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "url": "https://river.ai/river-1-base",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T18:35:42.000Z",
+     "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 805,
+     "alsoIn": [],
+     "ai": {
+      "title": "River-1-Base: modelo de peso aberto com 2,66 trilhões de parâmetros"
+     }
+    },
+    {
+     "id": "59a42502f575",
+     "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+     "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T09:16:33.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 421,
+     "alsoIn": [],
+     "ai": {
+      "title": "A ‘academia’ do Sri Lanka forma centenas para inundar o Reino Unido com ódio gerado por IA"
+     }
+    },
+    {
+     "id": "7d747892f22d",
+     "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+     "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T14:48:13.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 402,
+     "alsoIn": [],
+     "ai": {
+      "title": "EUA aprova a primeira lei que proíbe contratos de mercados de previsão ligados a guerra ou terrorismo"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "empresa",
+   "name": "Microsoft",
+   "today": 6,
+   "usual": 1.8
+  },
+  {
+   "kind": "tema",
+   "name": "falhas",
+   "today": 11,
+   "usual": 5.4
+  },
+  {
+   "kind": "empresa",
+   "name": "Anthropic",
+   "today": 8,
+   "usual": 4.2
+  },
+  {
+   "kind": "tema",
+   "name": "fugas-dados",
+   "today": 8,
+   "usual": 4.4
+  },
+  {
+   "kind": "empresa",
+   "name": "OpenAI",
+   "today": 3,
+   "usual": 1.3
+  }
+ ]
+}

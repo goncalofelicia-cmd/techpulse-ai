@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um incidente cibernético afetou o USPS."
+  },
+  {
+   "kind": "fact",
+   "text": "A espionagem chinesa tem como alvo a publicação The Intercept."
+  },
+  {
+   "kind": "fact",
+   "text": "O botnet MOTT.ADB tem como objetivo dispositivos Android."
+  }
+ ],
+ "context": "USPS é o serviço postal dos Estados Unidos. The Intercept é um meio de comunicação de investigação. Android é um sistema operativo usado em telemóveis. Botnet é uma rede de dispositivos comprometidos que executa tarefas maliciosas.",
+ "impact": "Incidentes como estes podem aumentar a preocupação com a segurança cibernética e levar a reforços nas defesas de redes e dispositivos.",
+ "explanation": "O USPS sofreu um ataque informático que pode ter comprometido dados. A China teria espionado a publicação The Intercept, possivelmente para obter informações. Um botnet chamado MOTT.ADB está a infectar telemóveis Android, usando-os para actividades maliciosas. Estes episódios mostram como as ameaças digitais podem atingir serviços públicos, meios de comunicação e utilizadores de telemóveis.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T19:17:39.778Z"
+}

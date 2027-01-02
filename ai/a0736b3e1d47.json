@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Orlando Health confirmou que as interrupções recentes foram provocadas por um ciberataque ARTEX alimentado por IA."
+  },
+  {
+   "kind": "fact",
+   "text": "O ataque obrigou a organização a desligar os seus sistemas de TI."
+  }
+ ],
+ "context": "Orlando Health é um sistema de hospitais e clínicas na Flórida, EUA. Um ciberataque é uma tentativa de invadir ou danificar sistemas informáticos.",
+ "impact": "O incidente pode levar a um reforço das medidas de segurança cibernética nos serviços de saúde.",
+ "explanation": "A Orlando Health, que presta cuidados de saúde na Flórida, sofreu um ataque informático. O ataque, chamado ARTEX, usou inteligência artificial para explorar vulnerabilidades e forçou a equipa a desligar os computadores e redes para impedir mais danos. Assim, os pacientes e o pessoal ficaram sem acesso a sistemas digitais durante o período de interrupção.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T18:03:55.572Z"
+}

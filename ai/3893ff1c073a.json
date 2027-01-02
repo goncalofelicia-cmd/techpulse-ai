@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "He Xiaopeng disse ao TechCrunch que a divisão de robôs humanoides deverá gerar mais lucro que a de automóveis em três a quatro anos."
+  },
+  {
+   "kind": "claim",
+   "text": "He Xiaopeng afirma que os robôs humanoides poderão ser mais rentáveis que os carros da própria empresa."
+  },
+  {
+   "kind": "prediction",
+   "text": "A XPeng planeia alcançar essa rentabilidade na sua unidade de robótica humanoide dentro de três a quatro anos."
+  }
+ ],
+ "context": "XPeng é uma fabricante chinesa de veículos elétricos que também desenvolve tecnologia de robótica. Robôs humanoides são máquinas com forma semelhante a humanos, capazes de executar tarefas físicas.",
+ "impact": "Se a divisão de robótica humanoide se tornar mais lucrativa, poderá incentivar outras empresas a investir mais em robôs, mudando o foco da indústria automóvel para a automação.",
+ "explanation": "A XPeng fabrica carros elétricos e está a criar robôs com aparência humana. O CEO revelou que acredita que, dentro de alguns anos, a parte de robôs poderá gerar mais dinheiro do que a de carros. Essa expectativa baseia-se nas previsões de vendas e uso dos robôs. Se acontecer, pode mudar a forma como as empresas investem em tecnologia.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T00:34:51.079Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um escândalo científico pôs fim à breve esperança na fusão fria."
+  },
+  {
+   "kind": "fact",
+   "text": "Alguns físicos estão a retomar a investigação da fusão fria."
+  },
+  {
+   "kind": "fact",
+   "text": "Esses investigadores procuram novas leis fundamentais da natureza."
+  }
+ ],
+ "context": "Fusão fria é um processo hipotético de fusão nuclear que ocorreria a temperaturas ambientes, ao contrário da fusão convencional que requer altas temperaturas.",
+ "impact": "Pode reavivar o interesse em fontes de energia limpa, mas também pode gerar controvérsia se os resultados não forem comprovados.",
+ "explanation": "A fusão fria seria como juntar dois átomos para libertar energia, mas sem precisar de calor extremo. No passado, um experimento prometeu isso, mas depois foi considerado um escândalo porque os resultados não foram confirmados. Agora, alguns cientistas estão a estudar novamente a ideia, na esperança de descobrir leis ainda desconhecidas da física. Eles esperam que, se funcionar, poderia ser uma nova forma de energia.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T14:29:57.140Z"
+}

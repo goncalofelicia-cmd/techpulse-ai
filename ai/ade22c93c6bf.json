@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Podes ajustar as definições de privacidade para limitar o tipo de publicações que aparecem no feed."
+  },
+  {
+   "kind": "fact",
+   "text": "Seguir apenas contas ou criar listas específicas ajuda a personalizar o conteúdo que recebes."
+  },
+  {
+   "kind": "fact",
+   "text": "Desativar notificações e usar filtros de conteúdo reduz a sobrecarga de informação."
+  },
+  {
+   "kind": "fact",
+   "text": "Estabelecer períodos de pausa nas redes sociais pode melhorar a perceção geral do feed."
+  }
+ ],
+ "context": "Feed: a lista de publicações que uma rede social mostra ao utilizador, baseada nas contas que segue e nas interacções anteriores.",
+ "impact": "Pode estimular o desenvolvimento de ferramentas que permitem ao utilizador controlar melhor os algoritmos de recomendação e filtragem de conteúdo.",
+ "explanation": "Um feed é a sequência de posts que vês ao abrir a tua rede social. Se o conteúdo parece demasiado aleatório ou invasivo, podes mudar as definições para escolher o que aparece. Ajustar as preferências de privacidade, seguir apenas contas que te interessam e usar filtros reduz o ruído. Também podes desactivar as notificações ou marcar tempos sem usar a aplicação para tornar a experiência menos cansativa.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T00:41:08.855Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "A Sony pode ter usado dados pessoais das contas PlayStation para treinar IA nos últimos meses."
+  },
+  {
+   "kind": "fact",
+   "text": "A notificação sobre a mudança foi enviada a proprietários da PlayStation a 26 de dezembro."
+  },
+  {
+   "kind": "fact",
+   "text": "A política de privacidade atualizada permite à Sony utilizar esses dados para fins de IA."
+  }
+ ],
+ "context": "Sony é uma empresa japonesa que fabrica a consola de videojogos PlayStation; IA (inteligência artificial) são sistemas que aprendem a partir de grandes volumes de dados.",
+ "impact": "Esta situação pode levar a maior escrutínio sobre a privacidade dos utilizadores e a possíveis alterações nas políticas de recolha de dados nas plataformas de videojogos.",
+ "explanation": "A PlayStation recolhe automaticamente informações das contas dos utilizadores, como histórico de jogos e interacções. Segundo a notícia, a Sony teria usado esses dados para melhorar os seus sistemas de inteligência artificial, mas só avisou os utilizadores recentemente, a 26 de dezembro. Assim, muitos utilizadores podem não estar cientes de que os seus dados estão a ser usados para treinar IA.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T17:57:10.125Z"
+}

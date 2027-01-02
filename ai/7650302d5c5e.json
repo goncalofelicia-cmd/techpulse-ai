@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Os democratas apresentaram promessas de regulação das grandes empresas de tecnologia e da IA durante as eleições legislativas de 2026 nos Estados Unidos."
+  },
+  {
+   "kind": "fact",
+   "text": "A nova legislatura, que começa a 3 de janeiro, poderá colocar em prática as propostas anunciadas."
+  },
+  {
+   "kind": "claim",
+   "text": "A campanha associou a regulação à necessidade de maior responsabilidade e preços mais acessíveis."
+  },
+  {
+   "kind": "claim",
+   "text": "Alguns críticos temem que os centros de dados de IA elevem as tarifas de energia."
+  }
+ ],
+ "context": "Big Tech refere-se às maiores empresas de tecnologia, como Google, Apple, Meta, Amazon e Microsoft. IA (inteligência artificial) é a capacidade de máquinas executarem tarefas que normalmente exigiriam inteligência humana.",
+ "impact": "A possível regulação pode limitar práticas das grandes empresas e influenciar os custos de desenvolvimento e operação de sistemas de IA, podendo também afetar o preço da energia para centros de dados.",
+ "explanation": "Os partidos políticos nos Estados Unidos estão a discutir regras para controlar as empresas de tecnologia muito grandes e a forma como usam a inteligência artificial. Se forem aprovadas, essas regras podem mudar como as empresas recolhem dados e cobram pelos seus serviços. Também há preocupação de que os grandes centros onde a IA funciona consumam mais energia, o que poderia subir as contas de eletricidade. Tudo isto será debatido quando o novo parlamento assumir em janeiro.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T17:57:10.125Z"
+}

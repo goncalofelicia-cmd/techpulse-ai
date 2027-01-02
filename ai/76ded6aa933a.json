@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Dinamarca está entre os cinco primeiros países no Climate Change Performance Index."
+  },
+  {
+   "kind": "fact",
+   "text": "O transporte marítimo representa 57 % das emissões totais da Dinamarca."
+  },
+  {
+   "kind": "claim",
+   "text": "Copenhaga está a planear medidas para limpar o setor naval, como a introdução de ferries elétricos."
+  }
+ ],
+ "context": "O Climate Change Performance Index avalia o desempenho dos países na luta contra as alterações climáticas, considerando políticas e emissões. O setor naval inclui todos os transportes por mar e costuma ser intensivo em emissões de CO₂.",
+ "impact": "Pode incentivar outras nações a adotar ferries elétricos e a reduzir a pegada de carbono do transporte marítimo.",
+ "explanation": "A Dinamarca tem boas notas nas avaliações climáticas, mas grande parte das suas emissões vem dos navios. Em Copenhaga, estão a estudar formas de tornar esses navios mais limpos, como usar ferries alimentados por electricidade. Um ferry elétrico funciona como um autocarro elétrico, mas circula na água, evitando a queima de combustível fóssil.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T00:28:07.997Z"
+}

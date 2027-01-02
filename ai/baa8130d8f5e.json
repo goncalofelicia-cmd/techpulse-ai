@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A NSA e várias agências de segurança emitiram um aviso sobre algoritmos criptográficos vulneráveis."
+  },
+  {
+   "kind": "claim",
+   "text": "As agências dizem que as organizações devem substituir quatro algoritmos por opções de criptografia pós-quantum de maior segurança."
+  }
+ ],
+ "context": "NSA (National Security Agency) é a agência de segurança nacional dos Estados Unidos, responsável por inteligência e segurança cibernética. Criptografia pós-quantum refere-se a métodos criptográficos projetados para resistir a ataques de computadores quânticos.",
+ "impact": "Pode levar empresas e instituições a atualizar os seus sistemas de encriptação, acelerando a adoção de soluções pós-quantum.",
+ "explanation": "A NSA avisou que quatro algoritmos usados para proteger dados já não são considerados seguros. Esses algoritmos podem ser quebrados com técnicas avançadas, sobretudo se computadores quânticos estiverem disponíveis. Por isso, recomenda-se trocar esses algoritmos por outros que funcionem mesmo com a tecnologia quântica. Assim, as organizações mantêm a confidencialidade das informações.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T00:27:24.548Z"
+}

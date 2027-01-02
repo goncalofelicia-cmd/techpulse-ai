@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A vulnerabilidade CVE-2026-81735 afeta o UI-TARS da ByteDance e tem pontuação CVSS 10.0."
+  },
+  {
+   "kind": "fact",
+   "text": "A falha permite a execução arbitrária de comandos no servidor por falta de autenticação numa função crítica."
+  },
+  {
+   "kind": "claim",
+   "text": "A Pluto Security afirma que a vulnerabilidade está a ser explorada ativamente na natureza."
+  }
+ ],
+ "context": "ByteDance é uma empresa chinesa de tecnologia conhecida por plataformas de conteúdo digital. UI-TARS é um agente de inteligência artificial de código aberto desenvolvido pela ByteDance.",
+ "impact": "A exploração pode comprometer servidores que utilizam o UI-TARS, permitindo que atacantes executem comandos como o utilizador do serviço.",
+ "explanation": "Foi descoberta uma falha muito grave num software de IA chamado UI-TARS, criado pela ByteDance. A falha não pede autenticação antes de executar uma função importante, o que permite a quem a descubra correr comandos no computador onde o software está a funcionar. O problema tem a classificação máxima de risco, 10.0, e já está a ser usado por hackers. Assim, sistemas que utilizam esse agente podem ficar vulneráveis.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T00:34:51.079Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Adam Mosseri, chefe do Instagram na Meta, publicou nos Stories uma receita de Negroni."
+  },
+  {
+   "kind": "fact",
+   "text": "A receita é descrita como custar cerca de 300 dólares."
+  },
+  {
+   "kind": "fact",
+   "text": "O autor experimentou o Negroni e considerou-o muito bom."
+  }
+ ],
+ "context": "Negroni é um cocktail clássico italiano composto por gin, vermute rosso e Campari. Adam Mosseri é o diretor do Instagram, a rede social da Meta.",
+ "impact": "Pode despertar interesse por cocktails premium e influenciar a partilha de receitas caras nas redes sociais.",
+ "explanation": "",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T19:17:39.778Z"
+}

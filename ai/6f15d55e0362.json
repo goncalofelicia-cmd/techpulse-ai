@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "Investidores de IA afirmam que a tecnologia será mais barata de usar em 2027."
+  },
+  {
+   "kind": "claim",
+   "text": "Fundadores de IA dizem que o custo de construir IA aumentará até 2027."
+  },
+  {
+   "kind": "claim",
+   "text": "Eles preveem consolidação da infraestrutura de IA e redução do poder de preço dos laboratórios de ponta."
+  }
+ ],
+ "context": "Inteligência artificial (IA) são sistemas informáticos capazes de executar tarefas que normalmente exigem inteligência humana, como reconhecimento de padrões e tomada de decisões.",
+ "impact": "Pode levar a uma maior adoção de serviços de IA devido ao custo reduzido, ao mesmo tempo que aumenta os investimentos em pesquisa avançada para compensar os custos de desenvolvimento.",
+ "explanation": "A IA consiste em programas que aprendem a fazer coisas como reconhecer imagens ou responder a perguntas. Segundo a notícia, usar esses programas será mais barato, mas criar novos sistemas será mais caro. Também se espera que as empresas que fornecem a infraestrutura de IA se juntem em menos grupos maiores. Essa mudança pode fazer com que mais empresas utilizem IA, enquanto os laboratórios avançados enfrentem mais pressão nos preços.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T17:57:10.125Z"
+}

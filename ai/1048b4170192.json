@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Ásia-Pacífico está a terminar 2026 com um alto alerta cibernético."
+  },
+  {
+   "kind": "claim",
+   "text": "Um ataque suspeito, possivelmente assistido por IA, teria atingido o sector de pagamentos da China."
+  },
+  {
+   "kind": "fact",
+   "text": "Várias violações de dados expuseram informações pessoais de milhões de utilizadores na região."
+  }
+ ],
+ "context": "Um ataque assistido por IA usa técnicas de inteligência artificial para automatizar ou melhorar a sua eficácia. O sector de pagamentos inclui empresas que processam transações eletrónicas, como cartões e transferências bancárias.",
+ "impact": "Pode levar a um reforço das medidas de segurança cibernética e a um maior investimento em soluções de deteção de ameaças baseadas em IA.",
+ "explanation": "A Ásia-Pacífico terminou o ano com um nível elevado de alerta devido a incidentes de segurança. Um ataque, que se suspeita ter sido ajudado por inteligência artificial, afetou empresas que processam pagamentos na China. Ao mesmo tempo, várias brechas de dados expuseram informações de milhões de pessoas. Estas situações mostram como as ameaças digitais podem afetar tanto serviços financeiros como a privacidade dos utilizadores.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T20:38:27.504Z"
+}

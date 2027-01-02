@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Obras publicadas em 1931 nos EUA entraram no domínio público em 2027."
+  },
+  {
+   "kind": "fact",
+   "text": "Os filmes Drácula, estrelado por Bela Lugosi, e Frankenstein, com Boris Karloff, estão entre as obras libertadas."
+  }
+ ],
+ "context": "Domínio público é o conjunto de obras cujos direitos de autor expiraram, permitindo que qualquer pessoa as use livremente.",
+ "impact": "Pode permitir que criadores reutilizem, adaptem ou distribuam esses filmes sem necessidade de licenças.",
+ "explanation": "O domínio público significa que os direitos de autor expiraram. Em 2027, os filmes Drácula e Frankenstein, feitos em 1931, ficaram livres de restrições nos EUA. Isso permite que qualquer pessoa copie, altere ou partilhe os filmes. Também gravações de 1926 passaram a poder ser usadas por todos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T00:41:08.855Z"
+}

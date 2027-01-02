@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "O artigo afirma que o executivo dos EUA tem usado intensivamente subpoenas especializadas nos últimos dois anos."
+  },
+  {
+   "kind": "claim",
+   "text": "O Congresso agora tem a possibilidade de utilizar as mesmas subpoenas especializadas."
+  }
+ ],
+ "context": "Subpoena é uma ordem judicial que obriga a entrega de documentos ou a comparecer em tribunal; subpoenas especializadas são emitidas por agências governamentais para investigações específicas.",
+ "impact": "Pode intensificar a disputa entre os poderes executivo e legislativo nos EUA e influenciar futuros processos de investigação.",
+ "explanation": "Uma subpoena obriga alguém a entregar provas ou a testemunhar. Nos EUA, há versões especiais usadas por agências para investigar casos concretos. O artigo diz que o governo Trump tem usado muito essas ordens nos últimos dois anos. Agora o Congresso também pode usar essas mesmas ferramentas para as suas investigações.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T14:29:57.140Z"
+}

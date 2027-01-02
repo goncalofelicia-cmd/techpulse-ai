@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "As grandes empresas de tecnologia gastavam bilhões em projetos de remoção de carbono."
+  },
+  {
+   "kind": "claim",
+   "text": "A IA e as políticas de Trump teriam causado uma forte queda nesses gastos."
+  },
+  {
+   "kind": "fact",
+   "text": "O dióxido de carbono tem agora um comprador inesperado, as grandes petrolíferas."
+  }
+ ],
+ "context": "Remoção de carbono refere-se a tecnologias que capturam e armazenam dióxido de carbono da atmosfera para reduzir as emissões climáticas.",
+ "impact": "Pode mudar o foco de investimento da tecnologia para a indústria petrolífera, influenciando como o CO₂ é capturado e utilizado.",
+ "explanation": "Empresas de tecnologia investiam muito em métodos para retirar CO₂ do ar, ajudando a cumprir metas ambientais. Recentemente, a adoção de IA e as políticas de Trump reduziram esses investimentos. Agora, as grandes petrolíferas aparecem como compradores de CO₂. Isto indica uma mudança no apoio financeiro a estas tecnologias.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T13:00:14.820Z"
+}

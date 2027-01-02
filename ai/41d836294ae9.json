@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Apple tem atrasado repetidamente o lançamento da sua IA Siri."
+  },
+  {
+   "kind": "fact",
+   "text": "A OpenAI lançou uma \"super app\" de IA que foi considerada confusa e não cumpriu as expectativas."
+  },
+  {
+   "kind": "fact",
+   "text": "Vários projetos e startups de IA foram encerrados ou falharam em atingir os objetivos previstos."
+  }
+ ],
+ "context": "IA (Inteligência Artificial) são sistemas que imitam capacidades humanas de aprendizagem e decisão. Siri é o assistente virtual da Apple que responde a comandos de voz.",
+ "impact": "Esta lista pode alertar investidores e desenvolvedores sobre os riscos de projetos de IA que não atingem as metas previstas.",
+ "explanation": "Muitos projetos de IA acabam por ser abandonados ou não correspondem ao que se prometeu. O Siri da Apple tem sido adiado várias vezes, o que demonstra dificuldades no desenvolvimento. A OpenAI tentou lançar uma aplicação abrangente, mas o resultado foi confuso e não satisfez as expectativas. O artigo compila esses casos para mostrar que nem todas as iniciativas de IA têm sucesso.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T00:28:07.997Z"
+}

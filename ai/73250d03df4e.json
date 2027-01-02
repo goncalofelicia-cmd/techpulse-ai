@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "OoOpsie é um visualizador que mostra o que as CPUs fazem e permite experimentar com vários tipos de processadores."
+  },
+  {
+   "kind": "claim",
+   "text": "O autor afirma que o projeto é a culminação do seu plano de reforma."
+  },
+  {
+   "kind": "claim",
+   "text": "O site foi escrito com forte assistência de IA, segundo a isenção de responsabilidade."
+  }
+ ],
+ "context": "Um pipeline out-of-order é uma técnica usada por CPUs para executar instruções fora da ordem original, melhorando o desempenho ao aproveitar recursos ociosos.",
+ "impact": "Pode ajudar estudantes e programadores a compreender melhor o comportamento interno das CPUs, facilitando a aprendizagem e a otimização de software.",
+ "explanation": "OoOpsie é uma ferramenta online que mostra, de forma visual, como diferentes processadores executam as instruções. Permite escolher entre vários tipos de CPUs e observar como o pipeline processa as tarefas. O autor criou o projeto antes de se aposentar e usou inteligência artificial para ajudar a escrever o site. Assim, quem está a aprender sobre hardware pode experimentar e ver o que acontece dentro de um processador.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T00:41:08.855Z"
+}

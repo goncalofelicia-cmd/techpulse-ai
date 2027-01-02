@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Foxit confirmou que o seu Foxit Admin Console foi comprometido por um ataque coordenado."
+  },
+  {
+   "kind": "fact",
+   "text": "Os invasores exploraram uma vulnerabilidade de autorização cross-tenant que lhes permitiu aceder a definições de integração e credenciais de clientes."
+  },
+  {
+   "kind": "claim",
+   "text": "A Foxit recomenda que utilizadores do Microsoft Entra revoguem os segredos das aplicações para mitigar riscos."
+  }
+ ],
+ "context": "Foxit Admin Console é a interface de gestão dos produtos da Foxit; Microsoft Entra é a solução de identidade e acesso da Microsoft.",
+ "impact": "A exploração da vulnerabilidade pode levar ao comprometimento de credenciais e integrações, obrigando as organizações a rever segredos de aplicações e a reforçar controlos de acesso.",
+ "explanation": "Um grupo de atacantes conseguiu entrar no painel de controlo da Foxit ao explorar uma falha que permite que contas de diferentes organizações interajam sem a devida autorização. Conseguiram ver configurações e credenciais usadas por alguns clientes. Por isso, a Foxit pede que quem usa o Microsoft Entra elimine os segredos das aplicações, como mudar a senha de uma conta para impedir que alguém a use indevidamente.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T08:11:34.401Z"
+}

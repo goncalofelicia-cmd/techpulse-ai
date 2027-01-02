@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A energia renovável estabeleceu novos recordes globais em 2026"
+  },
+  {
+   "kind": "fact",
+   "text": "O apoio à ação climática cresceu em 2026"
+  }
+ ],
+ "context": "Energia renovável é a eletricidade produzida a partir de fontes naturais como sol, vento, água e biomassa, que se repõem naturalmente",
+ "impact": "Estas tendências podem acelerar a transição para sistemas energéticos de baixo carbono e estimular políticas climáticas",
+ "explanation": "Cobrir as mudanças climáticas num ano envolve analisar avanços e retrocessos. Em 2026, a produção de energia renovável atingiu níveis recorde em todo o mundo. Ao mesmo tempo, mais pessoas e governos mostraram apoio à ação climática. Estes desenvolvimentos indicam um impulso positivo na luta contra as alterações climáticas",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T07:55:59.061Z"
+}

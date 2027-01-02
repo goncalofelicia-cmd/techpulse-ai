@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um intruso não identificado acedeu a um número limitado de sandboxes Vibe em início de novembro."
+  },
+  {
+   "kind": "fact",
+   "text": "A Mistral AI, empresa francesa, informou os clientes afetados por e-mail na semana passada."
+  },
+  {
+   "kind": "fact",
+   "text": "As sandboxes Vibe são ambientes temporários na nuvem que podem armazenar código-fonte de repositórios GitHub ou ficheiros enviados pelos utilizadores."
+  }
+ ],
+ "context": "Mistral AI é uma empresa francesa que desenvolve assistentes de inteligência artificial, como o Vibe. Sandboxes são ambientes de execução isolados na nuvem usados para testar código ou realizar tarefas sem afetar sistemas principais.",
+ "impact": "A exposição de código-fonte e ficheiros pode reduzir a confiança dos utilizadores em assistentes de IA baseados na nuvem e levar a uma maior atenção à segurança desses ambientes.",
+ "explanation": "A Mistral AI oferece um assistente chamado Vibe que funciona em pequenos espaços de trabalho na nuvem, chamados sandboxes. Um intruso conseguiu entrar nalguns desses espaços no início de novembro. Dentro desses ambientes podiam estar guardados o código-fonte de projetos do GitHub ou documentos enviados pelos utilizadores. A empresa avisou os clientes afetados por e-mail.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T13:00:14.820Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O NIST descontinuou os algoritmos P-256 e Ed25519."
+  },
+  {
+   "kind": "fact",
+   "text": "A sua utilização será proibida para novas assinaturas digitais e estabelecimento de chaves a partir de 31 de dezembro de 2027."
+  },
+  {
+   "kind": "fact",
+   "text": "A data de corte foi avançada oito anos em relação ao plano anunciado a 27 de outubro."
+  }
+ ],
+ "context": "NIST (National Institute of Standards and Technology) é a agência americana responsável por definir padrões tecnológicos, incluindo criptográficos. P-256 e Ed25519 são algoritmos amplamente usados para assinaturas digitais e troca de chaves.",
+ "impact": "A medida pode obrigar programadores e empresas a actualizarem os seus sistemas criptográficos, podendo atrasar lançamentos ou requerer auditorias de segurança.",
+ "explanation": "O NIST decidiu que dois algoritmos muito usados para proteger comunicações – P-256 e Ed25519 – já não deverão ser usados em novas assinaturas ou na criação de chaves a partir de 2027. Isto significa que quem desenvolve software terá de substituir esses métodos por alternativas mais recentes. A mudança foi antecipada em oito anos em relação ao plano original, por isso as equipas precisam de agir rapidamente para evitar problemas de compatibilidade.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T07:55:59.061Z"
+}

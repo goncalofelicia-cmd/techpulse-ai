@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Existe uma nova onda de startups de fusão que planeiam construir centrais elétricas comerciais."
+  },
+  {
+   "kind": "claim",
+   "text": "Especialistas afirmam que a IA pode acelerar o desenvolvimento dessas startups."
+  },
+  {
+   "kind": "prediction",
+   "text": "Se a IA cumprir o prometido, poderá reduzir o custo e o tempo de desenvolvimento da fusão comercial."
+  }
+ ],
+ "context": "Fusão nuclear é o processo de combinar núcleos atómicos para libertar energia, semelhante ao que ocorre no interior do Sol. IA (inteligência artificial) refere-se a sistemas informáticos capazes de aprender e tomar decisões a partir de dados.",
+ "impact": "Pode acelerar a chegada de energia de fusão comercial, reduzindo custos e prazos, o que poderia transformar o sector energético.",
+ "explanation": "A fusão nuclear tenta reproduzir a energia do Sol aqui na Terra, mas ainda é cara e demorada. Algumas empresas novas estão a trabalhar para criar centrais que usem essa energia. A inteligência artificial pode analisar dados e otimizar projetos, ajudando-as a avançar mais rápido e a gastar menos. Assim, a combinação de IA e fusão pode aproximar-nos de uma fonte de energia limpa e abundante.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T00:28:07.997Z"
+}

@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "AT&T e Verizon são duas das principais operadoras de rede 5G."
+  },
+  {
+   "kind": "fact",
+   "text": "Os planos e funcionalidades das duas operadoras diferem."
+  }
+ ],
+ "context": "5G é a quinta geração de tecnologia de rede móvel, que oferece velocidades mais altas e menor latência. AT&T e Verizon são empresas americanas que fornecem serviços de telefonia móvel e internet.",
+ "impact": "Esta comparação pode ajudar utilizadores a escolher o plano que melhor se adapta às suas necessidades.",
+ "explanation": "AT&T e Verizon são duas grandes empresas que vendem acesso à internet móvel através da rede 5G. Cada uma oferece diferentes tipos de planos, com variações no preço, na quantidade de dados e em serviços adicionais. O artigo analisa quais são os pontos fortes e fracos de cada plano, para que o utilizador possa decidir qual é o mais adequado.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T02:06:59.691Z"
+}

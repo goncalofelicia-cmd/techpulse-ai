@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Vodafone confirmou um vazamento de dados que afeta menos de 25 000 clientes no Reino Unido"
+  },
+  {
+   "kind": "fact",
+   "text": "O vazamento pode ter exposto informações pessoais, detalhes de contas bancárias e parte dos dados de cartões de pagamento"
+  }
+ ],
+ "context": "Vodafone é uma empresa multinacional de telecomunicações que fornece serviços de telefonia móvel, fixa e internet.",
+ "impact": "O incidente pode levar a riscos de fraude financeira para os clientes afetados e aumentar a pressão regulatória sobre a proteção de dados.",
+ "explanation": "Um vazamento de dados ocorre quando informações guardadas por uma empresa são acedidas por pessoas não autorizadas. A Vodafone revelou que menos de 25 mil clientes no Reino Unido podem ter tido os seus dados pessoais e bancários expostos, incluindo nomes, endereços e partes dos números de cartões de pagamento. Se alguém usar esses dados, pode tentar fazer compras ou transferir dinheiro em nome da vítima.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T20:38:27.504Z"
+}

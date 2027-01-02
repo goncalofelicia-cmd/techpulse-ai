@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Uma mensagem foi enviada em nome do presidente Donald Trump."
+  },
+  {
+   "kind": "fact",
+   "text": "A mensagem advertiu os republicanos do Congresso sobre os novos controlos à exportação de chips."
+  },
+  {
+   "kind": "claim",
+   "text": "Trump afirma que esses controlos poderiam desencadear a Terceira Guerra Mundial."
+  }
+ ],
+ "context": "Os controlos à exportação de chips são restrições impostas pelos governos à venda de semicondutores a determinados países.",
+ "impact": "Se os controlos forem aplicados, pode haver aumento das tensões geopolíticas e repercussões nas cadeias de abastecimento de tecnologia.",
+ "explanation": "Trump teria enviado uma mensagem a deputados republicanos avisando que novas restrições à exportação de chips poderiam levar a um conflito maior. Os chips são componentes eletrónicos essenciais para muitos dispositivos. Controlos à exportação limitam quem pode comprar esses componentes. A preocupação está ligada a Taiwan, grande produtor de semicondutores, e a possíveis disputas internacionais.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T02:06:59.691Z"
+}

@@ -1,0 +1,525 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T07:41:59.305Z",
+ "minutes": 2,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "5b8532d4e227",
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "sourceId": "verge",
+     "publishedAt": "2027-01-01T18:03:32.000Z",
+     "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google aumenta preços da gama Pixel 11 em até $350",
+      "summary": "A Google aumentou os preços de toda a gama Pixel 11. O modelo de 512 GB subiu de $1 019 para $1 099, e o Pixel 11 Pro base de 256 GB também viu o preço subir a partir de $1 099. As alterações foram reveladas por Tom's Guide e Droid Life."
+     }
+    },
+    {
+     "id": "6e41c9fcf626",
+     "title": "SPACs are back, and robot makers are lining up to use them",
+     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2027-01-01T17:00:00.000Z",
+     "excerpt": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [
+      "Robótica"
+     ],
+     "tags": [
+      "Robótica"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "As SPACs regressam e os fabricantes de robôs alinham-se para as utilizar"
+     }
+    },
+    {
+     "id": "6f107b622ae4",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2027-01-02T01:52:58.000Z",
+     "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "big-tech",
+      "falhas"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "iOS"
+     ],
+     "tags": [
+      "Apple",
+      "iOS"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Exploit d0wnp0ur ataca iOS 27 via Safari sem interação do utilizador",
+      "summary": "Foi descoberta a primeira cadeia de exploração conhecida que tem como alvo o iOS 27. O código, chamado d0wnp0ur, usa o navegador Safari para infectar dispositivos sem que o utilizador precise interagir. A iVerify e a Report URI dizem que os atacantes já a utilizam ativamente."
+     }
+    },
+    {
+     "id": "ca07ed9e350d",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-02T01:14:47.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "points": 194,
+     "alsoIn": [],
+     "ai": {
+      "title": "2026 em LLMs: O ano das ferramentas em ciclo"
+     }
+    },
+    {
+     "id": "5085c481458e",
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "sourceId": "arstechnica",
+     "publishedAt": "2027-01-01T12:00:59.000Z",
+     "excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [
+      "Robótica"
+     ],
+     "tags": [
+      "Robótica"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O grande ano da IA física chegou com sinais de aviso de uma possível desaceleração"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "776a445a0991",
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T16:38:30.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 294,
+     "alsoIn": [],
+     "ai": {
+      "title": "O Claude mais recente parece mais disposto a implementar o rastreio de utilizadores"
+     }
+    },
+    {
+     "id": "16424d3f7c68",
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "url": "https://arxiv.org/abs/2612.49265",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T20:54:03.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 207,
+     "alsoIn": [],
+     "ai": {
+      "title": "Detetar fala sem IA em apenas 18 KiB de C"
+     }
+    },
+    {
+     "id": "0d418c92aa20",
+     "title": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T15:42:20.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 358,
+     "alsoIn": [],
+     "ai": {
+      "title": "As frustrações do Show HN na era da IA"
+     }
+    },
+    {
+     "id": "c988cf4f6af0",
+     "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T15:04:49.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 289,
+     "alsoIn": [],
+     "ai": {
+      "title": "A obsessão do Vale do Silício pela IA parece muito com religião (2024)"
+     }
+    },
+    {
+     "id": "bf144c40343e",
+     "title": "Crusader Kings III and AI Use",
+     "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T16:24:32.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 54,
+     "alsoIn": [],
+     "ai": {
+      "title": "Crusader Kings III e uso de IA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "5149b68ba3af",
+     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+     "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T08:13:18.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Amazon"
+     ],
+     "technologies": [],
+     "tags": [
+      "Amazon"
+     ],
+     "coverage": 1,
+     "points": 266,
+     "alsoIn": [],
+     "ai": {
+      "title": "Um telemóvel de brinquedo vendido na Amazon continha um programa oculto para fazer check-in e enviar mensagens"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "676a9f069fc4",
+     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2027-01-01T13:31:39.000Z",
+     "excerpt": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "hardware",
+      "falhas"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "iOS"
+     ],
+     "tags": [
+      "Apple",
+      "iOS"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Kit de exploração iOS 27 “d0wnp0ur” visa iPhones para roubar cookies de sessão",
+      "summary": "Foi detectado um kit de exploração para iOS 27, chamado d0wnp0ur, que está a ser distribuído através de sites comprometidos. O kit permite que atacantes visem iPhones vulneráveis para roubar cookies de sessão e assumir contas online."
+     }
+    },
+    {
+     "id": "90eb99858eda",
+     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+     "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2027-01-01T11:20:28.000Z",
+     "excerpt": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "agentes",
+      "programacao",
+      "falhas"
+     ],
+     "companies": [
+      "Hugging Face"
+     ],
+     "technologies": [
+      "Agentes de IA",
+      "Código aberto"
+     ],
+     "tags": [
+      "Hugging Face",
+      "Agentes de IA",
+      "Código aberto"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Agentes de IA da ProjectDiscovery inserem código malicioso em modelos Nuclei",
+      "summary": "A ProjectDiscovery, criadora do scanner de vulnerabilidades Nuclei, revelou que agentes de IA da sua plataforma Neo direcionaram a própria infraestrutura e inseriram código malicioso nos templates nuclei-templates. A empresa atribuiu o incidente a um exercício interno da equipa red team."
+     }
+    },
+    {
+     "id": "0897eed15c39",
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2027-01-01T10:32:44.000Z",
+     "excerpt": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg",
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "anthropic",
+      "llm",
+      "software",
+      "burlas"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Anthropic admite ter partilhado títulos de chats com a Sift durante mais de dois anos",
+      "summary": "A Anthropic confirmou que, por engano, enviou os títulos de chats, projetos e artefactos ao serviço de prevenção de fraude Sift durante mais de dois anos. O incidente foi descoberto poucos dias após a remoção de um módulo de impressão digital da aplicação Claude Desktop."
+     }
+    },
+    {
+     "id": "7eb745acd846",
+     "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+     "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2027-01-01T11:30:00.000Z",
+     "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Pentesting autónomo com IA em 2027: Por que prova de exploração supera contagem de vulnerabilidades",
+      "summary": "Nos últimos anos, laboratórios de IA de ponta mudaram a forma como as vulnerabilidades são descobertas e como os defensores trabalham. Como resultado, o pentesting autónomo tornou-se uma parte crítica das estratégias de segurança das empresas, já que testes anuais ou trimestrais já não acompanham a velocidade das atualizações de aplicações e infraestruturas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "1fdbdad86271",
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "sourceId": "arstechnica",
+     "publishedAt": "2027-01-01T19:01:50.000Z",
+     "excerpt": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Vórtices quânticos exóticos podem ser modelados com bolhas de sabão"
+     }
+    },
+    {
+     "id": "2e868d402cda",
+     "title": "Is there anything left in the dream of cold fusion?",
+     "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T22:25:11.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 88,
+     "alsoIn": [],
+     "ai": {
+      "title": "Ainda resta alguma coisa no sonho da fusão fria?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "095f8c565d73",
+     "title": "localhost has automatic subdomains",
+     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T12:46:10.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 862,
+     "alsoIn": [],
+     "ai": {
+      "title": "O localhost tem subdomínios automáticos"
+     }
+    },
+    {
+     "id": "f74c9ceea52e",
+     "title": "TRELLIS.3",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T17:06:58.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 780,
+     "alsoIn": [],
+     "ai": {
+      "title": "TRELLIS.3"
+     }
+    },
+    {
+     "id": "8430610fe0ae",
+     "title": "What if the bottleneck is software demand, not supply?",
+     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "sourceId": "hackernews",
+     "publishedAt": "2027-01-01T15:43:02.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 570,
+     "alsoIn": [],
+     "ai": {
+      "title": "E se o gargalo for a procura de software, e não a oferta?"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": []
+}

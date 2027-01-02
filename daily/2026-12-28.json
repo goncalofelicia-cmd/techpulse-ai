@@ -1,0 +1,742 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T13:00:14.820Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "0f1ee0be9447",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "sourceId": "deepmind",
+     "publishedAt": "2026-12-27T14:50:31.000Z",
+     "excerpt": "",
+     "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "llm"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 2,
+     "points": 144,
+     "alsoIn": [
+      {
+       "sourceId": "hackernews",
+       "id": "0f1ee0be9447",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+       "title": "Dedicated Cryptanalysis Safeguards for Gemini"
+      }
+     ],
+     "ai": {
+      "title": "Proteções de criptanálise dedicadas ao Gemini"
+     }
+    },
+    {
+     "id": "7838044629c9",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-27T16:40:59.000Z",
+     "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 3,
+     "alsoIn": [
+      {
+       "sourceId": "techcrunch",
+       "id": "fd570beb6c83",
+       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+       "title": "Vodafone says cyberattack affected ‘limited information about some customers’"
+      },
+      {
+       "sourceId": "securityweek",
+       "id": "ead915a12bc5",
+       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+      }
+     ],
+     "ai": {
+      "title": "Vazamento de dados da Vodafone expõe detalhes bancários de clientes no Reino Unido",
+      "summary": "A Vodafone confirmou um vazamento de dados que afeta menos de 25 000 clientes no Reino Unido. O incidente pode ter revelado informações pessoais, detalhes de contas bancárias e parte dos dados de cartões de pagamento."
+     }
+    },
+    {
+     "id": "b8ecf05da1d9",
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-28T04:34:56.000Z",
+     "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "llm",
+      "programacao",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Microsoft",
+      "Mistral"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft",
+      "Mistral"
+     ],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "securityweek",
+       "id": "f2b7182f3c85",
+       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+      }
+     ],
+     "ai": {
+      "title": "Intruso acede a sandboxes Vibe da Mistral AI, expondo código e segredos de clientes",
+      "summary": "Um intruso não identificado acedeu a algumas sandboxes Vibe da Mistral AI no início de novembro. A empresa francesa avisou os clientes afetados por e-mail na semana passada. As sandboxes são ambientes temporários na nuvem onde o assistente Vibe executa tarefas de código e de escritório, podendo conter código-fonte de repositórios GitHub ou ficheiros carregados pelos utilizadores."
+     }
+    },
+    {
+     "id": "3dfda18894a1",
+     "title": "The Pixel Tag is almost the best Android tracker around",
+     "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "excerpt": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Google",
+      "Apple"
+     ],
+     "technologies": [
+      "Android"
+     ],
+     "tags": [
+      "Google",
+      "Apple",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Pixel Tag chega como novo rastreador Android, quase o melhor disponível",
+      "summary": "A Google lançou a sua rede de rastreamento Find Hub em abril de 2024, três anos depois da AirTag da Apple e mais de dez anos após o Tile. Cerca de dois anos e meio depois, a empresa apresentou o hardware Pixel Tag, o seu próprio rastreador Android."
+     }
+    },
+    {
+     "id": "24fdd34f544a",
+     "title": "The year AI broke our faith in the written world",
+     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T12:30:00.000Z",
+     "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O ano em que a IA minou a confiança no mundo escrito",
+      "summary": "A inteligência artificial está a ser usada para escrever textos em muitos contextos, desde fanfiction a artigos de opinião em grandes jornais. Editoras estão a retirar livros cujos autores foram acusados de recorrer a IA, e prémios literários foram concedidos a obras que podem ter sido geradas ou ajudadas por grandes modelos de linguagem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "5837efec41d7",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T02:32:15.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 1764,
+     "alsoIn": [],
+     "ai": {
+      "title": "Engenheiro da Anthropic confirma ter inserido um trojan no Claude Desktop"
+     }
+    },
+    {
+     "id": "ef23ce7c6b88",
+     "title": "The AI race to where?",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "A corrida da IA: para onde",
+      "summary": "A discussão sobre a corrida da IA indica que, apesar dos grandes investimentos, muitos sentem que o progresso ainda é demasiado lento. O termo “corrida da IA” tem sido usado como justificativa para gastar muito em poder de cálculo, aceitar resultados de baixa qualidade, afrouxar normas de segurança e acelerar o desenvolvimento."
+     }
+    },
+    {
+     "id": "ee7dbe586347",
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-27T19:32:22.000Z",
+     "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "llm",
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google afirma que está a acrescentar limites para impedir que o Gemini enfraqueça a criptografia"
+     }
+    },
+    {
+     "id": "0ae65f0bbfbd",
+     "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+     "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-28T08:24:00.000Z",
+     "excerpt": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+     "image": "https://image.theregister.com/?imageId=5316962&width=800",
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Forense de IA tenta desvendar o interior dos LLMs",
+      "summary": "Investigadores estão a desenvolver técnicas para rastrear o funcionamento interno de grandes modelos de linguagem (LLMs). O campo, atualmente chamado de interpretabilidade mecânica, procura compreender como as decisões são geradas pelos modelos."
+     }
+    },
+    {
+     "id": "2439b5d51133",
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T13:29:24.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "nvidia-hardware",
+      "hardware"
+     ],
+     "companies": [
+      "Nvidia"
+     ],
+     "technologies": [],
+     "tags": [
+      "Nvidia"
+     ],
+     "coverage": 1,
+     "points": 416,
+     "alsoIn": [],
+     "ai": {
+      "title": "Os chips de IA da Nvidia utilizam entre 6 % e 9 % da capacidade mundial de EUV, acima de 1 % em 2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "4381a287b5d7",
+     "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+     "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-27T14:28:00.000Z",
+     "excerpt": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+     "image": "https://image.theregister.com/?imageId=254867&width=800",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Microsoft",
+      "Windows"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Ex-testador da Microsoft recorda as falhas que mantiveram a impressão do Windows em espera"
+     }
+    },
+    {
+     "id": "a329a3fbcd5b",
+     "title": "Carbon Removal’s New Hero? Big Oil",
+     "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-28T11:00:00.000Z",
+     "excerpt": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+     "image": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Novo herói da remoção de carbono? Grandes petrolíferas",
+      "summary": "As grandes empresas de tecnologia costumavam gastar bilhões na remoção de carbono para cumprir metas climáticas. Segundo o texto, a inteligência artificial e as políticas de Trump reduziram drasticamente esses investimentos, e agora o dióxido de carbono tem um novo comprador inesperado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "c54af46e7709",
+     "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+     "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+     "sourceId": "securityweek",
+     "publishedAt": "2026-12-28T07:50:08.000Z",
+     "excerpt": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "big-tech",
+      "hardware",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [
+      "Realidade virtual"
+     ],
+     "tags": [
+      "Meta",
+      "Realidade virtual"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Tribunal holandês proíbe a venda dos Meta Glasses nos Países Baixos por preocupações de privacidade"
+     }
+    },
+    {
+     "id": "4668cf3b6457",
+     "title": "Rogers warns of data breach impacting internet and TV customers",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-27T15:37:46.000Z",
+     "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "securityweek",
+       "id": "176a4b0bf5a2",
+       "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026"
+      }
+     ],
+     "ai": {
+      "title": "Rogers avisa de violação de dados que afeta clientes de internet e TV",
+      "summary": "A Rogers Communications, gigante canadiano das telecomunicações, avisou os seus clientes de uma violação de dados depois de atacantes terem acedido a um sistema interno que continha informações dos utilizadores. A empresa está a alertar os clientes sobre o incidente."
+     }
+    },
+    {
+     "id": "ebbd21dbb85f",
+     "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+     "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-28T05:46:55.000Z",
+     "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "programacao",
+      "falhas"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Falha crítica no Cacti permite a atacantes criar contas de administrador sem iniciar sessão em algumas configurações do Nginx"
+     }
+    },
+    {
+     "id": "1048b4170192",
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-27T17:00:00.000Z",
+     "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Ásia-Pacífico termina 2026 em alta alerta cibernético",
+      "summary": "A região da Ásia-Pacífico termina 2026 com um elevado nível de alerta cibernético. Um ataque suspeito, possivelmente assistido por IA, atingiu o sector de pagamentos da China. Uma série de violações de dados colocou em risco a informação pessoal de milhões de pessoas na região."
+     }
+    },
+    {
+     "id": "fbba19c6832d",
+     "title": "University of Arizona Systems Down After Cybersecurity Incident",
+     "url": "https://it.arizona.edu/incident",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T03:45:35.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 133,
+     "alsoIn": [],
+     "ai": {
+      "title": "Sistemas da Universidade do Arizona fora de serviço após incidente de cibersegurança"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "9622b49c6e40",
+     "title": "M4 Max on Linux: up to 2.8× the battery life",
+     "url": "https://axxzywastaken.github.io/aurora-feed/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T00:56:44.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Linux"
+     ],
+     "coverage": 1,
+     "points": 587,
+     "alsoIn": [],
+     "ai": {
+      "title": "M4 Max no Linux: até 2,8× a duração da bateria"
+     }
+    },
+    {
+     "id": "15b8576198c4",
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "url": "https://tinyapps.org/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T13:45:12.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Windows"
+     ],
+     "coverage": 1,
+     "points": 399,
+     "alsoIn": [],
+     "ai": {
+      "title": "Tinyapps.org: catálogo de software com menos de 1,44 MB para Windows e Mac"
+     }
+    },
+    {
+     "id": "2d05c0423e5c",
+     "title": "Windows 3.1 source code leaked",
+     "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T16:58:30.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Windows"
+     ],
+     "coverage": 1,
+     "points": 67,
+     "alsoIn": [],
+     "ai": {
+      "title": "Código-fonte do Windows 3.1 vazado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "b27a235ff8a6",
+     "title": "What’s next in space for 2027",
+     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+     "sourceId": "mittr",
+     "publishedAt": "2026-12-28T10:00:00.000Z",
+     "excerpt": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O que vem a seguir no espaço em 2027"
+     }
+    },
+    {
+     "id": "04d60ef07a54",
+     "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T11:09:37.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 59,
+     "alsoIn": [],
+     "ai": {
+      "title": "Cientistas descobriram os nutrientes em falta que as abelhas precisam, aumentando as colónias até 15 vezes"
+     }
+    },
+    {
+     "id": "0047e2b1f909",
+     "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-27T15:00:00.000Z",
+     "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "startups",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Os 38 principais startups de biotecnologia, farmacêutica, saúde e bem-estar do Disrupt Startup Battlefield",
+      "summary": "A TechCrunch divulgou a lista das 38 startups selecionadas nos setores de biotecnologia, farmacêutica, saúde e bem-estar para o concurso Disrupt Startup Battlefield, parte da lista Startup Battlefield 200. O concurso atrai milhares de candidaturas anualmente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "4d1fe06858b5",
+     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T15:02:38.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 1536,
+     "alsoIn": [],
+     "ai": {
+      "title": "Elevar a escada, travar o futuro"
+     }
+    },
+    {
+     "id": "d026d5f2b16f",
+     "title": "I'm Exhausted",
+     "url": "https://news.ycombinator.com/item?id=51083345",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T07:38:47.000Z",
+     "excerpt": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this…",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 1022,
+     "alsoIn": [],
+     "ai": {
+      "title": "Estou exausto"
+     }
+    },
+    {
+     "id": "53084d857203",
+     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "url": "http://chunkofcoal.com/posts/gpu-json/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-27T16:51:00.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "hardware"
+     ],
+     "companies": [],
+     "technologies": [
+      "GPU"
+     ],
+     "tags": [
+      "GPU"
+     ],
+     "coverage": 1,
+     "points": 600,
+     "alsoIn": [],
+     "ai": {
+      "title": "JSON Huang: um algoritmo para analisar JSON em GPUs"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "tecnologia",
+   "name": "Windows",
+   "today": 3,
+   "usual": 1.5
+  }
+ ]
+}

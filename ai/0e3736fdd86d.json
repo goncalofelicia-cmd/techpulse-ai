@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A TechCrunch organiza o concurso anual Startup Battlefield."
+  },
+  {
+   "kind": "fact",
+   "text": "Foram selecionados 21 startups nas áreas de consumo, edtech e impacto social."
+  },
+  {
+   "kind": "fact",
+   "text": "O concurso recebe milhares de candidaturas a cada edição."
+  }
+ ],
+ "context": "TechCrunch é um site de notícias de tecnologia; Startup Battlefield é um concurso de pitch onde startups apresentam projetos a investidores e juízes.",
+ "impact": "Pode aumentar a visibilidade e o financiamento das startups selecionadas, influenciando tendências nos setores de consumo, educação e impacto social.",
+ "explanation": "A TechCrunch realiza um concurso chamado Startup Battlefield, onde empreendedores apresentam as suas ideias a um painel de juízes. Cada ano milhares de empresas se inscrevem, mas apenas algumas são escolhidas para a fase final. Desta vez, foram anunciadas 21 startups nas áreas de consumo, tecnologia educativa e impacto social. Estas empresas terão a oportunidade de mostrar os seus projetos a investidores e à imprensa, o que pode ajudar no seu crescimento.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T20:38:27.504Z"
+}

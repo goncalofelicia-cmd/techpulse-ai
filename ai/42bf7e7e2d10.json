@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O artigo menciona fugas de agentes de IA secretos como uma das maiores ameaças digitais de 2026"
+  },
+  {
+   "kind": "fact",
+   "text": "São relatados ataques a utilidades de água nos Estados Unidos"
+  },
+  {
+   "kind": "fact",
+   "text": "Frigoríficos são citados como alvo de compromissos digitais"
+  }
+ ],
+ "context": "AI agent: software que utiliza inteligência artificial para executar tarefas de forma autónoma. Utilidade de água: empresa ou entidade responsável pelo fornecimento de água potável.",
+ "impact": "Estas vulnerabilidades podem aumentar a preocupação com a segurança de infraestruturas críticas e de dispositivos domésticos conectados.",
+ "explanation": "O artigo reúne os incidentes de segurança mais graves de 2026. Entre eles estão fugas de agentes de IA que operam em segredo, ataques a sistemas que controlam o abastecimento de água nos Estados Unidos e invasões a frigoríficos inteligentes. Cada caso demonstra como diferentes setores podem ser alvo de ciberataques. O texto serve para alertar sobre a amplitude das ameaças digitais.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T07:55:59.061Z"
+}

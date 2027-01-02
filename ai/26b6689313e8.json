@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Apple Watch Series 12 de 42 mm com GPS está a ser vendido por 299 $."
+  },
+  {
+   "kind": "fact",
+   "text": "O preço de 299 $ corresponde a uma redução de 100 $ face ao preço normal."
+  },
+  {
+   "kind": "fact",
+   "text": "Amazon, Best Buy e Target são os retalhistas que oferecem esta oferta."
+  }
+ ],
+ "context": "Apple Watch é um relógio inteligente da Apple que permite receber notificações, monitorizar a atividade física e usar aplicações directamente no pulso.",
+ "impact": "Pode incentivar mais consumidores a adquirir um smartwatch da Apple antes do lançamento de novos modelos, afetando a procura por dispositivos semelhantes.",
+ "explanation": "O Apple Watch Series 12 é um relógio inteligente com ecrã de 42 mm e funcionalidade GPS. Atualmente está a ser vendido por 299 $, o que significa que o seu preço está 100 $ mais barato que o habitual. Esta oferta pode ser encontrada nas lojas online da Amazon, Best Buy e Target. O desconto torna o dispositivo mais acessível para quem pretende um smartwatch da Apple.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T23:20:46.939Z"
+}

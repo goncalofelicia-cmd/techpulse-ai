@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Springer Nature desligou alguns sistemas e plataformas digitais enquanto investiga o ciberataque."
+  },
+  {
+   "kind": "fact",
+   "text": "O ciberataque foi detectado na véspera de Natal."
+  }
+ ],
+ "context": "Springer Nature é uma das maiores editoras de publicações académicas a nível mundial.",
+ "impact": "Pode causar interrupções no acesso a artigos científicos e incentivar reforços de segurança nas plataformas de publicação.",
+ "explanation": "Um ciberataque é quando alguém tenta aceder ou danificar sistemas informáticos sem autorização. A Springer Nature percebeu a atividade suspeita na noite de Natal e, por precaução, desligou alguns dos seus serviços online. Isto impede que os atacantes explorem possíveis vulnerabilidades enquanto a equipa de segurança investiga o que aconteceu. Enquanto isso, utilizadores podem ter dificuldades temporárias para aceder a artigos ou ferramentas da editora.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T08:18:29.290Z"
+}

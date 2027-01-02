@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Anthropic enviou títulos de chats, projetos e artefactos ao Sift durante mais de dois anos."
+  },
+  {
+   "kind": "fact",
+   "text": "A partilha de dados ocorreu depois de a empresa remover um módulo de impressão digital da aplicação Claude Desktop."
+  },
+  {
+   "kind": "claim",
+   "text": "A Anthropic afirma que a transmissão dos títulos foi não intencional."
+  },
+  {
+   "kind": "fact",
+   "text": "Sift é uma plataforma utilizada para detetar contas falsas e fraudes."
+  }
+ ],
+ "context": "Anthropic é uma empresa de inteligência artificial que desenvolve o assistente conversacional Claude. Sift é uma plataforma de deteção de fraude que ajuda a identificar contas falsas e atividades suspeitas.",
+ "impact": "Pode gerar preocupações sobre a privacidade dos utilizadores e levar a maior escrutínio regulatório sobre a partilha de dados por parte de empresas de IA.",
+ "explanation": "A Anthropic descobriu que, sem querer, enviou os nomes dos chats, projetos e ficheiros criados pelos utilizadores a uma empresa chamada Sift, que ajuda a detectar fraudes. Esta partilha aconteceu durante mais de dois anos e foi notada depois de removerem um componente que identificava utilizadores. A empresa disse que o envio dos títulos foi acidental. Sift usa esses dados para melhorar a sua capacidade de identificar contas falsas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T18:10:40.198Z"
+}

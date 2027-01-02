@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um atacante entrou no serviço cloud Citrix Endpoint Management e copiou dados de clientes na quinta-feira passada."
+  },
+  {
+   "kind": "claim",
+   "text": "A Citrix aconselha todas as organizações a rodarem (alterarem) todas as credenciais configuradas no serviço."
+  },
+  {
+   "kind": "claim",
+   "text": "O roubo afetou alguns clientes, mas a recomendação aplica-se a todos."
+  }
+ ],
+ "context": "Citrix Endpoint Management é um serviço na nuvem que permite às empresas gerir dispositivos dos seus colaboradores, como telemóveis e computadores.",
+ "impact": "Pode levar as organizações a reverem a segurança das credenciais armazenadas no serviço e a implementarem processos de rotação mais frequentes.",
+ "explanation": "A Citrix revelou que um hacker conseguiu entrar no seu serviço de gestão de dispositivos na nuvem e copiar informações de alguns clientes. O serviço guarda segredos como palavras-passe e chaves de acesso. Por isso, a empresa pede a todas as empresas que utilizam o serviço que mudem todas as credenciais que lá estão guardadas. Mesmo as organizações que ainda não foram contactadas devem fazer a mudança para evitar novos riscos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T08:18:29.290Z"
+}

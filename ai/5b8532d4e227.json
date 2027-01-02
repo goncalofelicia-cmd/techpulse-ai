@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Google aumentou os preços da linha Pixel 11."
+  },
+  {
+   "kind": "fact",
+   "text": "O modelo Pixel 11 de 512 GB passou de $1 019 para $1 099."
+  },
+  {
+   "kind": "fact",
+   "text": "O preço do Pixel 11 Pro base de 256 GB subiu a partir de $1 099."
+  },
+  {
+   "kind": "claim",
+   "text": "Tom's Guide e Droid Life reportaram o aumento de preços."
+  }
+ ],
+ "context": "Pixel é a marca de telemóveis desenvolvida pela Google, conhecida pelos sistemas operativos Android integrados.",
+ "impact": "O aumento pode fazer os utilizadores reconsiderar a compra ou procurar alternativas mais económicas.",
+ "explanation": "A Google decidiu mudar o valor de venda dos seus telemóveis Pixel 11. O modelo com 512 GB ficou mais caro, passando de pouco mais de mil dólares para quase mil e cem dólares. Também o modelo básico do Pixel 11 Pro com 256 GB viu o preço subir a partir de $1 099. Estas alterações foram apontadas por sites de tecnologia. Assim, quem pretendia comprar um desses dispositivos terá de pagar mais do que esperava.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T18:10:40.198Z"
+}

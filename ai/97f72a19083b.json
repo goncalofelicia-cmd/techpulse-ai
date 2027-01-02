@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um servidor nginx aceitou um segundo pedido depois de rejeitar o certificado do cliente, ao mudar as autoridades de certificação de confiança."
+  },
+  {
+   "kind": "claim",
+   "text": "O pesquisador Abhinav Agarwal afirma ter encontrado três formas de contornar a autenticação por certificado cliente na biblioteca wolfSSL."
+  },
+  {
+   "kind": "fact",
+   "text": "wolfSSL é uma biblioteca TLS utilizada por servidores e dispositivos incorporados."
+  }
+ ],
+ "context": "TLS (Transport Layer Security) é um protocolo que protege a comunicação na internet. A autenticação por certificado cliente usa certificados digitais para verificar a identidade do utilizador. wolfSSL é uma implementação leve de TLS usada em servidores e dispositivos embarcados.",
+ "impact": "A descoberta pode levar a revisões de segurança em implementações TLS e a actualizações de bibliotecas como a wolfSSL.",
+ "explanation": "Um servidor nginx recebeu um certificado de cliente que considerou inválido e recusou o acesso. Na tentativa seguinte, o servidor mudou a lista de autoridades de certificação de confiança e aceitou o mesmo cliente. O investigador Abhinav Agarwal encontrou três maneiras de explorar essa situação para contornar a verificação de certificados. Estas técnicas foram divulgadas e corrigidas na biblioteca wolfSSL, que é usada para proteger comunicações em muitos dispositivos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T07:08:31.725Z"
+}

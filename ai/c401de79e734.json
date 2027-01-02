@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O NSA avisou que os algoritmos ECC, DSA e Diffie-Hellman podem estar vulneráveis."
+  },
+  {
+   "kind": "claim",
+   "text": "O governo dos EUA afirma que descobertas matemáticas de laboratórios de IA são a causa potencial da vulnerabilidade."
+  },
+  {
+   "kind": "fact",
+   "text": "Esses algoritmos são usados para proteger tráfego web, software e logins remotos."
+  }
+ ],
+ "context": "ECC, DSA e Diffie-Hellman são algoritmos de criptografia de chave pública que asseguram a confidencialidade e a autenticação nas comunicações digitais.",
+ "impact": "Se as vulnerabilidades forem exploradas, pode comprometer a segurança de comunicações online e levar à necessidade de substituir ou atualizar esses algoritmos.",
+ "explanation": "A criptografia de chave pública usa pares de chaves para encriptar e desencriptar dados. Algoritmos como ECC, DSA e Diffie-Hellman protegem coisas como visitas a sites e acessos a sistemas. Laboratórios de IA encontraram novas técnicas matemáticas que podem quebrar essas protecções. O NSA avisou que isso pode tornar esses algoritmos inseguros.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T08:11:34.401Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A IA está presente em fanfiction, páginas de opinião, revistas literárias e outras publicações."
+  },
+  {
+   "kind": "fact",
+   "text": "Editoras estão a retirar livros cujos autores foram acusados de usar IA."
+  },
+  {
+   "kind": "fact",
+   "text": "Prémios literários foram atribuídos a histórias que podem ter sido geradas ou assistidas por grandes modelos de linguagem."
+  }
+ ],
+ "context": "Grandes modelos de linguagem são sistemas de IA treinados com enormes quantidades de texto para gerar ou completar texto de forma autónoma.",
+ "impact": "Pode reduzir a confiança dos leitores no conteúdo escrito e levar a novas políticas editoriais nas publicações.",
+ "explanation": "Um programa de computador pode escrever histórias como se fosse um autor. Hoje essa tecnologia está a ser usada em sites de fanfiction, jornais e revistas. Quando se descobre que um livro foi escrito com a ajuda desse programa, as editoras podem retirar o livro das lojas. Também há prémios que foram dados a textos possivelmente criados por essa IA, o que levanta dúvidas sobre a autoria.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T13:00:14.820Z"
+}

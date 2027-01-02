@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Big Dill é um jogo de pickleball em 3D que corre totalmente no navegador"
+  },
+  {
+   "kind": "fact",
+   "text": "A infraestrutura multijogador utiliza Cloudflare Workers e Durable Objects"
+  },
+  {
+   "kind": "claim",
+   "text": "O desenvolvedor diz que mudar para Cloudflare Workers/Durable Objects simplificou o desenvolvimento"
+  }
+ ],
+ "context": "Pickleball é um desporto de raquetes que combina elementos de ténis, badminton e pingue-pong. Cloudflare Workers são funções serverless que correm na rede da Cloudflare; Durable Objects permitem armazenar estado persistente para aplicações em tempo real.",
+ "impact": "Pode incentivar mais desenvolvedores a criar jogos 3D complexos que correm no navegador, usando infraestruturas serverless para multiplayer.",
+ "explanation": "Big Dill é um jogo que permite jogar pickleball, um desporto de raquetes, em 3D directamente no navegador, sem precisar de instalar nada. O jogo funciona em modo multijogador, ligando os utilizadores através da internet. O criador usou Cloudflare Workers e Durable Objects, que são serviços que executam código e guardam dados na nuvem, para gerir as partidas. Segundo o autor, estas tecnologias tornaram o processo de desenvolvimento mais simples.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T00:41:08.855Z"
+}

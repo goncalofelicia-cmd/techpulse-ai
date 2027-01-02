@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Hackers ligados à Coreia do Norte comprometeram os computadores de pelo menos cinco funcionários da Binance."
+  },
+  {
+   "kind": "claim",
+   "text": "Especialistas afirmam que os ataques foram impulsionados por IA e técnicas de engenharia social."
+  },
+  {
+   "kind": "fact",
+   "text": "O incidente precedeu um roubo de aproximadamente 6,3 mil milhões de dólares que fez a Binance suspender levantamentos durante vários dias no outono."
+  }
+ ],
+ "context": "Binance é uma das maiores plataformas de troca de criptomoedas a nível mundial.",
+ "impact": "Pode aumentar a preocupação das plataformas de criptomoedas com a segurança dos dispositivos dos seus colaboradores e incentivar a adoção de medidas de proteção contra IA e engenharia social.",
+ "explanation": "A Binance permite comprar e vender moedas digitais. Hackers norte-coreanos conseguiram aceder aos computadores de alguns trabalhadores da empresa, usando programas de inteligência artificial para automatizar o ataque e enganando as vítimas com técnicas de engenharia social, como mensagens falsas. Depois, conseguiram roubar cerca de 6,3 mil milhões de dólares, o que obrigou a Binance a parar temporariamente os levantamentos. Este tipo de ataque mostra como a combinação de tecnologia avançada e manipulação humana pode comprometer a segurança de serviços financeiros online.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T22:46:22.415Z"
+}

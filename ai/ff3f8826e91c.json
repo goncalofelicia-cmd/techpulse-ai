@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A EPA estabeleceu inicialmente um prazo até 31 de dezembro para encerrar o arquivo web pesquisável."
+  },
+  {
+   "kind": "fact",
+   "text": "A agência anunciou que vai manter o repositório de dezenas de milhares de registos históricos ativo por enquanto."
+  },
+  {
+   "kind": "claim",
+   "text": "Grupos de saúde e ambientais afirmam que dependem do arquivo para pesquisas e defesa."
+  },
+  {
+   "kind": "fact",
+   "text": "Cientistas e defensores utilizam o arquivo para aceder a informações sobre saúde e meio ambiente."
+  }
+ ],
+ "context": "A EPA (Environmental Protection Agency) é a agência federal dos Estados Unidos responsável pela proteção do meio ambiente e da saúde pública.",
+ "impact": "Manter o arquivo pode permitir que investigadores e grupos de defesa continuem a aceder a dados históricos, influenciando pesquisas e políticas ambientais.",
+ "explanation": "Um arquivo online é um conjunto de documentos digitais que pode ser pesquisado na internet. A EPA guardava registos sobre questões ambientais e de saúde. Quando decidiu fechar o arquivo, grupos que estudam o ambiente protestaram. Agora a agência decidiu mantê-lo aberto, permitindo que ainda se consultem esses documentos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T00:27:24.548Z"
+}

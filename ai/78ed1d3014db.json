@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Steve Jurvetson e Maryanna Saenko geraram lucros significativos para os investidores da Future Ventures, em grande parte devido à SpaceX."
+  },
+  {
+   "kind": "fact",
+   "text": "Os fundadores decidiram manter o novo fundo de investimento pequeno, apesar do aumento de interesse."
+  },
+  {
+   "kind": "fact",
+   "text": "O fundo será aplicado em projetos de alto risco, incluindo chips feitos com átomos e uma vacina universal contra a gripe."
+  }
+ ],
+ "context": "SpaceX é a empresa americana de exploração espacial fundada por Elon Musk. Future Ventures é um fundo de capital de risco criado por Jurvetson e Saenko para investir em tecnologias emergentes.",
+ "impact": "Pode estimular mais capital para tecnologias avançadas, como semicondutores de próxima geração e vacinas de amplo espectro, acelerando a pesquisa e o desenvolvimento nesses setores.",
+ "explanation": "Steve Jurvetson e Maryanna Saenko administram o fundo Future Ventures. Graças ao sucesso da SpaceX, os investidores desse fundo ganharam muito dinheiro. Agora, embora muitas pessoas queiram entrar, eles preferem manter o fundo pequeno e apostar em projetos arriscados, como novos tipos de chips e uma vacina que proteja contra todas as variantes da gripe.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T07:52:51.609Z"
+}

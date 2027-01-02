@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O RPG Stealer é um malware para macOS que se disfarça de atualizador do Google Chrome."
+  },
+  {
+   "kind": "claim",
+   "text": "A Jamf Threat Labs afirma que o malware pode roubar palavras-passe do navegador, dados de carteiras de criptomoedas e credenciais de ferramentas de IA como Claude Code e Codex."
+  },
+  {
+   "kind": "fact",
+   "text": "O malware recolhe uma ampla gama de dados dos Macs comprometidos."
+  }
+ ],
+ "context": "macOS é o sistema operativo da Apple para computadores Mac. Malware é um software malicioso que executa ações não autorizadas.",
+ "impact": "Pode comprometer a segurança de utilizadores de Mac, expondo credenciais e fundos de criptomoedas, e reduzir a confiança em atualizações de software.",
+ "explanation": "Um stealer é um tipo de malware que procura informações confidenciais. O RPG Stealer finge ser uma atualização legítima do Google Chrome para ser instalado sem ser notado. Uma vez no computador, procura palavras-passe guardadas no navegador, informações de carteiras de criptomoedas e credenciais de ferramentas de IA. Assim, os atacantes podem aceder a contas e fundos dos utilizadores.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T17:39:45.282Z"
+}

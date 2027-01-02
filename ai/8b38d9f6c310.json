@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A CISA confirmou que a vulnerabilidade CVE-2026-160777 está a ser explorada ativamente."
+  },
+  {
+   "kind": "fact",
+   "text": "A vulnerabilidade, denominada Halo2Shell, tem pontuação CVSS v4 de 9.3."
+  },
+  {
+   "kind": "fact",
+   "text": "A agência exigiu que todas as agências federais apliquem a correção até 3 de janeiro de 2027."
+  },
+  {
+   "kind": "fact",
+   "text": "A CISA adicionou a falha ao catálogo Known Exploited Vulnerabilities (KEV)."
+  }
+ ],
+ "context": "CISA (Cybersecurity and Infrastructure Security Agency) é a agência dos EUA responsável por proteger a infraestrutura crítica contra ameaças digitais. HaloPSA é uma plataforma de gestão de serviços de TI usada por empresas.",
+ "impact": "A exigência pode levar a uma atualização rápida dos sistemas nas agências federais, reduzindo o risco de compromissos de dados.",
+ "explanation": "Uma falha de segurança é como uma porta aberta que permite a intrusão. Nesta situação, a falha foi já corrigida, mas ainda está a ser usada por atacantes. A CISA, que vigila a segurança cibernética nos EUA, listou a vulnerabilidade como já explorada e obrigou as agências governamentais a instalar a correção até 3 de janeiro de 2027.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T00:41:08.855Z"
+}

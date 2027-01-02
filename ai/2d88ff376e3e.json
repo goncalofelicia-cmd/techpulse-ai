@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Zapier confirmou um incidente de segurança que envolveu registos de clientes e dados de configuração."
+  },
+  {
+   "kind": "fact",
+   "text": "Um terceiro não autorizado usou a conta de um colaborador da Zapier para aceder ao Looker e consultar informações entre 30 de março e 27 de julho de 2026."
+  },
+  {
+   "kind": "claim",
+   "text": "A Zapier afirma que a violação pode ter comprometido chaves API e tokens de acesso."
+  }
+ ],
+ "context": "Zapier é uma plataforma que permite automatizar fluxos de trabalho entre diferentes aplicações. Looker é uma ferramenta de análise de dados utilizada para gerar relatórios e visualizações.",
+ "impact": "A situação pode levar utilizadores a revogar e substituir chaves API e tokens, reforçando práticas de segurança nas integrações.",
+ "explanation": "Um atacante conseguiu entrar na conta de um funcionário da Zapier e, usando a ferramenta de análise Looker, viu informações de clientes e como as automações estavam configuradas. O acesso ocorreu durante vários meses, entre março e julho de 2026. A empresa avisou que as chaves de acesso podem ter sido expostas, pelo que os utilizadores devem mudar essas credenciais para evitar abusos futuros.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T08:11:34.401Z"
+}

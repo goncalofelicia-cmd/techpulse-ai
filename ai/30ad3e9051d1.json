@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Claude Desktop enviou os títulos dos chats em texto simples para o rastreador Sift."
+  },
+  {
+   "kind": "fact",
+   "text": "A transmissão ocorreu através de um subdomínio oculto."
+  }
+ ],
+ "context": "Claude Desktop é um assistente de IA desenvolvido pela Anthropic. Sift é uma empresa que fornece serviços de rastreamento e prevenção de fraude online.",
+ "impact": "Pode gerar preocupações sobre a privacidade dos utilizadores e levar a auditorias de segurança em produtos de IA.",
+ "explanation": "O Claude Desktop permite conversar com uma inteligência artificial. Segundo o tweet, o programa enviou os títulos das conversas, sem encriptação, a uma empresa externa chamada Sift. Essa transmissão foi feita por um endereço da web que não era visível ao utilizador. Assim, informações que deveriam permanecer privadas podem ser recolhidas por terceiros.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T00:28:07.997Z"
+}

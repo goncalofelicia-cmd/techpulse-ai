@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A operação assistida por IA abusou da API anónima de criação de tickets do HaloPSA em 3 de dezembro de 2026."
+  },
+  {
+   "kind": "claim",
+   "text": "Investigadores afirmam que o agente de IA Numa foi usado por um operador de língua russa para invadir websites."
+  },
+  {
+   "kind": "fact",
+   "text": "O abuso ocorreu 24 dias antes da divulgação pública da vulnerabilidade Halo2Shell."
+  }
+ ],
+ "context": "HaloPSA é um software de gestão de serviços profissionais que inclui um API para criação de tickets. Halo2Shell é uma vulnerabilidade que permite execução de código remoto em sistemas que utilizam HaloPSA.",
+ "impact": "Pode aumentar a preocupação com a segurança de APIs públicas e incentivar a monitorização de usos anónimos, bem como a vigilância sobre o uso de IA por atacantes.",
+ "explanation": "Alguns atacantes usaram uma ferramenta de inteligência artificial chamada Numa para explorar uma funcionalidade que permite criar tickets sem autenticação no HaloPSA. Essa exploração aconteceu em 3 de dezembro de 2026, antes de a falha conhecida como Halo2Shell ser revelada ao público. Os investigadores acreditam que o utilizador que controlava a IA falava russo. O incidente mostra como a IA pode ser usada para automatizar passos iniciais de um ataque, tornando-se mais difícil de detectar.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T07:55:59.061Z"
+}

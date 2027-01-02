@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Nicholas Card iniciou a primeira de 84 sessões de treino com Casey Harrell em 2023."
+  },
+  {
+   "kind": "fact",
+   "text": "Cirurgiões implantaram quatro microeletrodos no córtex motor da fala de Harrell."
+  },
+  {
+   "kind": "claim",
+   "text": "O artigo sugere que \"Neural implant trainer\" será um título de emprego do futuro."
+  },
+  {
+   "kind": "prediction",
+   "text": "Podem surgir profissionais dedicados a treinar utilizadores de implantes neurais à medida que a tecnologia se expande."
+  }
+ ],
+ "context": "ALS é uma doença neurodegenerativa que afeta os neurónios motores, provocando perda de controlo muscular. Microeletrodos são pequenos dispositivos com múltiplos eletrodos que podem registar ou estimular a atividade cerebral.",
+ "impact": "Pode acelerar o desenvolvimento de interfaces cérebro-computador e criar novas áreas de especialização em engenharia, reabilitação e ciência de dados.",
+ "explanation": "Um implante cerebral com microeletrodos foi colocado no cérebro de Casey Harrell para captar os sinais que ele ainda consegue gerar. Como a sua fala está muito limitada pela ALS, ele precisa de alguém que o ajude a usar esses sinais para comunicar. Nicholas Card está a treinar Harrell a controlar o dispositivo, numa série de sessões. Esse tipo de apoio pode tornar-se um novo tipo de trabalho, o de treinador de implantes neurais.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T07:55:59.061Z"
+}

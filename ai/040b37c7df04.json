@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Em 2026 surgiram múltiplas notícias sobre falhas de segurança em sistemas de IA ao longo do ano."
+  },
+  {
+   "kind": "claim",
+   "text": "O artigo afirma que 2026 foi o ano das catástrofes de segurança em IA."
+  },
+  {
+   "kind": "claim",
+   "text": "Especialistas têm trabalhado para conter esses incidentes de IA, segundo o texto."
+  }
+ ],
+ "context": "IA (inteligência artificial) são sistemas computacionais que executam tarefas que normalmente requerem inteligência humana, como reconhecimento de padrões ou tomada de decisões.",
+ "impact": "Pode levar as empresas a reforçar a segurança dos seus sistemas de IA e a aumentar a vigilância sobre vulnerabilidades.",
+ "explanation": "O texto refere-se a 2026 como um período em que muitas falhas de segurança foram descobertas em tecnologias de inteligência artificial. Cada nova descoberta foi divulgada rapidamente, quase todas as semanas. Os especialistas têm tentado impedir que esses problemas causem mais danos. O foco está nas tentativas de melhorar a proteção desses sistemas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T17:39:45.282Z"
+}

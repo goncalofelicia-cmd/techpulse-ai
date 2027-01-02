@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A CISA incluiu oito vulnerabilidades no catálogo Known Exploited Vulnerabilities."
+  },
+  {
+   "kind": "fact",
+   "text": "As falhas afetam o Trellix HX Console, o VMware vCenter da Broadcom e os produtos PaperCut NG e MF."
+  },
+  {
+   "kind": "claim",
+   "text": "A CISA afirma que há evidência de exploração ativa das vulnerabilidades."
+  },
+  {
+   "kind": "fact",
+   "text": "Um dos CVEs listados, CVE-2026-107101, tem pontuação CVSS de 9,2."
+  }
+ ],
+ "context": "CISA é a agência de segurança cibernética dos EUA; o catálogo KEV lista vulnerabilidades conhecidas por já serem exploradas. Trellix HX Console, VMware vCenter e PaperCut são softwares de gestão de segurança, virtualização e impressão, respetivamente.",
+ "impact": "Pode levar as organizações a acelerarem a aplicação de patches para esses produtos, reduzindo o risco de compromissos.",
+ "explanation": "A CISA divulgou que oito falhas de segurança estão a ser usadas por atacantes. Estas falhas estão presentes em três tipos de software: um console de segurança, uma plataforma de gestão de servidores e um sistema de controlo de impressão. Um dos problemas tem uma gravidade muito alta, com pontuação 9,2. As empresas que utilizam esses produtos devem verificar se já instalaram as correções recomendadas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T00:28:07.997Z"
+}

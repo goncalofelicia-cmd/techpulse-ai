@@ -1,0 +1,13 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A SpaceX usou a IA da Anthropic para treinar o Grok."
+  }
+ ],
+ "context": "Anthropic é uma empresa de pesquisa em inteligência artificial. Grok é um modelo de linguagem desenvolvido por xAI.",
+ "impact": "Esta colaboração pode influenciar futuras parcerias entre empresas de tecnologia aeroespacial e de IA.",
+ "explanation": "A SpaceX, empresa de exploração espacial, recorreu à IA criada pela Anthropic para melhorar o seu modelo de linguagem chamado Grok. A Anthropic desenvolve tecnologias avançadas de IA que podem ser usadas por outras organizações. O Grok processa texto e gera respostas, ajudando em tarefas de comunicação e automação. Ao combinar as duas tecnologias, a SpaceX pretende reforçar as suas capacidades técnicas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T00:27:24.548Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Zoho afirmou que duas contas de funcionários foram comprometidas por engenharia social."
+  },
+  {
+   "kind": "claim",
+   "text": "A empresa disse que os atacantes copiaram informação do sistema de registos de clientes."
+  },
+  {
+   "kind": "claim",
+   "text": "A Zoho declarou que não foram roubados passwords, tokens, números de cartão ou dados de negócios dos clientes."
+  }
+ ],
+ "context": "Zoho é uma empresa que fornece software de gestão empresarial baseado na nuvem.",
+ "impact": "Pode reduzir a confiança dos utilizadores em serviços SaaS e levar a reforço das medidas de segurança nas empresas.",
+ "explanation": "A Zoho, que oferece aplicações empresariais online, revelou que hackers enganaram dois dos seus funcionários e obtiveram acesso às suas contas de trabalho. Com uma dessas contas, os invasores copiaram dados do sistema onde a empresa guarda informações dos clientes. A empresa afirma que não foram levados passwords, cartões de pagamento nem outros dados de negócios. Este tipo de ataque mostra como a engenharia social pode ser usada para aceder a sistemas internos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T17:52:26.997Z"
+}

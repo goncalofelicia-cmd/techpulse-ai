@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Lantern sofreu uma violação em dezembro que expôs as chaves de assinatura dos seus aplicativos Android e Linux."
+  },
+  {
+   "kind": "fact",
+   "text": "Um build de teste do aplicativo Android lançado no domingo ainda continha a assinatura da chave exposta, conforme verificado pelo The Hacker News."
+  },
+  {
+   "kind": "claim",
+   "text": "Não há evidência pública de que a chave exposta tenha sido usada para distribuir uma atualização falsa."
+  }
+ ],
+ "context": "VPN (Virtual Private Network) é um serviço que cria uma ligação segura e encriptada entre o utilizador e a internet, permitindo contornar restrições de acesso. Chave de assinatura é um código criptográfico usado para garantir a autenticidade e integridade de um aplicativo.",
+ "impact": "Pode reduzir a confiança dos utilizadores na Lantern e aumentar o risco de atualizações falsas se a chave for comprometida.",
+ "explanation": "A Lantern é uma VPN criada para ajudar utilizadores a ultrapassar bloqueios na internet. Em dezembro, a organização sofreu uma violação que revelou as chaves usadas para assinar os seus aplicativos Android e Linux. Mesmo assim, o novo build do aplicativo Android ainda foi assinado com a mesma chave, o que significa que o ficheiro parece legítimo. Até ao momento, não há provas de que alguém tenha usado a chave para distribuir uma atualização falsa.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T08:18:29.290Z"
+}

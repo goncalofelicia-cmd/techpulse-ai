@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "KrebsOnSecurity celebra 17.º aniversário."
+  },
+  {
+   "kind": "fact",
+   "text": "O blog publicou menos histórias em 2026."
+  },
+  {
+   "kind": "fact",
+   "text": "Mesmo com menos publicações, atraiu um número recorde de visitantes em 2026."
+  }
+ ],
+ "context": "KrebsOnSecurity é um blog de segurança informática mantido pelo jornalista Brian Krebs.",
+ "impact": "Pode indicar que o interesse do público em segurança informática continua a crescer, mesmo com menos publicações.",
+ "explanation": "O blog KrebsOnSecurity está a celebrar 17 anos desde a sua criação. Este ano publicou menos artigos do que habitualmente. Apesar disso, recebeu mais visitas do que nunca em 2026. O autor agradece a todos os leitores, antigos e novos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T00:34:51.079Z"
+}

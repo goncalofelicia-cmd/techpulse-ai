@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Startup Battlefield da TechCrunch recebe milhares de candidaturas todos os anos"
+  },
+  {
+   "kind": "fact",
+   "text": "Foram selecionadas 21 startups para a lista Startup Battlefield 200"
+  },
+  {
+   "kind": "fact",
+   "text": "As startups escolhidas atuam nos setores de fintech, proptech e cidades inteligentes"
+  },
+  {
+   "kind": "fact",
+   "text": "A lista inclui uma nota sobre o que torna cada startup especial"
+  }
+ ],
+ "context": "TechCrunch é um site de notícias de tecnologia; o Startup Battlefield é um concurso de pitch onde startups apresentam projetos a investidores e jurados para ganhar visibilidade e prémios.",
+ "impact": "A seleção pode aumentar a visibilidade das startups e atrair investimento, impulsionando a inovação nos setores de fintech, proptech e cidades inteligentes.",
+ "explanation": "Um concurso de pitch é um evento em que empresas emergentes apresentam rapidamente a sua ideia a um público de investidores. A TechCrunch organiza o Startup Battlefield, que atrai milhares de candidaturas. Desta edição, 21 empresas focadas em tecnologia financeira, imobiliária e de cidades inteligentes foram escolhidas. Cada uma recebeu uma breve explicação sobre o que a torna especial.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T17:39:45.282Z"
+}

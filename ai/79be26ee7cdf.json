@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O centro de dados de IA da Meta em Louisiana está previsto para consumir três vezes a energia anual de Nova Orleans."
+  },
+  {
+   "kind": "fact",
+   "text": "A Entergy pretende erguer três novas centrais a gás para atender à procura de energia do projecto de 27 mil milhões de dólares."
+  }
+ ],
+ "context": "Meta é uma empresa multinacional de tecnologia conhecida pelas redes sociais. Um centro de dados é um local que alberga servidores para processar e armazenar informação. Entergy é uma companhia norte-americana que fornece eletricidade e gás.",
+ "impact": "Pode aumentar a procura de energia na região e reforçar a dependência de gás natural, com possíveis implicações ambientais.",
+ "explanation": "A Meta vai construir um grande centro de dados para inteligência artificial numa zona rural da Louisiana. Esse centro precisará de muita eletricidade, estimada em três vezes o consumo anual de Nova Orleans. Para garantir energia suficiente, a empresa de serviços públicos Entergy planeia instalar três novas centrais a gás. O projecto tem um custo de 27 mil milhões de dólares.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T17:52:26.997Z"
+}

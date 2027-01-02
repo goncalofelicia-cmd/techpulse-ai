@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Google vai remover automaticamente a funcionalidade Camera Coach dos smartphones Pixel 10 e Pixel 11 a 31 de janeiro."
+  },
+  {
+   "kind": "fact",
+   "text": "A funcionalidade Camera Coach foi introduzida no Pixel 10 no ano passado para ajudar os utilizadores a tirar melhores fotografias."
+  },
+  {
+   "kind": "claim",
+   "text": "A Google afirma que a remoção será feita automaticamente através de atualização da aplicação da câmara."
+  }
+ ],
+ "context": "Google é uma empresa norte-americana de tecnologia que desenvolve serviços e dispositivos, incluindo a linha de smartphones Pixel.",
+ "impact": "A remoção pode reduzir a disponibilidade de sugestões de enquadramento nas fotos, mas não deve afectar outras funcionalidades da câmara.",
+ "explanation": "A funcionalidade Camera Coach, presente nos smartphones Pixel 10 e Pixel 11, mostrava dicas em tempo real para melhorar as fotografias. Foi lançada no Pixel 10 no ano passado. A Google enviou um e-mail a informar que a funcionalidade será removida automaticamente a 31 de janeiro. A remoção será feita por uma atualização do aplicativo da câmara. Assim, os utilizadores deixarão de receber essas sugestões ao tirar fotos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T00:27:24.548Z"
+}

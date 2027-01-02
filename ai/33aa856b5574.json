@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O CES 2027 terá lugar na próxima semana em Las Vegas."
+  },
+  {
+   "kind": "fact",
+   "text": "A feira reúne as principais empresas da indústria tecnológica."
+  },
+  {
+   "kind": "fact",
+   "text": "Serão mostradas demonstrações de produtos, gadgets únicos e alguns flops."
+  },
+  {
+   "kind": "claim",
+   "text": "A cobertura afirma que o CES é o melhor sítio para pré-visualizar a tecnologia que as empresas esperam lançar."
+  }
+ ],
+ "context": "CES (Consumer Electronics Show) é uma feira anual que reúne fabricantes e inovadores de tecnologia para apresentar novos dispositivos ao público e à imprensa.",
+ "impact": "O evento pode influenciar as tendências de consumo e orientar o desenvolvimento de produtos nas empresas de tecnologia.",
+ "explanation": "O CES é uma grande exposição que acontece em Las Vegas, onde as marcas mostram os seus últimos dispositivos. Durante a feira, os visitantes podem experimentar os novos produtos, descobrir ideias inovadoras e ver também alguns projetos que não têm boa aceitação. Assim, o público tem uma visão antecipada das tecnologias que poderão chegar ao mercado nos próximos meses.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T18:10:40.198Z"
+}

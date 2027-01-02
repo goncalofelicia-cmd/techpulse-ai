@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "A Microsoft afirma que utilizadores de iPhone com iOS 27 ainda conseguem abrir sites maliciosos bloqueados pelo Microsoft Defender for Endpoint Web Protection."
+  },
+  {
+   "kind": "fact",
+   "text": "O Microsoft Defender for Endpoint Web Protection tem como objetivo bloquear sites perigosos em dispositivos corporativos."
+  },
+  {
+   "kind": "fact",
+   "text": "A falha afeta dispositivos iPhone que tenham a atualização iOS 27 instalada."
+  }
+ ],
+ "context": "Microsoft Defender for Endpoint Web Protection é uma funcionalidade de segurança que filtra e bloqueia sites perigosos nos dispositivos geridos por empresas.",
+ "impact": "A situação pode reduzir a confiança nas soluções de segurança da Microsoft para iPhone e expor utilizadores a ameaças online.",
+ "explanation": "O Microsoft Defender for Endpoint inclui uma camada que impede o acesso a sites suspeitos. Segundo a Microsoft, nos iPhones com iOS 27 essa camada não está a funcionar corretamente. Assim, mesmo sites já marcados como perigosos pelas equipas de TI podem ser abertos pelos utilizadores. Isto deixa os dispositivos vulneráveis a possíveis ataques.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T00:34:51.079Z"
+}

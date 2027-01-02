@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "OpenAI e Anthropic estão a expandir-se para novos mercados."
+  },
+  {
+   "kind": "claim",
+   "text": "Um capitalista de risco e dois executivos de tecnologia afirmam que têm cinco lições para fundadores de IA."
+  },
+  {
+   "kind": "prediction",
+   "text": "As lições destinam-se a ajudar fundadores a permanecer competitivos e a ter sucesso em 2027."
+  }
+ ],
+ "context": "OpenAI e Anthropic são empresas que desenvolvem inteligência artificial avançada, incluindo modelos de linguagem.",
+ "impact": "Pode influenciar a forma como novas startups de IA definem a sua estratégia e prioridades de mercado.",
+ "explanation": "OpenAI e Anthropic, duas grandes empresas de inteligência artificial, estão a entrar em áreas novas de negócio. Um investidor e dois dirigentes partilharam conselhos para quem cria novas empresas de IA. Eles sugerem cinco pontos que podem ajudar a manter a competitividade. O objetivo é que estas startups estejam preparadas para 2027. Assim, quem está a começar pode seguir estas recomendações para melhorar as hipóteses de sucesso.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T23:20:46.939Z"
+}

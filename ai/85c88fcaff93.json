@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Temperaturas mais altas e maior escassez de água estão a afectar a qualidade do café."
+  },
+  {
+   "kind": "fact",
+   "text": "A qualidade do café já está a diminuir e espera-se que continue a cair."
+  }
+ ],
+ "context": "O café é uma bebida produzida a partir dos grãos torrados da planta Coffea; a mudança climática refere-se a alterações de longo prazo nas temperaturas e padrões climáticos causadas principalmente por actividades humanas.",
+ "impact": "Pode provocar mudanças na produção agrícola e na cadeia de abastecimento, estimulando a pesquisa em técnicas de cultivo mais resilientes.",
+ "explanation": "O clima está a ficar mais quente e há menos água disponível em muitas regiões. Estas condições dificultam o cultivo de café, pois a planta precisa de temperaturas e água adequadas para produzir grãos de boa qualidade. Como resultado, o sabor e a qualidade do café que chega ao consumidor já estão a piorar. Se a tendência continuar, os cafés que hoje apreciamos podem tornar-se mais escassos ou mais caros.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T14:29:57.140Z"
+}

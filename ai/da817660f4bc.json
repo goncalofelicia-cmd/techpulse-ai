@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A administração Trump certificou os planos de uma empresa para minerar o fundo do mar."
+  },
+  {
+   "kind": "claim",
+   "text": "Democratas e legisladores de outros países criticam a decisão por ser unilateral."
+  },
+  {
+   "kind": "fact",
+   "text": "A certificação representa o último passo numa saga polémica sobre as regras da mineração submarina."
+  }
+ ],
+ "context": "A mineração no fundo do mar consiste na extração de minerais de depósitos localizados na camada oceânica, geralmente a grandes profundidades.",
+ "impact": "Pode influenciar a forma como futuros projetos de mineração submarina são regulados e aumentar a preocupação ambiental.",
+ "explanation": "A administração dos EUA deu luz verde a uma empresa para extrair recursos do leito marinho. Essa atividade, chamada de mineração no fundo do mar, envolve retirar minerais de áreas muito profundas. Alguns políticos americanos e de outros países acham que a decisão foi tomada sem consulta internacional. O debate gira em torno de quem deve definir as regras para proteger o ambiente marinho.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T22:46:22.415Z"
+}

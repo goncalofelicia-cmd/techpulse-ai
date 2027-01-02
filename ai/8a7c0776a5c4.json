@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Mais de 23.900 tokens do WhatsApp Business foram recolhidos pelos atacantes"
+  },
+  {
+   "kind": "claim",
+   "text": "A CloudSEK afirma que os atacantes podem enviar mensagens a clientes usando números reais de bancos, lojas e agências governamentais"
+  },
+  {
+   "kind": "claim",
+   "text": "A campanha está a visar os fornecedores que enviam mensagens em nome das empresas"
+  }
+ ],
+ "context": "WhatsApp Business é um serviço que permite às empresas comunicar com clientes através da aplicação, usando credenciais (tokens) para autenticar o envio de mensagens",
+ "impact": "Pode aumentar o risco de phishing e de fraude, pois as mensagens parecem vir de fontes legítimas, prejudicando a confiança dos utilizadores",
+ "explanation": "A CloudSEK descobriu que hackers conseguiram milhares de tokens que dão acesso ao serviço de mensagens do WhatsApp Business. Com esses tokens, conseguem enviar mensagens que aparecem no chat do utilizador como se fossem enviadas pelo banco ou loja real. O utilizador vê a mensagem no mesmo histórico de conversa que já tem com a empresa, o que pode fazer com que confie na informação. Assim, os atacantes podem tentar obter dados pessoais ou enganar o utilizador",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T16:54:11.328Z"
+}

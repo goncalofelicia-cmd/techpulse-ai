@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Google divulgou um cronograma mensal que inclui 60 lançamentos de IA para 2026."
+  },
+  {
+   "kind": "fact",
+   "text": "Entre os lançamentos estão os modelos Gemini 4 e Gemini Omni."
+  },
+  {
+   "kind": "fact",
+   "text": "O telemóvel Pixel 11 também está listado entre as novidades de IA."
+  }
+ ],
+ "context": "Google é uma empresa multinacional de tecnologia que oferece serviços de internet e desenvolve produtos de inteligência artificial. Gemini é a família de modelos de IA da Google. Pixel é a linha de telemóveis da Google.",
+ "impact": "Pode acelerar a adoção de IA em dispositivos móveis e incentivar concorrentes a lançar funcionalidades semelhantes.",
+ "explanation": "A Google planeia lançar, ao longo de 2026, sessenta novidades relacionadas com inteligência artificial. Publicou um calendário que indica, mês a mês, quando cada produto será anunciado. Entre eles estão novos modelos de IA chamados Gemini 4 e Gemini Omni, bem como o próximo telemóvel Pixel 11, que deverá integrar essas tecnologias. Assim, os utilizadores poderão encontrar mais funcionalidades de IA nos seus dispositivos Google.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T00:34:51.079Z"
+}

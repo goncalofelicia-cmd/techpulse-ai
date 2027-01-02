@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O artigo reúne reportagens sobre cibersegurança e defesa publicadas em 2026."
+  },
+  {
+   "kind": "fact",
+   "text": "Inclui análises de inteligência artificial e de veículos elétricos e autónomos."
+  },
+  {
+   "kind": "fact",
+   "text": "Também cobre notícias de capital de risco e de tecnologia climática."
+  }
+ ],
+ "context": "Cibersegurança refere-se à proteção de sistemas informáticos contra ataques. IA (inteligência artificial) é a capacidade de máquinas executarem tarefas que normalmente exigiriam inteligência humana.",
+ "impact": "A seleção pode inspirar leitores a acompanhar tendências e inovações nas áreas destacadas.",
+ "explanation": "Este texto é uma lista dos artigos que os autores consideram os mais interessantes de 2026. Abrange temas como a proteção de computadores, o desenvolvimento de sistemas que aprendem sozinhos, os carros elétricos que conduzem sem motorista, o financiamento de novas empresas e as soluções para o clima. Cada tópico foi escolhido porque trouxe novidades ou análises relevantes ao longo do ano.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T07:52:51.609Z"
+}

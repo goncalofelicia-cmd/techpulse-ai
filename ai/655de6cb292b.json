@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Roblox está a avisar os jogadores sobre vulnerabilidades de execução remota em jogos maliciosos"
+  },
+  {
+   "kind": "claim",
+   "text": "A Roblox afirma que os atacantes podem roubar credenciais de início de sessão e instalar malware nos PCs Windows"
+  },
+  {
+   "kind": "fact",
+   "text": "A vulnerabilidade permite a execução de código no sistema operativo Windows a partir de um jogo Roblox"
+  }
+ ],
+ "context": "Roblox é uma plataforma online onde utilizadores criam e jogam jogos interativos.",
+ "impact": "Pode aumentar a preocupação dos utilizadores com a segurança dos seus computadores Windows e levar a medidas de proteção adicionais.",
+ "explanation": "A Roblox descobriu que alguns jogos criados na sua plataforma contêm falhas que permitem a execução de código no computador do utilizador. Quando um jogador abre um desses jogos, o código pode ser executado no Windows, o que pode resultar no roubo de nomes de utilizador e palavras-passe ou na instalação de software malicioso. A empresa está a alertar os utilizadores para que evitem jogos suspeitos e mantenham o sistema protegido.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T16:54:11.328Z"
+}

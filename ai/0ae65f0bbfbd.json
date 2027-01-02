@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Investigadores estão a aprender a rastrear o funcionamento interno dos LLMs."
+  },
+  {
+   "kind": "claim",
+   "text": "Alguns sugerem que o termo 'interpretabilidade mecânica' deveria ser substituído por um nome mais adequado."
+  },
+  {
+   "kind": "fact",
+   "text": "A forense de IA surge como disciplina para analisar e explicar o comportamento dos modelos de linguagem."
+  }
+ ],
+ "context": "LLM (large language model) é um modelo de inteligência artificial treinado com grandes volumes de texto para gerar ou compreender linguagem natural.",
+ "impact": "Pode aumentar a confiança nos sistemas de IA ao permitir a deteção de comportamentos inesperados ou enviesados.",
+ "explanation": "Um grande modelo de linguagem (LLM) funciona aprendendo padrões a partir de enormes quantidades de texto. A forense de IA procura examinar esses padrões para descobrir como o modelo chega a determinadas respostas. Essa análise, chamada de interpretabilidade mecânica, tenta abrir a \"caixa preta\" dos algoritmos. Se os investigadores conseguirem mapear o interior dos LLMs, será mais fácil identificar erros ou vieses.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T13:00:14.820Z"
+}

@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "claim",
+   "text": "Alguns observadores afirmam que a corrida da IA tem sido usada como desculpa para gastar somas extraordinárias em poder de cálculo."
+  },
+  {
+   "kind": "claim",
+   "text": "Também se alega que a corrida tem levado à aceitação de resultados de baixa qualidade, ao afrouxamento de normas de segurança e à aceleração do desenvolvimento."
+  }
+ ],
+ "context": "IA (inteligência artificial) são sistemas informáticos que executam tarefas que normalmente exigem inteligência humana; a \"corrida da IA\" descreve a competição entre empresas e governos para avançar rapidamente nessa tecnologia.",
+ "impact": "Esta perceção pode influenciar investimentos e políticas, levando a maior gasto em infraestrutura de computação e a potenciais riscos de segurança.",
+ "explanation": "A \"corrida da IA\" refere-se à competição para criar sistemas de inteligência artificial cada vez mais avançados. Muitas pessoas sentem que, apesar de muito dinheiro ser investido, o progresso ainda é lento. O termo tem sido usado para justificar grandes despesas em poder de cálculo e a aceitação de resultados de qualidade inferior. Também tem sido citado como motivo para relaxar normas de segurança e acelerar o desenvolvimento.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T13:00:14.820Z"
+}

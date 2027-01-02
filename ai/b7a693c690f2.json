@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Wyoming declarou estado de emergência na segunda-feira."
+  },
+  {
+   "kind": "fact",
+   "text": "Vários ciberataques foram registados, o último afetou sistemas governamentais este mês."
+  }
+ ],
+ "context": "Um estado de emergência é uma medida legal que permite ao governo adotar ações extraordinárias em resposta a situações graves. Ciberataques são tentativas de invadir, perturbar ou danificar sistemas informáticos.",
+ "impact": "Pode levar a reforço das medidas de segurança nos sistemas governamentais de Wyoming.",
+ "explanation": "O governo de Wyoming anunciou que está em estado de emergência porque sofreu vários ataques digitais. O ataque mais recente conseguiu interferir nos sistemas usados pelos serviços públicos. Quando um estado de emergência é declarado, as autoridades podem agir de forma mais rápida e aplicar recursos adicionais para proteger a infraestrutura.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T07:52:51.609Z"
+}

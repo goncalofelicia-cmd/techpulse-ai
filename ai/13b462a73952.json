@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Atacantes invadiram os sistemas da Alby e acederam ao serviço Alby Cloud"
+  },
+  {
+   "kind": "fact",
+   "text": "Fundos foram drenados de alguns clientes do Alby Cloud"
+  },
+  {
+   "kind": "claim",
+   "text": "A Alby recomenda que utilizadores com Alby Hub auto-hospedado e conta vinculada desliguem a carteira"
+  }
+ ],
+ "context": "Alby oferece uma carteira Lightning auto-custodial que permite enviar e receber pagamentos Bitcoin de forma instantânea.",
+ "impact": "O incidente pode reduzir a confiança nos serviços de custódia própria de Lightning e levar utilizadores a procurar alternativas mais seguras.",
+ "explanation": "A Alby fornece uma aplicação que guarda as chaves de Bitcoin no próprio dispositivo do utilizador, usando a rede Lightning para pagamentos rápidos. Hackers conseguiram entrar nos servidores da empresa e retirar dinheiro de alguns utilizadores que usavam o serviço na nuvem. Por precaução, a empresa pediu a quem tem a versão auto-hospedada para fechar a carteira temporariamente. Esta ação visa impedir mais perdas enquanto investiga o que aconteceu.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T16:54:11.328Z"
+}

@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um tribunal dos Países Baixos proibiu a comercialização dos óculos inteligentes da Meta no território."
+  },
+  {
+   "kind": "claim",
+   "text": "O tribunal afirmou que a câmara integrada nos óculos pode causar violações de privacidade em grande escala e de forma estrutural."
+  }
+ ],
+ "context": "Óculos inteligentes são dispositivos vestíveis que incorporam câmaras e ecrãs para captar e apresentar informação digital ao utilizador.",
+ "impact": "A proibição pode incentivar fabricantes a rever o design de dispositivos com câmaras, levando a novas soluções para melhorar a privacidade dos utilizadores.",
+ "explanation": "Os óculos inteligentes da Meta são dispositivos que se usam como óculos normais, mas têm câmaras incorporadas que podem gravar o que se vê. Um tribunal dos Países Baixos decidiu proibir a sua venda porque, segundo o juiz, a presença dessas câmaras pode permitir que a privacidade das pessoas seja violada em grande escala e de forma estrutural. A decisão visa proteger os utilizadores de possíveis gravações não autorizadas.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T23:20:46.939Z"
+}

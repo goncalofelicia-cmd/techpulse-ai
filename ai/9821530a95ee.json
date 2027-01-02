@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Nvidia investiu nas neoclouds CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta e IREN."
+  },
+  {
+   "kind": "fact",
+   "text": "As neoclouds compram chips Nvidia e alugam o poder de computação a empresas que desenvolvem e executam modelos de IA."
+  },
+  {
+   "kind": "prediction",
+   "text": "O sector das neoclouds está previsto para um 2027 turbulento."
+  }
+ ],
+ "context": "Neocloud é um termo usado para descrever empresas que adquirem hardware de computação, como GPUs, e oferecem esse recurso como serviço a outras empresas que treinam ou executam modelos de inteligência artificial.",
+ "impact": "Pode alterar a dinâmica de financiamento e dependência das empresas de IA em relação à Nvidia, influenciando preços e disponibilidade de capacidade de cálculo.",
+ "explanation": "Neoclouds são empresas que compram processadores poderosos da Nvidia e depois alugam essa potência a quem precisa treinar sistemas de inteligência artificial. A Nvidia tem colocado dinheiro nessas empresas, ajudando a criar um ecossistema de serviços de computação. Segundo a notícia, esse modelo pode enfrentar dificuldades em 2027, o que pode afetar quem depende desses serviços.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T17:39:45.282Z"
+}

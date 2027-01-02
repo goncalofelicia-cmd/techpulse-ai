@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Hackers conseguiram aceder ao registo Ansible Galaxy e publicar coleções maliciosas."
+  },
+  {
+   "kind": "claim",
+   "text": "A StepSecurity afirma que as coleções carregadas consultam a base de dados para extrair tokens OAuth do GitHub dos utilizadores."
+  },
+  {
+   "kind": "fact",
+   "text": "Os tokens OAuth permitem acesso às contas GitHub dos utilizadores que se autenticam no Galaxy com GitHub."
+  }
+ ],
+ "context": "Ansible Galaxy é um registo público onde equipas descarregam código de automação Ansible partilhado. OAuth é um protocolo que permite autenticar-se em serviços usando credenciais de outro provedor, como o GitHub.",
+ "impact": "Se os tokens forem obtidos, os atacantes podem aceder aos repositórios GitHub dos utilizadores e potencialmente comprometer projetos e pipelines de integração contínua.",
+ "explanation": "Ansible Galaxy funciona como uma loja onde programadores partilham scripts de automação. Os hackers invadiram essa loja e enviaram ficheiros que procuram na base de dados os tokens que os utilizadores criam ao entrar com a conta do GitHub. Esses tokens são como chaves que dão acesso às contas GitHub. Ao obterem as chaves, os atacantes podem aceder aos repositórios dos utilizadores sem precisar da senha.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T08:18:29.290Z"
+}

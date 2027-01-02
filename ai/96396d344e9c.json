@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A ZeroTier divulgou que o acesso não autorizado ocorreu entre 18 e 22 de dezembro de 2026."
+  },
+  {
+   "kind": "claim",
+   "text": "A empresa afirma que a vulnerabilidade explorada era uma falha de dia zero no seu produto Legacy Central."
+  },
+  {
+   "kind": "fact",
+   "text": "O incidente afetou a rede interna, bases de dados, dados de faturação limitados e possivelmente repositórios de código."
+  },
+  {
+   "kind": "fact",
+   "text": "A ZeroTier recomenda que os utilizadores recriem as suas redes para mitigar riscos."
+  }
+ ],
+ "context": "ZeroTier é uma empresa que fornece soluções de rede virtual, permitindo criar redes privadas sobre a internet. Falha de dia zero é uma vulnerabilidade desconhecida pelos fabricantes e ainda sem correção no momento da exploração.",
+ "impact": "Pode levar a maior atenção à segurança de plataformas de rede virtual e incentivar auditorias de código e revisão de permissões.",
+ "explanation": "ZeroTier é um serviço que cria redes privadas virtuais, como se os computadores estivessem ligados a um mesmo roteador. Entre 18 e 22 de dezembro de 2026, alguém conseguiu entrar nos sistemas da empresa usando uma vulnerabilidade ainda não conhecida, chamada de falha de dia zero. O invasor viu a rede interna, algumas bases de dados e possivelmente o código fonte. Por precaução, a empresa pede aos utilizadores que refaçam as redes para garantir que não há acesso indevido.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T07:41:59.305Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O concurso Startup Battlefield do TechCrunch recebe milhares de candidaturas todos os anos"
+  },
+  {
+   "kind": "fact",
+   "text": "O TechCrunch escolheu 18 startups como as melhores nas áreas de alimentação/agricultura e energia limpa"
+  },
+  {
+   "kind": "claim",
+   "text": "O TechCrunch afirma que estas são as melhores startups dos respetivos setores"
+  }
+ ],
+ "context": "TechCrunch é um site de notícias de tecnologia que organiza o Startup Battlefield, um concurso onde startups apresentam os seus projetos a investidores e jurados.",
+ "impact": "A visibilidade pode atrair investimento e acelerar o desenvolvimento de soluções em alimentação, agricultura e energia limpa.",
+ "explanation": "O Startup Battlefield é um concurso anual organizado pelo site TechCrunch. Cada ano milhares de empresas emergentes submetem os seus projetos para competir. Dentre todas, o TechCrunch escolheu 18 que se destacaram nas áreas de alimentação, agricultura e energia limpa. Estas startups terão a oportunidade de apresentar as suas ideias a investidores e receber apoio para crescer.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T22:46:22.415Z"
+}

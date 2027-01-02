@@ -1,0 +1,726 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T08:18:29.290Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "85c63f7564c7",
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-28T20:33:01.000Z",
+     "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai",
+      "anthropic",
+      "startups"
+     ],
+     "companies": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "OpenAI e Anthropic expandem-se: 5 lições para fundadores de IA em 2027",
+      "summary": "OpenAI e Anthropic estão a entrar em novos mercados. Um capitalista de risco e dois executivos de tecnologia partilharam cinco lições para fundadores de startups de IA que pretendem manter a competitividade e ter sucesso em 2027."
+     }
+    },
+    {
+     "id": "26b6689313e8",
+     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+     "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T17:16:06.000Z",
+     "excerpt": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Apple",
+      "Amazon"
+     ],
+     "technologies": [],
+     "tags": [
+      "Apple",
+      "Amazon"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Apple Watch Series 12 volta ao melhor preço antes do novo ano",
+      "summary": "O Apple Watch Series 12 de 42 mm com GPS está a ser vendido por 299 $, o que representa uma redução de 100 $ em relação ao preço habitual. O desconto está disponível na Amazon, Best Buy e Target, sendo o preço mais baixo registado até ao momento, antes do início do novo ano."
+     }
+    },
+    {
+     "id": "94b0dd7a8d64",
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-29T03:48:40.000Z",
+     "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "cloud",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "bleepingcomputer",
+       "id": "9a58b5169ccc",
+       "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+       "title": "Citrix discloses breach, urges customers to rotate credentials"
+      }
+     ],
+     "ai": {
+      "title": "Citrix afirma que hacker roubou dados de clientes no serviço de gestão de dispositivos e recomenda rotação de credenciais",
+      "summary": "A Citrix informou que, na quinta-feira passada, um atacante acedeu ao serviço cloud Citrix Endpoint Management e copiou dados de alguns clientes. A empresa recomenda que todas as organizações que utilizam o serviço alterem todas as credenciais configuradas, mesmo as que ainda não foram contactadas."
+     }
+    },
+    {
+     "id": "3dfda18894a1",
+     "title": "The Pixel Tag is almost the best Android tracker around",
+     "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "excerpt": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Google",
+      "Apple"
+     ],
+     "technologies": [
+      "Android"
+     ],
+     "tags": [
+      "Google",
+      "Apple",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Pixel Tag chega como novo rastreador Android, quase o melhor disponível",
+      "summary": "A Google lançou a sua rede de rastreamento Find Hub em abril de 2024, três anos depois da AirTag da Apple e mais de dez anos após o Tile. Cerca de dois anos e meio depois, a empresa apresentou o hardware Pixel Tag, o seu próprio rastreador Android."
+     }
+    },
+    {
+     "id": "02098b1a61cb",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T01:18:53.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 482,
+     "alsoIn": [],
+     "ai": {
+      "title": "Remover um teste de prevenção de fraude do Claude"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "6d30b833ec75",
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T20:36:56.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 917,
+     "alsoIn": [],
+     "ai": {
+      "title": "Verificar se o trojan do Claude foi executado no seu dispositivo"
+     }
+    },
+    {
+     "id": "eebd76522f50",
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T19:51:59.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [
+      "DeepSeek"
+     ],
+     "technologies": [],
+     "tags": [
+      "DeepSeek"
+     ],
+     "coverage": 1,
+     "points": 534,
+     "alsoIn": [],
+     "ai": {
+      "title": "A mente de um engenheiro da DeepSeek"
+     }
+    },
+    {
+     "id": "b5ded3646b57",
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T12:36:17.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 1712,
+     "alsoIn": [],
+     "ai": {
+      "title": "A Anthropic está a roubar o trabalho dos investigadores e a banir as suas contas?"
+     }
+    },
+    {
+     "id": "24fdd34f544a",
+     "title": "The year AI broke our faith in the written world",
+     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T12:30:00.000Z",
+     "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O ano em que a IA minou a confiança no mundo escrito",
+      "summary": "A inteligência artificial está a ser usada para escrever textos em muitos contextos, desde fanfiction a artigos de opinião em grandes jornais. Editoras estão a retirar livros cujos autores foram acusados de recorrer a IA, e prémios literários foram concedidos a obras que podem ter sido geradas ou ajudadas por grandes modelos de linguagem."
+     }
+    },
+    {
+     "id": "93f2632c36eb",
+     "title": "Every \"rogue AI\" incident was prompted to go rogue",
+     "url": "https://emeraldbook.org/news/dec-2526-2/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T04:13:21.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 288,
+     "alsoIn": [],
+     "ai": {
+      "title": "Todos os incidentes de \"IA rebelde\" foram induzidos a tornar-se rebeldes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "9eba02b21450",
+     "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+     "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-28T14:00:00.000Z",
+     "excerpt": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Amazon"
+     ],
+     "technologies": [],
+     "tags": [
+      "Amazon"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Echo Show 16: a Amazon coloca um computador na cozinha",
+      "summary": "A Amazon lançou o Echo Show 16, um ecrã inteligente de 16 polegadas que funciona como um computador familiar na cozinha. O dispositivo ajuda a organizar a família, controla dispositivos domésticos, exibe fotos e oferece a assistente de voz Alexa Plus com respostas mais conversacionais."
+     }
+    },
+    {
+     "id": "ef7a1a5b4d10",
+     "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+     "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-28T15:47:05.000Z",
+     "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg",
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "openai",
+      "anthropic",
+      "deepmind",
+      "llm",
+      "big-tech"
+     ],
+     "companies": [
+      "OpenAI",
+      "Anthropic",
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google proíbe uso do Gemini para quebrar encriptação após OpenAI e Anthropic",
+      "summary": "A Google anunciou que está a implementar salvaguardas nos seus modelos Gemini para impedir que sejam usados a quebrar esquemas criptográficos comuns. A medida segue decisões semelhantes da Anthropic e da OpenAI e inclui a atualização da sua Política de Uso Proibido de IA para proibir explicitamente essa prática."
+     }
+    },
+    {
+     "id": "f45ee87f7c53",
+     "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+     "url": "https://github.com/JacksonDam/32Silicon",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T05:21:30.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [],
+     "tags": [
+      "Apple"
+     ],
+     "coverage": 1,
+     "points": 11,
+     "alsoIn": [],
+     "ai": {
+      "title": "32Silicon – Executar aplicações Mac de 32 bits no Apple Silicon sem Rosetta"
+     }
+    },
+    {
+     "id": "1710eb37c656",
+     "title": "6 ways to stick to your 2027 resolutions with Search",
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "sourceId": "googleai",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "excerpt": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+     "category": "ia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "6 formas de cumprir as resoluções de 2027 com o Google Search",
+      "summary": "O Google apresenta seis maneiras de usar o Search para apoiar as resoluções de 2027. Entre as opções estão o AI Mode, o Search Live, a Personal Intelligence e o Google Flights, que podem ajudar a planear e alcançar metas pessoais."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "c9f91b395dcc",
+     "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+     "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-29T04:07:44.000Z",
+     "excerpt": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "programacao",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux",
+      "Android"
+     ],
+     "tags": [
+      "Linux",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Lantern VPN continua a usar chave de assinatura exposta após violação",
+      "summary": "A Lantern, VPN sem fins lucrativos que contorna a censura, sofreu uma violação em dezembro que expôs as chaves de assinatura dos seus aplicativos Android e Linux. Apesar da exposição, um build de teste lançado no domingo ainda foi assinado com a mesma chave, embora não haja evidência pública de uso indevido."
+     }
+    },
+    {
+     "id": "b6e534469736",
+     "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-29T03:17:05.000Z",
+     "excerpt": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users'…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "programacao",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "technologies": [
+      "Bases de dados"
+     ],
+     "tags": [
+      "Microsoft",
+      "Bases de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Hackers invadem Ansible Galaxy e inserem código para roubar tokens OAuth do GitHub",
+      "summary": "A empresa de segurança StepSecurity revelou que hackers comprometeram o registo público Ansible Galaxy e carregaram coleções maliciosas. Os ficheiros enviados consultam a base de dados do Galaxy para obter os tokens OAuth do GitHub dos utilizadores que iniciam sessão com contas GitHub."
+     }
+    },
+    {
+     "id": "69cc87974209",
+     "title": "Academic publishing giant Springer Nature hit by cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-28T12:23:41.000Z",
+     "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "verge",
+       "id": "133fdc94140d",
+       "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+       "title": "Springer Nature’s websites have been offline for days after a cyberattack"
+      }
+     ],
+     "ai": {
+      "title": "Springer Nature sofre ciberataque e desliga sistemas",
+      "summary": "A Springer Nature, grande editora académica, desligou alguns sistemas e plataformas digitais para investigar um ciberataque detectado na véspera de Natal. A empresa está a analisar o incidente."
+     }
+    },
+    {
+     "id": "c9f18b4d6afc",
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-28T22:30:28.000Z",
+     "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O presente da IA aos trabalhadores em 2027 pode ser mais vulnerabilidades a corrigir",
+      "summary": "A IA ainda não provocou uma crise de empregos, mas está a pressionar programadores júnior, ao mesmo tempo que gera trabalho na construção e pode aumentar a procura por profissionais que defendam contra ameaças cibernéticas"
+     }
+    },
+    {
+     "id": "7eaa7eb58abd",
+     "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+     "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-28T17:00:39.000Z",
+     "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "hardware",
+      "software",
+      "programacao",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "Bases de dados"
+     ],
+     "tags": [
+      "Apple",
+      "Bases de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "⚡ Recapitulação: iPhone 0-Day, Halo2Shell, modelos de IA sem censura, violação da W3C, hack à Coinbase e mais"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "8ae15274167e",
+     "title": "Scientists turned fish cells into lasers",
+     "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+     "sourceId": "arstechnica",
+     "publishedAt": "2026-12-28T19:35:02.000Z",
+     "excerpt": "No word on whether the fish were ill-tempered, before or after the lasers.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Cientistas transformaram células de peixe em lasers"
+     }
+    },
+    {
+     "id": "99ff331b792d",
+     "title": "Energy storage had a big 2026. Its future looks even brighter.",
+     "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-28T14:04:00.000Z",
+     "excerpt": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O armazenamento de energia teve um grande 2026. O seu futuro parece ainda mais promissor"
+     }
+    },
+    {
+     "id": "b27a235ff8a6",
+     "title": "What’s next in space for 2027",
+     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+     "sourceId": "mittr",
+     "publishedAt": "2026-12-28T10:00:00.000Z",
+     "excerpt": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "O que vem a seguir no espaço em 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "026ab63c0725",
+     "title": "Time to DeClaude",
+     "url": "https://de-claude.net/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T20:36:07.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 1623,
+     "alsoIn": [],
+     "ai": {
+      "title": "É altura de DeClaude"
+     }
+    },
+    {
+     "id": "3fc564507c07",
+     "title": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T16:52:49.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 797,
+     "alsoIn": [],
+     "ai": {
+      "title": "Claymation com Three.js"
+     }
+    },
+    {
+     "id": "e462367be38a",
+     "title": "Linux man-pages are no longer maintained due to lack of funding",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-28T20:16:25.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux"
+     ],
+     "tags": [
+      "Linux"
+     ],
+     "coverage": 1,
+     "points": 765,
+     "alsoIn": [],
+     "ai": {
+      "title": "As man-pages do Linux já não são mantidas devido à falta de financiamento"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "empresa",
+   "name": "Amazon",
+   "today": 3,
+   "usual": 0.2
+  },
+  {
+   "kind": "empresa",
+   "name": "Anthropic",
+   "today": 8,
+   "usual": 3.5
+  },
+  {
+   "kind": "empresa",
+   "name": "Apple",
+   "today": 4,
+   "usual": 1.9
+  },
+  {
+   "kind": "tecnologia",
+   "name": "Modelos de linguagem",
+   "today": 3,
+   "usual": 1.4
+  }
+ ]
+}

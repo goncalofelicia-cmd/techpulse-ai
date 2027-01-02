@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um intruso conseguiu aceder a sistemas internos, backups e credenciais da Apache Software Foundation."
+  },
+  {
+   "kind": "fact",
+   "text": "A entrada foi feita através de uma demonstração pública do Apache Syncope, que fornecia credenciais de administrador aos visitantes."
+  },
+  {
+   "kind": "claim",
+   "text": "A Apache Software Foundation declarou que a intrusão foi identificada a 8 de dezembro."
+  }
+ ],
+ "context": "Apache Software Foundation é uma organização sem fins lucrativos que desenvolve e mantém projetos de código aberto, incluindo o Apache Syncope, um software de gestão de identidade.",
+ "impact": "Pode levar a uma revisão das práticas de segurança em demonstrações públicas e a reforçar a proteção de cópias de segurança em projetos de código aberto.",
+ "explanation": "Um intruso entrou nos sistemas da Apache Software Foundation usando uma demonstração pública que mostrava o software de identidade Syncope. Essa demonstração dava aos visitantes credenciais de administrador, permitindo o acesso a dados internos e cópias de segurança. A fundação descobriu a intrusão a 8 de dezembro e avisou publicamente sobre o incidente.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T17:39:45.282Z"
+}

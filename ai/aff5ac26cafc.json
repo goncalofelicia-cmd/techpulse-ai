@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A AlmaLinux redefiniu as palavras-passe de todas as contas do seu rastreador de bugs."
+  },
+  {
+   "kind": "claim",
+   "text": "A AlmaLinux afirma que os atacantes exploraram uma falha no software MantisBT."
+  },
+  {
+   "kind": "fact",
+   "text": "Os utilizadores precisam de definir uma nova palavra-passe antes de poderem iniciar sessão novamente."
+  }
+ ],
+ "context": "AlmaLinux é uma distribuição Linux empresarial mantida pela comunidade. MantisBT é um sistema de gestão de rastreamento de bugs de código aberto.",
+ "impact": "A exploração pode levar outras organizações a reverem a segurança dos seus rastreadores de bugs e a atualizarem rapidamente o MantisBT para evitar falhas semelhantes.",
+ "explanation": "Um rastreador de bugs é um site onde programadores reportam e acompanham problemas de software. O AlmaLinux tem um desses rastreadores que usa o MantisBT. Hackers conseguiram entrar no site ao aproveitar uma vulnerabilidade no MantisBT. Por isso, a equipa do AlmaLinux pediu a todos os utilizadores que mudem a palavra-passe. Agora, cada utilizador tem de criar uma nova palavra-passe antes de voltar a usar a conta.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T16:54:11.328Z"
+}

@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Foi identificada a primeira cadeia de exploração conhecida que tem como alvo o iOS 27."
+  },
+  {
+   "kind": "fact",
+   "text": "A cadeia d0wnp0ur explora o Safari para infectar dispositivos sem interação do utilizador."
+  },
+  {
+   "kind": "claim",
+   "text": "A iVerify e a Report URI afirmam que os atores de ameaça já a utilizam ativamente."
+  },
+  {
+   "kind": "fact",
+   "text": "O código baseia-se numa vulnerabilidade identificada como CVE-2026-132519."
+  }
+ ],
+ "context": "iOS é o sistema operativo móvel da Apple para iPhone e iPad. Safari é o navegador web padrão nesses dispositivos.",
+ "impact": "Pode levar a compromissos de dispositivos iOS 27 e exigir atualizações de segurança por parte da Apple.",
+ "explanation": "Uma equipa de investigação encontrou um novo conjunto de código malicioso, chamado d0wnp0ur, que tem como alvo o iOS 27. O código aproveita uma falha (CVE-2026-132519) no Safari para instalar software nocivo sem que o utilizador clique em nada. Os investigadores afirmam que já há grupos a usar esta técnica. Se não for corrigida, a vulnerabilidade pode permitir que dispositivos sejam controlados ou espiados.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T07:41:59.305Z"
+}

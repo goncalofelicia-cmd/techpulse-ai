@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A governadora Abigail Spanberger declarou estado de emergência na quinta-feira."
+  },
+  {
+   "kind": "fact",
+   "text": "Os ataques cibernéticos visam agências do estado da Virginia e são alimentados por inteligência artificial."
+  }
+ ],
+ "context": "Um estado de emergência é uma medida legal que permite ao governo adotar ações extraordinárias para proteger a população. Inteligência artificial refere-se a sistemas informáticos capazes de executar tarefas que normalmente exigem inteligência humana.",
+ "impact": "Pode levar a um reforço das medidas de segurança cibernética nos órgãos públicos dos Estados-Unidos.",
+ "explanation": "A governadora da Virginia anunciou um estado de emergência porque os sistemas informáticos do governo têm sido alvo de ataques cada vez mais frequentes. Esses ataques utilizam técnicas de inteligência artificial para tornar-se mais sofisticados. Um estado de emergência autoriza o governo a agir rapidamente, por exemplo, reforçando a proteção dos servidores e dos dados das agências. O objetivo é impedir que os cibercriminosos causem mais danos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T07:41:59.305Z"
+}

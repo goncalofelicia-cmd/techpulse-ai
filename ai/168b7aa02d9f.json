@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O The Verge colaborou para imprimir em 3D uma serpente Gadsden como parte de uma história sobre armas fabricadas em impressoras 3D."
+  },
+  {
+   "kind": "fact",
+   "text": "Em 2026 houve um forte backlash contra grandes centros de dados, segundo o artigo."
+  },
+  {
+   "kind": "fact",
+   "text": "O 50.º aniversário da Apple foi mencionado como um dos eventos marcantes do ano."
+  }
+ ],
+ "context": "The Verge é um site de notícias de tecnologia e cultura digital, com sede nos Estados Unidos.",
+ "impact": "A cobertura pode influenciar a perceção pública sobre questões como impressão 3D de armas e controvérsias em torno da IA.",
+ "explanation": "O The Verge publicou um artigo que recapitula os principais acontecimentos de 2026 no mundo da tecnologia e cultura. O texto fala de protestos contra grandes centros de dados, celebra o 50.º aniversário da Apple e menciona polémicas como os \"óculos pervertidos\" e o prefeito Mamdani. Para ilustrar uma reportagem sobre armas feitas com impressoras 3D, a equipa criou uma réplica da serpente Gadsden usando impressão 3D. O artigo serve como um panorama dos temas que marcaram o ano.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T17:52:26.997Z"
+}

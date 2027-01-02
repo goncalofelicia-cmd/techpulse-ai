@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Google anunciou que está a atualizar a pilha de rede do Android para ser resistente a computadores quânticos."
+  },
+  {
+   "kind": "fact",
+   "text": "A troca de chaves híbrida X25519MLKEM768 será o mecanismo preferido de TLS 1.3 em dispositivos Android 12 e superiores."
+  },
+  {
+   "kind": "claim",
+   "text": "A Google diz que a atualização visa combater a ameaça de futuros computadores quânticos."
+  }
+ ],
+ "context": "TLS (Transport Layer Security) é um protocolo que protege a comunicação na internet; a computação quântica refere-se a computadores que utilizam princípios da mecânica quântica e podem quebrar alguns algoritmos criptográficos atuais.",
+ "impact": "Pode melhorar a segurança das comunicações em dispositivos Android contra futuras ameaças quânticas.",
+ "explanation": "Os computadores quânticos podem, no futuro, quebrar os métodos de encriptação usados hoje. Para se proteger, a Google está a introduzir um novo método de troca de chaves que combina um algoritmo clássico (X25519) com um algoritmo pós-quântico (ML-KEM-768). Este método híbrido será usado por padrão nas ligações TLS 1.3 dos dispositivos Android 12 ou mais recentes. Assim, as comunicações ficarão mais difíceis de serem decifradas por computadores quânticos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T17:52:26.997Z"
+}

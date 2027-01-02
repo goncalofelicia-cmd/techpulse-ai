@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Ferramentas de IA estão a acelerar a descoberta de falhas de software em sistemas operativos móveis."
+  },
+  {
+   "kind": "fact",
+   "text": "Apple, Google e outros fabricantes de sistemas operativos móveis estão a mudar a forma como lançam actualizações."
+  },
+  {
+   "kind": "prediction",
+   "text": "Os utilizadores poderão ter de atualizar os seus telemóveis com mais frequência, o que pode ser mais irritante."
+  }
+ ],
+ "context": "AI tools são programas de inteligência artificial que analisam código para identificar falhas de segurança.",
+ "impact": "Pode resultar em ciclos de actualização mais curtos, obrigando utilizadores a instalar actualizações com maior frequência.",
+ "explanation": "Algumas ferramentas de inteligência artificial conseguem analisar rapidamente o código dos sistemas operativos e encontrar vulnerabilidades. Quando essas falhas são descobertas mais depressa, as empresas como a Apple e a Google lançam actualizações para as corrigir. Assim, os utilizadores recebem notificações de actualização com mais frequência. Isto pode tornar o processo de manutenção do telemóvel mais irritante.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T10:56:39.378Z"
+}

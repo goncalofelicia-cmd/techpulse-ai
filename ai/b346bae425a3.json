@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A AT&T oferece planos com chamadas, mensagens e dados ilimitados."
+  },
+  {
+   "kind": "fact",
+   "text": "A T-Mobile oferece planos com chamadas, mensagens e dados ilimitados."
+  },
+  {
+   "kind": "fact",
+   "text": "Os planos das duas operadoras diferem nos detalhes da oferta."
+  }
+ ],
+ "context": "AT&T e T-Mobile são operadoras de telecomunicações dos Estados Unidos que fornecem serviços de telefonia móvel e internet.",
+ "impact": "Pode influenciar a escolha de consumidores que procuram planos ilimitados, ao mostrar que as ofertas variam entre operadoras.",
+ "explanation": "Um plano ilimitado permite ao utilizador fazer chamadas, enviar mensagens e usar a internet sem um limite de consumo mensal. A AT&T e a T-Mobile são duas das maiores operadoras nos Estados Unidos e ambas têm opções desse tipo. Contudo, cada empresa define as suas próprias regras, como a velocidade máxima após determinado uso ou a inclusão de serviços adicionais. A comparação ajuda a perceber que, apesar de parecerem iguais, os planos podem ter diferenças importantes.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T02:06:59.691Z"
+}

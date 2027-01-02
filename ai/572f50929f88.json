@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A CISA confirmou que a vulnerabilidade de contorno de autenticação da SonicWall está a ser explorada em ataques."
+  },
+  {
+   "kind": "fact",
+   "text": "A CISA ordenou que as agências federais dos Estados-Unidos assegurem os seus sistemas até quinta-feira."
+  }
+ ],
+ "context": "CISA (Cybersecurity and Infrastructure Security Agency) é a agência federal dos EUA responsável pela segurança cibernética da infraestrutura crítica. SonicWall é uma empresa que fornece equipamentos e soluções de segurança de rede.",
+ "impact": "Pode levar a um reforço da monitorização e da aplicação de patches de segurança em sistemas críticos.",
+ "explanation": "Uma vulnerabilidade de contorno de autenticação permite que alguém contorne o processo de login. A SonicWall já lançou uma correção, mas a CISA verificou que atacantes já a estão a usar. Por isso, a agência pediu a todas as entidades governamentais dos EUA que verifiquem e reforcem a segurança dos seus sistemas até quinta-feira. Assim, tenta-se impedir que os invasores acedam a informações sensíveis.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T07:52:51.609Z"
+}

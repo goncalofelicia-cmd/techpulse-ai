@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Claude oferece uma suite de escritório integrada ao seu chatbot, semelhante ao Google Docs."
+  },
+  {
+   "kind": "claim",
+   "text": "O autor afirma que a integração faz sentido para utilizadores que passam muito tempo com o Claude no trabalho."
+  },
+  {
+   "kind": "claim",
+   "text": "O autor sente que algo “escorregadio” o incomoda ao usar a suite, sugerindo possíveis reservas."
+  }
+ ],
+ "context": "Claude é um modelo de inteligência artificial desenvolvido pela Anthropic, usado como chatbot para gerar texto e responder a perguntas.",
+ "impact": "A disponibilidade de documentos integrados ao chatbot pode levar a uma maior adoção de ferramentas de IA nos ambientes de trabalho, podendo mudar a forma como se criam e partilham documentos.",
+ "explanation": "Claude é um assistente virtual que agora inclui uma aplicação para criar e editar documentos, parecida com o Google Docs. A ideia é que, enquanto conversas com o Claude, possas abrir um documento ao lado e trabalhar nele. O autor acha que isso é prático, mas sente que há algo estranho ao usar a ferramenta. Assim, a novidade combina escrita automática e edição de texto num só local.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29T17:57:10.125Z"
+}

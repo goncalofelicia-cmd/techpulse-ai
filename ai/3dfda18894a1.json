@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Google lançou a rede de rastreamento Find Hub em abril de 2024."
+  },
+  {
+   "kind": "fact",
+   "text": "A rede Find Hub foi lançada três anos depois da AirTag da Apple e mais de dez anos depois do Tile."
+  },
+  {
+   "kind": "fact",
+   "text": "A Google lançou o hardware Pixel Tag cerca de dois anos e meio após o Find Hub."
+  }
+ ],
+ "context": "Smart trackers são pequenos dispositivos que podem ser anexados a objetos para os localizar via sinais de rádio ou Bluetooth, usando uma rede de dispositivos móveis.",
+ "impact": "Pode intensificar a concorrência no mercado de rastreadores, levando a mais opções para utilizadores de Android.",
+ "explanation": "A Google demorou a entrar no mercado de rastreadores. Primeiro criou a rede Find Hub, que permite localizar objetos usando a ligação de vários telemóveis. Depois, lançou o Pixel Tag, um pequeno aparelho que se prende a chaves ou bolsas e pode ser encontrado através da rede. Assim, os utilizadores de Android têm agora um dispositivo próprio para rastrear itens perdidos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T13:00:14.820Z"
+}

@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O serviço de rastreamento de localização da Google permite monitorizar qualquer objecto, mesmo sem rastreador"
+  },
+  {
+   "kind": "fact",
+   "text": "O Gemini pode adicionar rapidamente itens à lista no Google Find Hub"
+  }
+ ],
+ "context": "Google Find Hub é um serviço da Google que permite localizar dispositivos e objectos usando a sua posição geográfica.",
+ "impact": "Pode facilitar a monitorização de objectos sem necessidade de hardware de rastreamento, simplificando a gestão de inventário pessoal.",
+ "explanation": "A Google tem um serviço que usa a localização dos teus dispositivos para saber onde está algo. Mesmo que o objecto não tenha um rastreador, podes criar um ponto de referência no Find Hub. O Gemini, a IA da Google, ajuda a inserir esses itens na lista de forma rápida. Assim, consegues acompanhar a localização de tudo a partir do mesmo ecrã.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T16:54:11.328Z"
+}

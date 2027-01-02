@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O concurso Startup Battlefield da TechCrunch atrai milhares de candidaturas todos os anos"
+  },
+  {
+   "kind": "fact",
+   "text": "Foram seleccionadas 38 startups nos setores de biotecnologia, farmacêutica, saúde e bem-estar"
+  },
+  {
+   "kind": "fact",
+   "text": "Estas startups fazem parte da lista Startup Battlefield 200"
+  },
+  {
+   "kind": "claim",
+   "text": "A TechCrunch indica que cada empresa tem algo especial que a destaca"
+  }
+ ],
+ "context": "TechCrunch é um site de notícias de tecnologia que organiza o Startup Battlefield, um concurso de pitch onde startups apresentam projetos a investidores.",
+ "impact": "A visibilidade no concurso pode ajudar as startups a atrair investimento e acelerar a inovação nos setores de biotecnologia e bem-estar.",
+ "explanation": "O Startup Battlefield é um concurso onde startups apresentam a sua ideia a um painel de investidores. Cada ano a TechCrunch recebe milhares de candidaturas e escolhe um número limitado para competir. Neste ano foram escolhidas 38 empresas nos ramos da biotecnologia, farmacêutica, saúde e bem-estar. A lista integra o conjunto Startup Battlefield 200, que reúne as startups mais promissoras. Ser seleccionada pode dar-lhes maior notoriedade e oportunidades de financiamento.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T20:38:27.504Z"
+}

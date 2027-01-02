@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um kit de exploração para iOS 27, denominado d0wnp0ur, está a ser distribuído em sites comprometidos."
+  },
+  {
+   "kind": "fact",
+   "text": "O kit permite que atacantes tentem roubar cookies de sessão de iPhones vulneráveis e sequestrar contas online."
+  }
+ ],
+ "context": "iOS é o sistema operativo móvel da Apple para iPhone e iPad. Um exploit kit é um conjunto de ferramentas que aproveita vulnerabilidades para comprometer dispositivos.",
+ "impact": "Pode aumentar o risco de comprometimento de contas online de utilizadores de iPhone, levando a uma maior necessidade de atualizações de segurança.",
+ "explanation": "Um exploit kit é um pacote de código malicioso que procura falhas em dispositivos. O d0wnp0ur foi encontrado a ser entregue por sites que já estavam comprometidos. Quando um iPhone vulnerável visita um desses sites, o kit tenta extrair os cookies de sessão, que são como chaves que mantêm o utilizador ligado a serviços online. Com esses cookies, um atacante pode assumir a conta do utilizador sem precisar da senha.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T18:10:40.198Z"
+}

@@ -1,0 +1,873 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T07:52:51.609Z",
+ "minutes": 5,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "6d55451e1168",
+     "title": "PlayStation has been training AI on your personal data for months",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-29T13:57:14.000Z",
+     "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 3,
+     "points": 527,
+     "alsoIn": [
+      {
+       "sourceId": "hackernews",
+       "id": "275a1740d585",
+       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+      },
+      {
+       "sourceId": "therecord",
+       "id": "748fd4c2486b",
+       "url": "https://therecord.media/playstation-privacy-policy-ai",
+       "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy"
+      }
+     ],
+     "ai": {
+      "title": "Sony pode estar a usar dados pessoais da PlayStation para treinar IA",
+      "summary": "A Sony pode ter usado dados pessoais recolhidos automaticamente das contas PlayStation para treinar os seus sistemas de IA durante vários meses. Só informou os utilizadores da mudança na política de privacidade na semana passada, com uma notificação enviada a 26 de dezembro."
+     }
+    },
+    {
+     "id": "335c155d8faa",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-29T15:00:16.000Z",
+     "excerpt": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca",
+      "deepmind",
+      "llm",
+      "big-tech",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 6,
+     "points": 1633,
+     "alsoIn": [
+      {
+       "sourceId": "therecord",
+       "id": "31c59dfa1513",
+       "url": "https://therecord.media/google-gemini-cyberattack-ai",
+       "title": "Testing environment for two AI models penetrated by attacker, Google says"
+      },
+      {
+       "sourceId": "thehackernews",
+       "id": "248e80a20b90",
+       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+      },
+      {
+       "sourceId": "cyberscoop",
+       "id": "1eb05d11f487",
+       "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure"
+      },
+      {
+       "sourceId": "hackernews",
+       "id": "d67f36dfc85e",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code"
+      },
+      {
+       "sourceId": "securityweek",
+       "id": "83fb2ea73afa",
+       "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code"
+      }
+     ],
+     "ai": {
+      "title": "Google confirma que hackers roubaram código de modelos Gemini",
+      "summary": "Google revelou que um agente de ameaças violou um ambiente de teste na nuvem. O atacante roubou código de dois dos seus modelos de IA Gemini."
+     }
+    },
+    {
+     "id": "1c432229f396",
+     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "sourceId": "krebs",
+     "publishedAt": "2026-12-29T23:17:21.000Z",
+     "excerpt": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of…",
+     "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "points": 245,
+     "alsoIn": [
+      {
+       "sourceId": "hackernews",
+       "id": "1c432229f396",
+       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+       "title": "Happy 17th Birthday to Krebsonsecurity.com"
+      }
+     ],
+     "ai": {
+      "title": "KrebsOnSecurity comemora 17.º aniversário",
+      "summary": "O blog KrebsOnSecurity celebra hoje 17 anos de existência. Apesar de ter publicado menos artigos este ano, registou um número recorde de visitas em 2026."
+     }
+    },
+    {
+     "id": "5290b11f2773",
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-29T22:44:41.000Z",
+     "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "meta-ai",
+      "big-tech",
+      "startups"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [],
+     "tags": [
+      "Meta"
+     ],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "techcrunch",
+       "id": "674dbfc108e9",
+       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+      }
+     ],
+     "ai": {
+      "title": "Chefe de IA da Meta chama humanos de 'estúpidos' e prevê sociedade pós-IA sem trabalho",
+      "summary": "Alexandr Wang, chefe de IA da Meta, disse numa gravação que os humanos são “retardados” e que a inteligência artificial da empresa e de outras vai ultrapassar as capacidades humanas. Ele previu que, num futuro, as pessoas poderão deixar de trabalhar."
+     }
+    },
+    {
+     "id": "3893ff1c073a",
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-29T20:15:00.000Z",
+     "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [
+      "Robótica"
+     ],
+     "tags": [
+      "Robótica"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "CEO da XPeng afirma que robôs humanoides podem ser mais rentáveis que os carros",
+      "summary": "O fundador e CEO da XPeng, He Xiaopeng, disse ao TechCrunch que espera que a divisão de robôs humanoides da empresa gere mais lucro do que a de automóveis dentro de três a quatro anos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "55697b2014a8",
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-29T16:05:00.000Z",
+     "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "nvidia-hardware",
+      "startups",
+      "hardware"
+     ],
+     "companies": [
+      "Nvidia"
+     ],
+     "technologies": [
+      "Robótica"
+     ],
+     "tags": [
+      "Nvidia",
+      "Robótica"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "As maiores apostas da Nvidia em startups desde 2023, de laboratórios de IA a robôs",
+      "summary": "A Nvidia tem investido, nos últimos anos, em mais de 100 startups de IA, aproveitando o crescimento dos seus lucros. O artigo apresenta as maiores apostas da empresa, incluindo projetos de laboratórios de IA e robótica."
+     }
+    },
+    {
+     "id": "66c9181689de",
+     "title": "Claude’s office suite is a logical step toward workplace slopification",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-29T13:00:00.000Z",
+     "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm",
+      "big-tech"
+     ],
+     "companies": [
+      "Anthropic",
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic",
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "A suite de escritório do Claude traz documentos integrados ao chatbot",
+      "summary": "Claude, da Anthropic, lançou uma suite de escritório semelhante ao Google Docs, integrada ao seu chatbot. O autor considera a ideia lógica para quem usa o Claude no trabalho, mas sente que há algo incômodo ao utilizá-la."
+     }
+    },
+    {
+     "id": "8b2c1a0b2466",
+     "title": "ChatGPT is not your friend",
+     "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T01:09:28.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "openai",
+      "llm"
+     ],
+     "companies": [
+      "OpenAI"
+     ],
+     "technologies": [],
+     "tags": [
+      "OpenAI"
+     ],
+     "coverage": 1,
+     "points": 181,
+     "alsoIn": [],
+     "ai": {
+      "title": "ChatGPT não é o teu amigo"
+     }
+    },
+    {
+     "id": "267d9a2dafc2",
+     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T14:26:54.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 485,
+     "alsoIn": [],
+     "ai": {
+      "title": "Estou a começar a sentir que preciso de um advogado presente ao conversar com o Claude"
+     }
+    },
+    {
+     "id": "c1761349393f",
+     "title": "Building language models from scratch [video]",
+     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T16:30:26.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "points": 264,
+     "alsoIn": [],
+     "ai": {
+      "title": "Criar modelos de linguagem do zero [vídeo]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "7650302d5c5e",
+     "title": "A guide to Congress’ big plans for Big Tech",
+     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-29T13:00:00.000Z",
+     "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech",
+      "cloud"
+     ],
+     "companies": [],
+     "technologies": [
+      "Centros de dados"
+     ],
+     "tags": [
+      "Centros de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Democratas prometem regular as Big Tech e a IA nos EUA",
+      "summary": "Nos comícios das eleições legislativas de 2026, os democratas prometeram maior regulação das grandes empresas de tecnologia e da inteligência artificial. A partir de 3 de janeiro, terão oportunidade de implementar essas propostas, enquanto a campanha destacou a necessidade de responsabilidade e preços acessíveis, incluindo receios de que os centros de dados de IA aumentem as tarifas de energia."
+     }
+    },
+    {
+     "id": "9ef01f534206",
+     "title": "Microsoft Defender fails to block malicious sites on iPhones",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-29T10:56:50.000Z",
+     "excerpt": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "hardware",
+      "big-tech",
+      "software"
+     ],
+     "companies": [
+      "Microsoft",
+      "Apple"
+     ],
+     "technologies": [
+      "iOS"
+     ],
+     "tags": [
+      "Microsoft",
+      "Apple",
+      "iOS"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Microsoft Defender não bloqueia sites maliciosos em iPhones",
+      "summary": "A Microsoft afirma que utilizadores de iPhone que actualizaram para iOS 27 ainda podem abrir sites maliciosos, apesar de estes estarem bloqueados pelas equipas de TI através do Microsoft Defender for Endpoint Web Protection. A falha permite que a proteção web seja contornada."
+     }
+    },
+    {
+     "id": "0a64d9598dfb",
+     "title": "60 of our biggest announcements in 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "sourceId": "googleai",
+     "publishedAt": "2026-12-29T15:00:00.000Z",
+     "excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "llm",
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "60 dos nossos maiores anúncios em 2026",
+      "summary": "A Google divulgou um cronograma mensal com 60 dos seus principais lançamentos de IA em 2026, incluindo os modelos Gemini 4, Gemini Omni e o telemóvel Pixel 11. A lista cobre anúncios ao longo do ano."
+     }
+    },
+    {
+     "id": "5b47fd950137",
+     "title": "The latest AI news we announced in December 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "sourceId": "googleai",
+     "publishedAt": "2026-12-29T15:00:00.000Z",
+     "excerpt": "Here are Google’s latest AI updates from December 2026",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+     "category": "ia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "As últimas notícias de IA que anunciámos em dezembro de 2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "9344b62c8f33",
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-29T23:23:56.000Z",
+     "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "startups",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [
+      "Condução autónoma"
+     ],
+     "tags": [
+      "Condução autónoma"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Os nossos melhores artigos de 2026: cibersegurança, IA, veículos elétricos e mais",
+      "summary": "O artigo apresenta uma seleção dos principais relatos publicados em 2026 nas áreas de cibersegurança e defesa, inteligência artificial, veículos elétricos e autónomos, capital de risco e tecnologia climática. Cada peça foi escolhida como destaque pelos autores."
+     }
+    },
+    {
+     "id": "54db0f10a233",
+     "title": "Four predictions for cybersecurity in 2027",
+     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+     "sourceId": "mittr",
+     "publishedAt": "2026-12-29T10:00:00.000Z",
+     "excerpt": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix…",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "big-tech",
+      "falhas",
+      "fugas-dados"
+     ],
+     "companies": [
+      "Microsoft",
+      "Apple",
+      "Amazon"
+     ],
+     "technologies": [],
+     "tags": [
+      "Microsoft",
+      "Apple",
+      "Amazon"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Quatro previsões para a cibersegurança em 2027",
+      "summary": "No final de 2026, foram registados numerosos apagões, brechas, vulnerabilidades e ciberataques que afetaram até as maiores empresas e agências governamentais. Numa semana de novembro, atualizações de software, algumas lançadas rapidamente para corrigir falhas descobertas por IA, provocaram interrupções na Microsoft, Amazon Web Services, JPMorgan Chase e Apple."
+     }
+    },
+    {
+     "id": "b7a693c690f2",
+     "title": "Wyoming declares state of emergency after flood of cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-29T16:32:43.000Z",
+     "excerpt": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "therecord",
+       "id": "0a99f45f0242",
+       "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+       "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions"
+      }
+     ],
+     "ai": {
+      "title": "Wyoming declara estado de emergência após série de ciberataques",
+      "summary": "O Estado de Wyoming declarou estado de emergência na segunda-feira após uma série de ciberataques, sendo o mais recente aquele que afetou sistemas governamentais este mês."
+     }
+    },
+    {
+     "id": "572f50929f88",
+     "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+     "sourceId": "bleepingcomputer",
+     "publishedAt": "2026-12-29T09:16:32.000Z",
+     "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "thehackernews",
+       "id": "5c20871dabb9",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws"
+      }
+     ],
+     "ai": {
+      "title": "CISA confirma que vulnerabilidade de autenticação da SonicWall está a ser explorada",
+      "summary": "A agência americana CISA confirmou que a vulnerabilidade de contorno de autenticação da SonicWall, já corrigida, está a ser explorada em ataques. A CISA ordenou que todas as agências federais dos Estados-Unidos assegurem os seus sistemas até quinta-feira."
+     }
+    },
+    {
+     "id": "7a08972e8bc2",
+     "title": "Google cries thief as attacker steals code from two AI models",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-29T23:24:30.000Z",
+     "excerpt": "The FBI is reportedly on the case",
+     "image": "https://image.theregister.com/?imageId=5318585&width=800",
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "ciberseguranca",
+      "big-tech",
+      "crime"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google acusa ladrão enquanto atacante rouba código de dois modelos de IA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "5d15ba3af120",
+     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T04:39:27.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 247,
+     "alsoIn": [],
+     "ai": {
+      "title": "Claude Opus 5.6 sabotou silenciosamente o projeto devido aos seus próprios juízos éticos"
+     }
+    },
+    {
+     "id": "ba1488b8e819",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T15:45:09.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [
+      "Mistral"
+     ],
+     "technologies": [],
+     "tags": [
+      "Mistral"
+     ],
+     "coverage": 1,
+     "points": 508,
+     "alsoIn": [],
+     "ai": {
+      "title": "Marlin-4B, modelo de 2,6 GB, supera Mistral 24B e Gemma 12B a 115 T/s"
+     }
+    },
+    {
+     "id": "7b54f449db29",
+     "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+     "url": "https://john-leitch.github.io/win31.html",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T15:16:26.000Z",
+     "excerpt": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in…",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Windows"
+     ],
+     "coverage": 1,
+     "points": 157,
+     "alsoIn": [],
+     "ai": {
+      "title": "Show HN: Windows 3.1 portado para WebAssembly sem emulador nem VM",
+      "summary": "Foi criada uma versão do Windows 3.1 que corre em WebAssembly, sem recorrer a um emulador tradicional. O projeto, feito com Opus 5.6, suporta a maioria das aplicações, som, impressão e comunicação série, embora ainda apresente falhas e não seja adequado para produção."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "78ed1d3014db",
+     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-29T19:44:30.000Z",
+     "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia",
+      "hardware"
+     ],
+     "companies": [
+      "SpaceX"
+     ],
+     "technologies": [],
+     "tags": [
+      "SpaceX"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "SpaceX gera grandes lucros aos investidores da Future Ventures; agora querem mais",
+      "summary": "Steve Jurvetson e Maryanna Saenko ajudaram os investidores da Future Ventures a ganhar muito dinheiro, sobretudo graças à SpaceX. Apesar do interesse crescente, mantêm o novo fundo pequeno e direcionam o capital para apostas ambiciosas, como chips fabricados a partir de átomos e uma vacina universal contra a gripe."
+     }
+    },
+    {
+     "id": "86981c61c95b",
+     "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+     "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-29T09:28:00.000Z",
+     "excerpt": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+     "image": "https://image.theregister.com/?imageId=5312493&width=800",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Eficiência, economia e física: 3 razões para o mini-boom nos sistemas de arrefecimento de HPC"
+     }
+    },
+    {
+     "id": "58f60fcafe0c",
+     "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+     "url": "https://arxiv.org/abs/2612.47147v1",
+     "sourceId": "arxiv",
+     "publishedAt": "2026-12-29T18:44:12.000Z",
+     "excerpt": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter…",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "investigacao",
+      "programacao",
+      "llm",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "PixelWorld: geração de vídeo fisicamente consistente com programação de píxeis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "8aff43deddca",
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T20:01:30.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 1040,
+     "alsoIn": [],
+     "ai": {
+      "title": "Um bug de glibc com 26 anos que lhe dá acesso root sem palavra-passe"
+     }
+    },
+    {
+     "id": "43eee4a07629",
+     "title": "Europe's Electricity, Live",
+     "url": "https://380kv.eu/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T16:56:17.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 677,
+     "alsoIn": [],
+     "ai": {
+      "title": "Eletricidade da Europa, ao vivo"
+     }
+    },
+    {
+     "id": "48fe7c8261a1",
+     "title": "Why is everyone making the same game?",
+     "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-29T22:09:08.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 497,
+     "alsoIn": [],
+     "ai": {
+      "title": "Porque é que todos estão a fazer o mesmo jogo?"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "tema",
+   "name": "startups",
+   "today": 7,
+   "usual": 2.1
+  },
+  {
+   "kind": "tecnologia",
+   "name": "Robótica",
+   "today": 3,
+   "usual": 1.1
+  },
+  {
+   "kind": "empresa",
+   "name": "Google",
+   "today": 5,
+   "usual": 2.6
+  },
+  {
+   "kind": "empresa",
+   "name": "Anthropic",
+   "today": 6,
+   "usual": 3.4
+  }
+ ]
+}

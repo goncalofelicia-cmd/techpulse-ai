@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A campanha usa imagens roubadas de logótipos para esconder servidores C2."
+  },
+  {
+   "kind": "fact",
+   "text": "O malware P7 infectou milhares de iPhones em mais de 90 países no final de dezembro de 2026."
+  },
+  {
+   "kind": "fact",
+   "text": "O P7 pode roubar palavras-passe, dados de carteiras de criptomoedas e mensagens do WeChat."
+  }
+ ],
+ "context": "C2 (command-and-control) são servidores que controlam e recebem dados de malware. Malware é um software malicioso que executa ações não autorizadas num dispositivo.",
+ "impact": "Pode levar a maior vigilância sobre a segurança dos iPhones e a necessidade de actualizações de proteção.",
+ "explanation": "Um grupo criou um programa malicioso chamado P7 que se disfarça dentro de imagens de logótipos conhecidos. Quando um utilizador abre a imagem no iPhone, o malware instala-se e começa a recolher informações como palavras-passe, dados de carteiras de criptomoedas e mensagens do WeChat. Esses dados são enviados para servidores ocultos nos próprios logótipos. A campanha já atingiu milhares de dispositivos em mais de 90 países no final de dezembro de 2026.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T00:27:24.548Z"
+}

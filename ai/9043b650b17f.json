@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Um movimento utilizou chatbots de IA e impressoras 3D para fabricar brinquedos, adereços e artigos domésticos em casa durante este ano."
+  },
+  {
+   "kind": "claim",
+   "text": "O movimento afirma que a produção caseira pode ser o futuro da fabricação, afastando-se da produção tradicional na China."
+  }
+ ],
+ "context": "Chatbots de IA são programas que conversam com utilizadores usando inteligência artificial. Impressoras 3D criam objetos físicos camada a camada a partir de modelos digitais.",
+ "impact": "Pode descentralizar a produção, reduzir a dependência de fábricas estrangeiras e encurtar as cadeias de abastecimento.",
+ "explanation": "Um grupo de criadores decidiu usar assistentes de inteligência artificial e impressoras 3D para fazer brinquedos, adereços e utensílios domésticos na própria casa. Em vez de encomendar esses itens a fábricas na China, eles os produzem localmente. As impressoras 3D constroem os objetos camada a camada a partir de um modelo digital, enquanto os chatbots ajudam a gerar ou ajustar esses modelos. Desta forma, a produção fica mais próxima do utilizador.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T20:38:27.504Z"
+}

@@ -1,0 +1,31 @@
+{
+ "days": 7,
+ "rising": [],
+ "top": [
+  {
+   "kind": "tema",
+   "name": "falhas",
+   "today": 4,
+   "usual": 2.8,
+   "sources": 2,
+   "articles": [
+    "655de6cb292b",
+    "6f107b622ae4",
+    "aff5ac26cafc",
+    "45a7aa87fa4b"
+   ]
+  },
+  {
+   "kind": "tema",
+   "name": "fugas-dados",
+   "today": 3,
+   "usual": 2.2,
+   "sources": 2,
+   "articles": [
+    "aff5ac26cafc",
+    "37b7c4e7b245",
+    "45a7aa87fa4b"
+   ]
+  }
+ ]
+}

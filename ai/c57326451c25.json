@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A FAA está a pagar à startup de IA para ajudar a desenredar o tráfego aéreo."
+  },
+  {
+   "kind": "fact",
+   "text": "A FAA tem a possibilidade de comprar até 10 % da startup."
+  }
+ ],
+ "context": "FAA (Federal Aviation Administration) é a agência governamental dos Estados-Unidos responsável pela regulação da aviação civil.",
+ "impact": "Esta possível participação pode acelerar a adoção de soluções de IA na gestão do tráfego aéreo, podendo melhorar a eficiência e a segurança.",
+ "explanation": "A FAA, que controla o espaço aéreo dos EUA, contratou uma empresa de inteligência artificial para melhorar a forma como os aviões são coordenados. Agora, a agência está a considerar comprar uma parte da empresa, até 10 % das ações. Se a compra acontecer, a startup terá um cliente muito importante e poderá desenvolver ainda mais as suas ferramentas. Isto pode tornar o controlo do tráfego aéreo mais rápido e seguro.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-01T08:11:34.401Z"
+}

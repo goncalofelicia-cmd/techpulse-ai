@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Laboratórios de IA de ponta alteraram fundamentalmente a descoberta de vulnerabilidades e o trabalho dos defensores."
+  },
+  {
+   "kind": "fact",
+   "text": "O pentesting autónomo passou a ser crítico nas estratégias de segurança empresarial."
+  },
+  {
+   "kind": "fact",
+   "text": "Testes de penetração anuais ou trimestrais não conseguem acompanhar o ritmo de novas atualizações de aplicações e mudanças de infraestrutura."
+  }
+ ],
+ "context": "Pentesting (teste de penetração) consiste em avaliar a segurança de sistemas tentando explorar vulnerabilidades, simulando ataques reais.",
+ "impact": "Esta tendência pode levar as empresas a adotarem mais ferramentas de teste automatizadas baseadas em IA, reduzindo a dependência de avaliações manuais frequentes.",
+ "explanation": "A IA está a mudar a forma como são encontradas falhas de segurança, tornando o processo mais rápido. Por isso, as empresas estão a usar testes de penetração que funcionam sozinhos, sem intervenção humana constante. Estes testes autónomos ajudam a identificar problemas antes que sejam explorados por atacantes. Como os sistemas são atualizados com frequência, os testes tradicionais feitos apenas algumas vezes por ano já não são suficientes.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T00:41:08.855Z"
+}

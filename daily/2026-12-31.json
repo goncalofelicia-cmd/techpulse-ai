@@ -1,0 +1,683 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T07:55:59.061Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "49c312667cd9",
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T18:09:34.000Z",
+     "excerpt": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm",
+      "ciencia",
+      "software"
+     ],
+     "companies": [
+      "Anthropic",
+      "SpaceX",
+      "xAI"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic",
+      "SpaceX",
+      "xAI"
+     ],
+     "coverage": 1,
+     "points": 428,
+     "alsoIn": [],
+     "ai": {
+      "title": "SpaceX usou IA da Anthropic para treinar o Grok",
+      "summary": "A SpaceX utilizou a inteligência artificial da Anthropic para treinar o modelo Grok. A informação foi divulgada nos meios de comunicação."
+     }
+    },
+    {
+     "id": "c9994b9250a6",
+     "title": "Request Your Claude Data",
+     "url": "https://declauding.org/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T04:22:03.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 242,
+     "alsoIn": [],
+     "ai": {
+      "title": "Solicitar os teus dados do Claude"
+     }
+    },
+    {
+     "id": "c6b54fbaf2c4",
+     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-31T01:14:32.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "ciberseguranca",
+      "malware"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 466,
+     "alsoIn": [],
+     "ai": {
+      "title": "A Anthropic substituiu o spyware Umber Finch por outro: Glistening Summit"
+     }
+    },
+    {
+     "id": "baa8130d8f5e",
+     "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+     "sourceId": "therecord",
+     "publishedAt": "2026-12-30T22:00:00.000Z",
+     "excerpt": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 2,
+     "alsoIn": [
+      {
+       "sourceId": "cyberscoop",
+       "id": "63064ea8e671",
+       "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+       "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn"
+      }
+     ],
+     "ai": {
+      "title": "Agências de segurança alertam para quatro algoritmos criptográficos vulneráveis",
+      "summary": "A NSA e outras agências de segurança emitiram um aviso sobre quatro algoritmos criptográficos considerados vulneráveis. Recomendaram que as organizações os substituam por alternativas de segurança superior, baseadas em criptografia pós-quantum."
+     }
+    },
+    {
+     "id": "b612e2aaf432",
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T16:50:14.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Windows"
+     ],
+     "tags": [
+      "Windows"
+     ],
+     "coverage": 1,
+     "points": 1095,
+     "alsoIn": [],
+     "ai": {
+      "title": "Ladybird está agora disponível para Windows"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "2621724d6d3f",
+     "title": "How LLMs work, an intuitive and visual guide",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T16:38:29.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "points": 955,
+     "alsoIn": [],
+     "ai": {
+      "title": "Como funcionam os LLMs, um guia intuitivo e visual"
+     }
+    },
+    {
+     "id": "d415fc49f808",
+     "title": "How to get the AI pop-ups in your Google Docs to go away",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-30T15:27:00.000Z",
+     "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "big-tech",
+      "llm"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Como fazer desaparecer os pop-ups de IA nos teus Google Docs"
+     }
+    },
+    {
+     "id": "9821530a95ee",
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-30T13:00:00.000Z",
+     "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "nvidia-hardware",
+      "hardware",
+      "cloud"
+     ],
+     "companies": [
+      "Nvidia"
+     ],
+     "technologies": [],
+     "tags": [
+      "Nvidia"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Nvidia financiou a explosão de empresas de IA e pode deixá-las à deriva",
+      "summary": "Neoclouds são empresas que compram chips Nvidia e alugam capacidade de cálculo a quem desenvolve modelos de IA. Nvidia investiu em várias neoclouds, como CoreWeave e Lambda, e o sector pode enfrentar um 2027 turbulento."
+     }
+    },
+    {
+     "id": "089318e13b4f",
+     "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+     "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-30T14:00:00.000Z",
+     "excerpt": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "SwitchBot lança Art Frame de segunda geração com ecrã E Ink a cores",
+      "summary": "A SwitchBot lançou a segunda geração do Art Frame, que usa um ecrã E Ink a cores. O autor, que nunca gostou das cores suaves dos ecrãs E Ink, afirma que, após usar o novo dispositivo, está a mudar de opinião, destacando a vivacidade das imagens."
+     }
+    },
+    {
+     "id": "6536d1f5fb0a",
+     "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+     "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-30T11:59:00.000Z",
+     "excerpt": "Open source database community takes cues from PostgreSQL as it courts developers",
+     "image": "https://image.theregister.com/?imageId=5317053&width=800",
+     "category": "ia",
+     "subcategories": [
+      "programacao"
+     ],
+     "companies": [],
+     "technologies": [
+      "Código aberto",
+      "Bases de dados"
+     ],
+     "tags": [
+      "Código aberto",
+      "Bases de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "MariaDB aceita contribuições assistidas por IA, mas quer humanos responsáveis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "76c0dd563cf0",
+     "title": "Bringing old OSes back to life on modern hardware",
+     "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+     "sourceId": "theregister",
+     "publishedAt": "2026-12-30T20:01:59.000Z",
+     "excerpt": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
+     "image": "https://image.theregister.com/?imageId=5318640&width=800",
+     "category": "tecnologia",
+     "subcategories": [
+      "hardware",
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "Linux",
+      "Windows"
+     ],
+     "tags": [
+      "Apple",
+      "Linux",
+      "Windows"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Repor sistemas operativos antigos em hardware moderno"
+     }
+    },
+    {
+     "id": "6a52fa906d2c",
+     "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+     "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-30T10:30:00.000Z",
+     "excerpt": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+     "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/master/pass/3.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech",
+      "software"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Esta alternativa ao Google Earth para Mac é totalmente gratuita"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "928245ecb2eb",
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-31T01:14:13.000Z",
+     "excerpt": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "programacao"
+     ],
+     "companies": [],
+     "technologies": [
+      "Agentes de IA"
+     ],
+     "tags": [
+      "Agentes de IA"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Hackers assistidos por IA abusaram da API de tickets do HaloPSA antes da divulgação do Halo2Shell",
+      "summary": "Uma operação assistida por IA abusou da funcionalidade anónima de criação de tickets da API do HaloPSA em 3 de dezembro de 2026, 24 dias antes de a vulnerabilidade Halo2Shell ser tornada pública. A atividade utilizou o agente de IA chamado Numa, que analistas acreditam ter sido controlado por um operador de língua russa para comprometer sites."
+     }
+    },
+    {
+     "id": "040b37c7df04",
+     "title": "The year AI hacked it all",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-30T12:00:00.000Z",
+     "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "2026: o ano em que a IA foi alvo de ataques",
+      "summary": "Em 2026, foram registados numerosos incidentes de segurança envolvendo inteligência artificial, com novas revelações a surgir quase todas as semanas. O artigo destaca que o ano ficou marcado por falhas e por esforços de especialistas para as conter."
+     }
+    },
+    {
+     "id": "1f9dbd873b93",
+     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+     "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-30T11:42:48.000Z",
+     "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "big-tech",
+      "malware"
+     ],
+     "companies": [
+      "Anthropic",
+      "Google"
+     ],
+     "technologies": [
+      "Criptomoedas"
+     ],
+     "tags": [
+      "Anthropic",
+      "Google",
+      "Criptomoedas"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Novo malware macOS RPG Stealer finge atualização do Chrome para roubar senhas e sessões",
+      "summary": "Investigadores de cibersegurança revelaram o RPG Stealer, um malware para macOS que se apresenta como atualização do Google Chrome. O programa pode recolher palavras-passe do navegador, dados de carteiras de criptomoedas e credenciais de ferramentas de programação assistida por IA."
+     }
+    },
+    {
+     "id": "488180969009",
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-30T07:57:59.000Z",
+     "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "hardware",
+      "malware"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "Criptomoedas"
+     ],
+     "tags": [
+      "Apple",
+      "Criptomoedas"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Milhares de iPhones infectados com malware que lê endereços C2 escondidos em logótipos",
+      "summary": "Foi detectada uma campanha activa que usa imagens roubadas de logótipos conhecidos para ocultar os servidores de comando e controlo de um roubo de dados chamado P7. O malware já infectou milhares de iPhones em mais de 90 países no final de dezembro de 2026, roubando palavras-passe, dados de carteiras de criptomoedas e mensagens do WeChat."
+     }
+    },
+    {
+     "id": "d5dcffe004b1",
+     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-31T02:17:50.000Z",
+     "excerpt": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "NIST descontinua P-256 e Ed25519 e recomenda migração antes de 2027",
+      "summary": "O NIST dos EUA descontinuou os algoritmos de assinatura P-256 e Ed25519, proibindo a sua utilização em novas assinaturas digitais e estabelecimento de chaves a partir de 31 de dezembro de 2027. A decisão adianta em oito anos o prazo inicialmente previsto em outubro."
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "7c9b05258624",
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-30T11:00:48.000Z",
+     "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "big-tech",
+      "software"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Google elimina funcionalidade Camera Coach dos smartphones Pixel 10 e 11",
+      "summary": "A Google anunciou que vai remover a funcionalidade Camera Coach, lançada no Pixel 10 no ano passado, dos dispositivos Pixel 10 e Pixel 11. A remoção será automática a partir de 31 de janeiro, segundo e-mail enviado aos utilizadores."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "ff3f8826e91c",
+     "title": "The EPA won’t pull the plug on its online archive just yet",
+     "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-30T22:59:07.000Z",
+     "excerpt": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "EPA decide manter arquivo online por enquanto",
+      "summary": "A EPA tinha previsto fechar o seu arquivo web pesquisável até 31 de dezembro, mas agora anunciou que vai mantê-lo ativo por enquanto. O repositório contém dezenas de milhares de registos históricos e foi defendido por grupos de saúde e ambiente que dependem dele."
+     }
+    },
+    {
+     "id": "09f65d280ed4",
+     "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T22:10:02.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 201,
+     "alsoIn": [],
+     "ai": {
+      "title": "Declaração conjunta de seguimento do USG sobre criptografia pós-quântica"
+     }
+    },
+    {
+     "id": "5619e7744d2c",
+     "title": "Job titles of the future: Neural implant trainer",
+     "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+     "sourceId": "mittr",
+     "publishedAt": "2026-12-30T10:00:00.000Z",
+     "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor…",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Treinador de implantes neurais: um cargo do futuro",
+      "summary": "Em 2023, Nicholas Card começou a primeira de 84 sessões de treino com o ativista climático Casey Harrell, que tem esclerose lateral amiotrófica (ALS) e fala gravemente comprometida. Dias antes, cirurgiões implantaram quatro microeletrodos no córtex motor da fala de Harrell. O programa ilustra o surgimento de um novo cargo, o de treinador de implantes neurais."
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "b3d738b4e099",
+     "title": "NIST – Cryptographic Algorithm Transitions",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T22:47:32.000Z",
+     "excerpt": "https://www.reuters.com/business/finance/after-weeks-specula...",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 528,
+     "alsoIn": [],
+     "ai": {
+      "title": "NIST – Transições de algoritmos criptográficos"
+     }
+    },
+    {
+     "id": "6396aec831b3",
+     "title": "Shrooms.md – recreational drugs for your agent",
+     "url": "https://github.com/xraymemory/shrooms.md",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T16:34:35.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 518,
+     "alsoIn": [],
+     "ai": {
+      "title": "Shrooms.md – drogas recreativas para o teu agente"
+     }
+    },
+    {
+     "id": "df0751f97066",
+     "title": "Embracing USB-C",
+     "url": "https://chuck.is/usb-c/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-30T17:21:28.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 403,
+     "alsoIn": [],
+     "ai": {
+      "title": "Adotar o USB-C"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "tema",
+   "name": "malware",
+   "today": 5,
+   "usual": 2.3
+  },
+  {
+   "kind": "tecnologia",
+   "name": "Windows",
+   "today": 4,
+   "usual": 2.3
+  },
+  {
+   "kind": "empresa",
+   "name": "Google",
+   "today": 4,
+   "usual": 2.4
+  }
+ ]
+}

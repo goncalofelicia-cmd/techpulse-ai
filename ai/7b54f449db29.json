@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O Windows 3.1 foi portado para WebAssembly."
+  },
+  {
+   "kind": "fact",
+   "text": "O port utiliza a ferramenta Opus 5.6 e permite que aplicações, som, impressão e comunicação série funcionem em grande parte."
+  },
+  {
+   "kind": "fact",
+   "text": "O autor recomenda que não se use a versão em ambientes de produção, pois ainda tem imperfeições."
+  }
+ ],
+ "context": "",
+ "impact": "Esta demonstração pode inspirar mais projetos de preservação de software antigo ou de jogos retro ao usar WebAssembly, mostrando que sistemas legados podem ser executados directamente no navegador.",
+ "explanation": "Um programador converteu o antigo Windows 3.1 para que corra dentro de um navegador web. Em vez de usar um emulador que imita o hardware, o código foi transformado em WebAssembly, que o navegador entende directamente. Assim, é possível abrir aplicações antigas, ouvir sons, imprimir ou usar portas seriais, embora ainda ocorram alguns erros. Não é recomendado para uso sério, mas serve para brincar, por exemplo, a jogar paciência.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-30T07:52:51.609Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Anthropic foi alvo de um ciberataque semelhante ao incidente da Google."
+  },
+  {
+   "kind": "fact",
+   "text": "A Google detectou e bloqueou a tentativa de violação dos seus sistemas."
+  },
+  {
+   "kind": "claim",
+   "text": "Segundo a Reuters, não há evidências de impacto material nem de comprometimento de código-fonte ou dados de clientes."
+  }
+ ],
+ "context": "Anthropic é uma empresa de inteligência artificial que desenvolve modelos de linguagem avançados. Gemini 4 é um modelo de IA criado pela Google.",
+ "impact": "Pode aumentar a preocupação das empresas de IA quanto à segurança dos seus sistemas e incentivar reforços nas defesas cibernéticas.",
+ "explanation": "Um grupo tentou invadir os sistemas da Anthropic, mas a tentativa falhou. A Google já tinha enfrentado um ataque parecido e conseguiu bloquear a intrusão. Até agora, não se sabe de nenhum código ou informação de clientes roubada. O incidente mostra que as empresas de IA estão a ser alvos de ataques cibernéticos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T17:52:26.997Z"
+}

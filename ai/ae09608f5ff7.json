@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Os investigadores descobriram uma nova geração do backdoor BLINDINGCAN usada pelo Lazarus Group, associado à Coreia do Norte"
+  },
+  {
+   "kind": "fact",
+   "text": "O backdoor foi direcionado a um equipamento em Japão em novembro de 2026"
+  },
+  {
+   "kind": "fact",
+   "text": "A nova versão mantém o conjunto de comandos, mas o código foi reescrito e utiliza X25519, ChaCha20 e LZMA"
+  }
+ ],
+ "context": "Backdoor é um tipo de software malicioso que permite acesso remoto não autorizado a um sistema. Lazarus Group, também conhecido como Hidden Cobra, é um grupo de hackers associado ao governo da Coreia do Norte.",
+ "impact": "Pode comprometer palavras-passe guardadas nos navegadores Chrome e Edge, forçando fornecedores a reforçar as medidas de encriptação e deteção de malware.",
+ "explanation": "Um grupo de hackers ligado à Coreia do Norte, o Lazarus, usou um programa chamado BLINDINGCAN para tentar aceder a um computador no Japão. Este programa funciona como uma porta secreta que permite controlar o equipamento à distância. A versão mais recente foi escrita novamente e utiliza técnicas avançadas de encriptação e compressão para proteger as comunicações do atacante.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-25T11:29:16.565Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A FCC anunciou a proibição retroactiva de produtos de nove empresas que operam como “DJI white-label”."
+  },
+  {
+   "kind": "fact",
+   "text": "Os produtos incluídos abrangem câmaras Xtra e drones Skyrover."
+  },
+  {
+   "kind": "fact",
+   "text": "As empresas e os retalhistas têm 60 dias para ajustar-se à nova regra."
+  }
+ ],
+ "context": "A FCC (Federal Communications Commission) é a agência reguladora dos Estados Unidos responsável por supervisionar as comunicações por rádio, televisão, satélite e cabo.",
+ "impact": "A medida pode limitar a disponibilidade de drones e câmaras de marcas chinesas no mercado dos EUA e forçar os fabricantes a rever os processos de certificação.",
+ "explanation": "A FCC controla o uso de frequências de rádio nos Estados Unidos. Decidiu que produtos de nove empresas que vendem equipamentos sob a marca DJI, como câmaras Xtra e drones Skyrover, deixam de ser permitidos, mesmo que já tivessem sido aprovados antes. As empresas têm 60 dias para retirar ou adaptar esses produtos. A ação visa garantir que os dispositivos cumpram as normas de comunicação e segurança.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T10:56:39.378Z"
+}

@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Huxley afirma que há um homicídio potencial numa quinta e que três suspeitos ainda se encontram no local."
+  },
+  {
+   "kind": "claim",
+   "text": "Huxley diz a Cu que o ar fresco lhe será benéfico."
+  },
+  {
+   "kind": "fact",
+   "text": "Huxley assina a mensagem enquanto menciona a sua filha e um hábito."
+  }
+ ],
+ "context": "",
+ "impact": "",
+ "explanation": "O excerto descreve uma cena em que Huxley comunica, por um ecrã, a existência de um possível homicídio numa quinta. Informa que três suspeitos permanecem no local e tenta convencer Cu de que respirar ar fresco será útil. Também menciona que assina a mensagem ao mesmo tempo, talvez para agradar ou por hábito relacionado com a sua filha.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2027-01-02T07:41:59.305Z"
+}

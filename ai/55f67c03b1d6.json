@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "O concurso Startup Battlefield da TechCrunch atrai milhares de candidaturas todos os anos"
+  },
+  {
+   "kind": "fact",
+   "text": "Foram seleccionadas 17 startups nas áreas de automóvel, transporte e espaço para o Startup Battlefield 200"
+  },
+  {
+   "kind": "fact",
+   "text": "Cada startup da lista inclui uma nota que explica o que a torna especial"
+  }
+ ],
+ "context": "TechCrunch é um site de notícias de tecnologia que organiza o Startup Battlefield, um concurso de pitch onde startups apresentam os seus projetos a investidores. Um pitch é uma apresentação curta para convencer investidores a apoiar a empresa.",
+ "impact": "A divulgação das startups pode atrair investimento e acelerar a adoção de novas tecnologias nos sectores automóvel, transporte e espacial.",
+ "explanation": "O Startup Battlefield é um concurso onde empresas novas apresentam a sua ideia a um painel de juízes e investidores. Cada equipa tem poucos minutos para explicar o que faz e porque vale a pena apoiar. A TechCrunch publica a lista das empresas que foram escolhidas para a fase final, neste caso 17 startups nas áreas de automóvel, transporte e espaço. Junto a cada nome há uma breve descrição que indica o que torna a startup especial.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T22:46:22.415Z"
+}

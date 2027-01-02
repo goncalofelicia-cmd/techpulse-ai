@@ -1,0 +1,25 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A falha no kernel Linux, denominada BunkerBuster (CVE-2026-157642), permite que tráfego IPv6 contorne regras de firewall e chegue a um serviço SSH bloqueado."
+  },
+  {
+   "kind": "fact",
+   "text": "A vulnerabilidade foi demonstrada pelos investigadores da Ikotas Labs."
+  },
+  {
+   "kind": "claim",
+   "text": "A Ikotas Labs afirma que a falha requer uma correção separada da que foi lançada este mês para outro bypass IPv6."
+  },
+  {
+   "kind": "fact",
+   "text": "Até ao momento, a falha ainda não foi corrigida."
+  }
+ ],
+ "context": "Linux kernel é o núcleo do sistema operativo Linux, que controla o hardware e os recursos do sistema. IPv6 é a versão mais recente do protocolo de Internet, que utiliza endereços mais longos que o IPv4.",
+ "impact": "A vulnerabilidade pode permitir que atacantes contornem firewalls e acedam a serviços protegidos, comprometendo a segurança de servidores que utilizam IPv6.",
+ "explanation": "Um kernel é o coração do sistema operativo que liga o software ao hardware. Um firewall filtra o tráfego de rede segundo regras definidas. Nesta falha, o kernel permite que pacotes IPv6 contornem essas regras e cheguem ao serviço SSH, que normalmente estaria bloqueado. Os investigadores mostraram o problema ao conectar-se ao SSH a partir da internet pública.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-31T07:55:59.061Z"
+}

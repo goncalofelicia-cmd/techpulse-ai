@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Michael Dunne é filho do famoso espião automóvel Jim Dunne"
+  },
+  {
+   "kind": "fact",
+   "text": "Cresceu em Detroit a conduzir o carro de fuga do pai enquanto caçava protótipos camuflados"
+  },
+  {
+   "kind": "fact",
+   "text": "Estudou línguas chinesas na universidade e mudou-se para a China"
+  }
+ ],
+ "context": "EV (electric vehicle) é um veículo que funciona com energia elétrica armazenada em baterias, em vez de usar combustíveis fósseis. Popular Mechanics é uma revista que publica artigos sobre tecnologia e automóveis.",
+ "impact": "",
+ "explanation": "Michael Dunne é um jornalista que conhece bem o mundo dos automóveis porque cresceu ao lado do pai, Jim Dunne, que era conhecido por descobrir protótipos secretos de carros. Quando era jovem, ajudava o pai a seguir veículos camuflados nas ruas de Detroit. Mais tarde estudou chinês e decidiu viver na China para observar de perto a indústria automóvel desse país. A sua experiência permite-lhe oferecer uma visão detalhada das mudanças que ocorrem no sector dos veículos elétricos.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T14:29:57.140Z"
+}

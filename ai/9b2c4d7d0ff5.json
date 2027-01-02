@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Coinbase confirmou que a exploração ocorreu no dia de Natal."
+  },
+  {
+   "kind": "fact",
+   "text": "A vulnerabilidade permitiu a retirada de mais de 86 milhões de dólares em criptomoedas da empresa."
+  }
+ ],
+ "context": "Coinbase é uma plataforma de troca de criptomoedas que permite comprar, vender e armazenar ativos digitais.",
+ "impact": "Pode levar a reforço das medidas de segurança nas plataformas de criptomoedas e a maior vigilância regulatória.",
+ "explanation": "Uma exchange de criptomoedas funciona como um banco digital onde se podem comprar e vender moedas digitais. Uma vulnerabilidade é um ponto fraco no software que pode ser usado por hackers. No Natal, criminosos aproveitaram esse ponto fraco na Coinbase para transferir fundos. As retiradas somaram mais de 86 milhões de dólares, o que levou a empresa a confirmar o incidente.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-26T18:03:55.572Z"
+}

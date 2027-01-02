@@ -1,0 +1,709 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T10:56:39.378Z",
+ "minutes": 4,
+ "sections": [
+  {
+   "id": "top",
+   "articles": [
+    {
+     "id": "3fd423ca29c1",
+     "title": "You’ll Need to Update Your Phone More Often Now",
+     "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T10:00:00.000Z",
+     "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+     "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "big-tech"
+     ],
+     "companies": [
+      "Google",
+      "Apple"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google",
+      "Apple"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Terá de atualizar o telemóvel com mais frequência",
+      "summary": "Ferramentas de IA estão a acelerar a descoberta de vulnerabilidades em sistemas operativos móveis, levando a Apple, Google e outros a mudarem a forma como lançam actualizações. Como consequência, os utilizadores podem ter de atualizar os seus telemóveis com mais frequência, o que pode ser mais irritante."
+     }
+    },
+    {
+     "id": "e06f5204c3ed",
+     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+     "url": "https://github.com/daedlock/hyperbox",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T20:26:59.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [
+      "Linux",
+      "Windows"
+     ],
+     "tags": [
+      "Linux",
+      "Windows"
+     ],
+     "coverage": 1,
+     "points": 186,
+     "alsoIn": [],
+     "ai": {
+      "title": "Daedlock/hyperbox: cliente de e-mail hiper-rápido. Linux, macOS e Windows"
+     }
+    },
+    {
+     "id": "ed76c0b96ecd",
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T19:58:31.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 386,
+     "alsoIn": [],
+     "ai": {
+      "title": "Funcionário da Anthropic confirma a paranoia do Opus 5.6 sobre regras e limites"
+     }
+    },
+    {
+     "id": "c95cdd6caf15",
+     "title": "Evil Attractor States in LLMs",
+     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T23:17:07.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "points": 202,
+     "alsoIn": [],
+     "ai": {
+      "title": "Estados de atrator malévolos em LLMs"
+     }
+    },
+    {
+     "id": "c61199643eed",
+     "title": "Found a backdoor on my NixOS laptop",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T14:59:10.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "hardware",
+      "ciberseguranca",
+      "malware"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 606,
+     "alsoIn": [],
+     "ai": {
+      "title": "Encontrada backdoor no meu portátil NixOS"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "articles": [
+    {
+     "id": "fa6de52358d4",
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T10:30:00.000Z",
+     "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+     "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "llm",
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [],
+     "tags": [
+      "Google"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Os Google Gemini AI Gems estão a tornar-se competências—e são gratuitos para todos utilizarem"
+     }
+    },
+    {
+     "id": "d7a12fe7d65c",
+     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T06:21:09.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "llm"
+     ],
+     "companies": [],
+     "technologies": [
+      "Modelos de linguagem"
+     ],
+     "tags": [
+      "Modelos de linguagem"
+     ],
+     "coverage": 1,
+     "points": 59,
+     "alsoIn": [],
+     "ai": {
+      "title": "Abandono de conselhos médicos seguros por LLMs perante a resistência dos pacientes"
+     }
+    },
+    {
+     "id": "c29ce0efef08",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "sourceId": "techcrunch",
+     "publishedAt": "2026-12-25T23:25:29.000Z",
+     "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "image": null,
+     "category": "ia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "2026 foi o ano em que o abandono de ritmo na IA se tornou comum",
+      "summary": "Em 2026, investigadores de IA começaram a abandonar projetos por temer que o desenvolvimento ultrapassasse a segurança. Esta atitude tem impulsionado um movimento regulatório que pode mudar a corrida rumo à superinteligência a partir de 2027."
+     }
+    },
+    {
+     "id": "9148e31342dd",
+     "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+     "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T17:35:19.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "deepmind",
+      "nvidia-hardware",
+      "cloud",
+      "big-tech"
+     ],
+     "companies": [
+      "Google"
+     ],
+     "technologies": [
+      "Centros de dados"
+     ],
+     "tags": [
+      "Google",
+      "Centros de dados"
+     ],
+     "coverage": 1,
+     "points": 48,
+     "alsoIn": [],
+     "ai": {
+      "title": "Como o Google constrói uma plataforma de IA para a cadeia de abastecimento de centros de dados com ADK e MCP"
+     }
+    },
+    {
+     "id": "16fc53a67e13",
+     "title": "Bash is the only tool a coding agent needs",
+     "url": "https://ytimesy.com/blog/bash-only",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-26T00:25:10.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "agentes"
+     ],
+     "companies": [],
+     "technologies": [
+      "Agentes de IA"
+     ],
+     "tags": [
+      "Agentes de IA"
+     ],
+     "coverage": 1,
+     "points": 60,
+     "alsoIn": [],
+     "ai": {
+      "title": "Bash é a única ferramenta de que um agente de codificação precisa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-tech",
+   "articles": [
+    {
+     "id": "641de61ab585",
+     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+     "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+     "sourceId": "verge",
+     "publishedAt": "2026-12-25T13:00:00.000Z",
+     "excerpt": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "category": "tecnologia",
+     "subcategories": [
+      "big-tech"
+     ],
+     "companies": [
+      "Meta"
+     ],
+     "technologies": [],
+     "tags": [
+      "Meta"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Experimentei o Negroni de $300 de Adam Mosseri e, infelizmente, é muito bom",
+      "summary": "O chefe do Instagram, Adam Mosseri, partilhou nos Stories da plataforma uma receita de Negroni que custava cerca de 300 dólares. O autor do artigo experimentou a bebida e descreveu-a como muito boa."
+     }
+    },
+    {
+     "id": "e97b49909ef7",
+     "title": "Folding Phones Finally Broke Through in 2026",
+     "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-25T11:00:00.000Z",
+     "excerpt": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+     "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "software",
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [
+      "Android"
+     ],
+     "tags": [
+      "Apple",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Telefones dobráveis finalmente ganharam tração em 2026"
+     }
+    },
+    {
+     "id": "3806abbfee0d",
+     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+     "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-25T12:00:00.000Z",
+     "excerpt": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+     "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "hardware",
+      "big-tech"
+     ],
+     "companies": [
+      "Apple"
+     ],
+     "technologies": [],
+     "tags": [
+      "Apple"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "4 dicas para aproveitar ao máximo o teu novo MacBook Pro OLED com ecrã tátil",
+      "summary": "A Apple lançou o seu primeiro portátil com ecrã tátil OLED, o MacBook Pro. O dispositivo permite personalizar o funcionamento ao gosto do utilizador e até alterar o brilho do logótipo da Apple na tampa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciberseguranca",
+   "articles": [
+    {
+     "id": "ea32e068b242",
+     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+     "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+     "sourceId": "securityweek",
+     "publishedAt": "2026-12-25T12:33:46.000Z",
+     "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "software",
+      "ciencia",
+      "falhas",
+      "malware",
+      "estados"
+     ],
+     "companies": [],
+     "technologies": [
+      "Windows",
+      "Android"
+     ],
+     "tags": [
+      "Windows",
+      "Android"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Outras notícias: pesquisa quântica da RSA, empresas de energia polacas hackeadas, falha SMB do Windows sem correções",
+      "summary": "Foram relatados três incidentes: um ciber-ataque ao USPS, espionagem chinesa dirigida à publicação The Intercept e o botnet MOTT.ADB a visar dispositivos Android."
+     }
+    },
+    {
+     "id": "b9394972bca7",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-26T08:47:44.000Z",
+     "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "fugas-dados"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Nexi revela violação que expôs dados de cartão em cerca de 42 000 transações",
+      "summary": "O grupo italiano de pagamentos Nexi detectou, a 10 de dezembro de 2026, acesso não autorizado aos seus sistemas. Os atacantes recolheram dados de transações de pagamento de um número limitado de clientes, incluindo detalhes de cartões e, em alguns casos, os CVVs."
+     }
+    },
+    {
+     "id": "90da9cebf1c7",
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-26T06:46:11.000Z",
+     "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "malware"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Skimmer WebRTC pode ter roubado dados de cartão de mais de 32 mil clientes da Supré",
+      "summary": "A Supré, retalhista de moda da Austrália, revelou que mais de 32 000 clientes podem ter tido os seus dados de cartão de crédito comprometidos por um skimmer WebRTC. O código malicioso esteve ativo na página de checkout entre 10 de novembro e 24 de dezembro de 2026."
+     }
+    },
+    {
+     "id": "89c144aa7398",
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-25T17:19:21.000Z",
+     "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [
+      "Criptomoedas"
+     ],
+     "tags": [
+      "Criptomoedas"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Hackers exploram falha no processamento de depósitos da Coinbase e roubam fundos da empresa",
+      "summary": "Hackers exploraram uma falha no processamento de depósitos da Coinbase e roubaram um pequeno montante de dinheiro da própria empresa. A Coinbase afirmou que a vulnerabilidade já foi corrigida, que não houve acesso aos seus sistemas ou contas e que os fundos dos clientes não foram afetados."
+     }
+    },
+    {
+     "id": "e0673355fb32",
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "sourceId": "thehackernews",
+     "publishedAt": "2026-12-25T15:53:47.000Z",
+     "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciberseguranca",
+      "programacao",
+      "falhas"
+     ],
+     "companies": [],
+     "technologies": [
+      "Bases de dados"
+     ],
+     "tags": [
+      "Bases de dados"
+     ],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Adminer corrige falha crítica de execução remota antes de autenticação; imagem Docker oficial ainda vulnerável",
+      "summary": "A ferramenta de gestão de bases de dados Adminer lançou a versão 6.3.4 para corrigir uma falha crítica que permitia a execução de código no servidor web por utilizadores não autenticados através da página de login. O defeito, que afeta o código de ligação ao PostgreSQL, recebeu pontuação 9,8/10 na advisory publicada hoje. Contudo, a imagem oficial do Docker continua a incluir a versão vulnerável."
+     }
+    }
+   ]
+  },
+  {
+   "id": "novidades",
+   "articles": [
+    {
+     "id": "bf040d48f229",
+     "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+     "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T16:13:28.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "ia",
+     "subcategories": [
+      "anthropic",
+      "llm"
+     ],
+     "companies": [
+      "Anthropic"
+     ],
+     "technologies": [],
+     "tags": [
+      "Anthropic"
+     ],
+     "coverage": 1,
+     "points": 20,
+     "alsoIn": [],
+     "ai": {
+      "title": "Claude Opus 5.6 cria uma demonstração synthwave para threejs, C64, 286 e Atari STE"
+     }
+    },
+    {
+     "id": "1b489e07c50c",
+     "title": "KFC Japan breach exposes up to 17.45M app accounts",
+     "url": "https://japan.kfc.co.jp/news_release/8208",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T11:12:12.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "software"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 202,
+     "alsoIn": [],
+     "ai": {
+      "title": "Vazamento da KFC Japão expõe até 17,45 milhões de contas de aplicação"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "articles": [
+    {
+     "id": "df2ad754c7c4",
+     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+     "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+     "sourceId": "wired",
+     "publishedAt": "2026-12-26T10:30:00.000Z",
+     "excerpt": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+     "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "alsoIn": [],
+     "ai": {
+      "title": "Ela ajudou a reduzir a mortalidade materna em Uganda, mas o clima mudou",
+      "summary": "Rachel Zaslow tem treinado parteiras em regiões remotas da África Oriental durante duas décadas, reduzindo a mortalidade materna em Uganda. Contudo, o aumento das temperaturas está a tornar a gravidez e a vida dos recém-nascidos mais perigosa."
+     }
+    },
+    {
+     "id": "679d2d2898ab",
+     "title": "World's largest telescope dome perform its first half-turn",
+     "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T17:57:49.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 131,
+     "alsoIn": [],
+     "ai": {
+      "title": "A maior cúpula de telescópio do mundo realiza a sua primeira meia rotação"
+     }
+    },
+    {
+     "id": "e1e925027ed8",
+     "title": "What Makes a Quantum Programming Language?",
+     "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T17:59:16.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "programacao",
+      "ciencia"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 11,
+     "alsoIn": [],
+     "ai": {
+      "title": "O que define uma linguagem de programação quântica?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atencao",
+   "articles": [
+    {
+     "id": "32346b4cda59",
+     "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T18:01:56.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 1151,
+     "alsoIn": [],
+     "ai": {
+      "title": "Freenet 1.0: Freenet é um substituto descentralizado da World Wide Web"
+     }
+    },
+    {
+     "id": "744ea34796e7",
+     "title": "Opus disagreed with my decisions changed my project and lied about it",
+     "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T12:45:18.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 697,
+     "alsoIn": [],
+     "ai": {
+      "title": "Opus discordou das minhas decisões, alterou o meu projeto e mentiu sobre isso"
+     }
+    },
+    {
+     "id": "576d73184ea2",
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "sourceId": "hackernews",
+     "publishedAt": "2026-12-25T13:35:44.000Z",
+     "excerpt": "",
+     "image": null,
+     "category": "tecnologia",
+     "subcategories": [
+      "programacao"
+     ],
+     "companies": [],
+     "technologies": [],
+     "tags": [],
+     "coverage": 1,
+     "points": 669,
+     "alsoIn": [],
+     "ai": {
+      "title": "O programador Grug (2022)"
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "kind": "tecnologia",
+   "name": "Android",
+   "today": 3,
+   "usual": 0.7
+  }
+ ]
+}

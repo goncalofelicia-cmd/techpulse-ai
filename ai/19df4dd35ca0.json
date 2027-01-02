@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A pessoa utilizou o Claude da Anthropic para gerar múltiplos widgets personalizados."
+  },
+  {
+   "kind": "claim",
+   "text": "Ele afirma que o telemóvel parece menos uma coleção de aplicações e mais o seu próprio espaço."
+  }
+ ],
+ "context": "Anthropic é uma empresa de pesquisa em inteligência artificial que desenvolve modelos de linguagem, como o Claude.",
+ "impact": "Esta abordagem pode incentivar o desenvolvimento de ferramentas de IA que criem interfaces personalizadas, tornando os telemóveis mais adaptados ao utilizador.",
+ "explanation": "Widgets são pequenos componentes que mostram informação ou permitem acções rápidas na tela inicial. O Claude é um modelo de linguagem avançado criado pela Anthropic, capaz de gerar código e designs a partir de instruções. O autor pediu ao Claude que criasse widgets personalizados e, ao instalá-los, percebeu que o telemóvel parece mais seu. Assim, a IA pode ajudar a personalizar a experiência do utilizador sem necessidade de programar manualmente.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T14:29:57.140Z"
+}

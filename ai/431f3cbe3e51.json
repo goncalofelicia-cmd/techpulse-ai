@@ -1,0 +1,21 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "Os programas de competição foram convertidos em mercados de previsão."
+  },
+  {
+   "kind": "fact",
+   "text": "Insiders com informação privilegiada estão a ganhar dinheiro enquanto os restantes perdem."
+  },
+  {
+   "kind": "fact",
+   "text": "Jeff Probst, apresentador de Survivor, está irritado com a situação."
+  }
+ ],
+ "context": "Um mercado de previsão é um sistema onde as pessoas apostam no resultado de eventos futuros. Reality TV são programas televisivos que mostram situações reais ou competições. Jeff Probst é o apresentador do programa Survivor.",
+ "impact": "Esta tendência pode incentivar o desenvolvimento de plataformas de apostas online e de algoritmos de análise de dados para prever resultados de programas.",
+ "explanation": "Alguns programas de competição começaram a usar sistemas onde os espectadores podem apostar no vencedor. Quando alguém que conhece o que vai acontecer aposta, pode ganhar dinheiro antes que o público geral veja o resultado. Isso faz com que o programa perca a surpresa e deixa os fãs frustrados. O apresentador Jeff Probst, que conduz o programa Survivor, expressou descontentamento.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27T07:08:31.725Z"
+}

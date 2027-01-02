@@ -1,0 +1,17 @@
+{
+ "keyPoints": [
+  {
+   "kind": "fact",
+   "text": "A Perplexity oferece uma forma de medir com precisão as capacidades de modelos de IA de última geração."
+  },
+  {
+   "kind": "claim",
+   "text": "A análise indica que o método não é tão simples quanto parece."
+  }
+ ],
+ "context": "Perplexity é uma empresa que desenvolve ferramentas de inteligência artificial, incluindo assistentes de pesquisa baseados em grandes modelos de linguagem.",
+ "impact": "Pode melhorar a forma como investigadores avaliam a performance e os riscos de IA avançada, embora a sua complexidade possa dificultar a adoção generalizada.",
+ "explanation": "Medir o que uma IA avançada consegue fazer é essencial para garantir que se mantém sob controlo. A Perplexity propôs um método que pretende quantificar essas capacidades de forma precisa. O artigo alerta que, apesar da precisão, o método envolve procedimentos complexos. Assim, a avaliação de IA pode tornar-se mais rigorosa, mas também mais desafiante.",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-28T23:20:46.939Z"
+}
